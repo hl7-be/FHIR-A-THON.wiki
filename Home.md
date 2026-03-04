@@ -1,10 +1,11 @@
 # **Belgian eHealth interoperability Day**
-# **24 March 2026**
-# **The Egg, Brussels**
-Consult [the Participants list here](https://docs.google.com/spreadsheets/d/1AGTu2ankWlmPKJ_IvPD24JBe-ALgRh89/edit?usp=drive_link&ouid=100416226047887446841&rtpof=true&sd=true)
+*24 March 2026*
 
-Consult the latest [Day Program here](https://www.agoria.be/en/services/expertise/technical-regulations-standardisation/standardisation/agenda/belgian-bihrehealth-interoperability-day))
+*The Egg, Brussels*
 
+[Participants list](https://docs.google.com/spreadsheets/d/1AGTu2ankWlmPKJ_IvPD24JBe-ALgRh89/edit?usp=drive_link&ouid=100416226047887446841&rtpof=true&sd=true)
+
+[Day Program](https://www.agoria.be/en/services/expertise/technical-regulations-standardisation/standardisation/agenda/belgian-bihrehealth-interoperability-day)
 
 ![AGORIA_LOGO_CMYK-POS](https://github.com/user-attachments/assets/3c6b67d3-e7cf-41a7-83d1-978b0a04f9ea)
 
