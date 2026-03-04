@@ -1,4 +1,4 @@
-# **Belgian eHealth interoperability Day**
+# **Belgian BIHR/eHealth Interoperability Day**
 *24 March 2026*
 
 *The Egg, Brussels*
