@@ -5,5 +5,5 @@ As from January 2026 weekly meetings on Wednesday at 9AM CET:
 - Wednesday 18 February 2026 9AM
 - Wednesday 25 February 2026 9AM
 - Wednesday 4 March 2026 9AM
-- Wednesday 11 March 2026 9AM
+- Wednesday 11 March 2026 9AM: [Minutes here](https://github.com/hl7-be/FHIR-A-THON/wiki/HL7-Belgium-FHIR-WG-Core---Patient-Dossier-%E2%80%90-20260304-Meeting-minutes)
 
