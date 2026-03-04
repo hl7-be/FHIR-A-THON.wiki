@@ -1,7 +1,7 @@
 # **Belgian eHealth interoperability Day**
 # **24 March 2026**
 
-Consult the Participants list here:
+Consult [the Participants list here](https://docs.google.com/spreadsheets/d/1AGTu2ankWlmPKJ_IvPD24JBe-ALgRh89/edit?usp=drive_link&ouid=100416226047887446841&rtpof=true&sd=true)
 
 Program:
 <html>
