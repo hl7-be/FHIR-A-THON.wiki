@@ -14,6 +14,4 @@ Consult the latest [Day Program here](https://www.agoria.be/en/services/expertis
 
 ![ihe_belgium](https://github.com/user-attachments/assets/54a122bf-14ff-40ee-8540-48eacfb1801c)
 
-<img width="150" height="150" alt="IHEUECAT2026" src="https://github.com/user-attachments/assets/4546ca22-81e1-4987-9c08-595398c117f7" />
-
-
+![ihe-europe-connectathon-vienna-2025](https://github.com/user-attachments/assets/4beda420-abe8-4958-acba-69ba445359be)
