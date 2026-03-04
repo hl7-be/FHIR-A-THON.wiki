@@ -1,32 +1,31 @@
 20260304 9AM HL7 Belgium WG core/Patient Dossier
 
 *** Attendees
-•	  Annabel Dompas (joined late)
-•	  Anne Nerenhausen
-•	  Brian Thieren
-•	  Cédric Louis
-•	  Etienne Cantineau
-•	  Eve Kaiser
-•	  José Costa Teixeira
-•	  Karlien Erauw
-•	  Kris Remory
-•	  Laurens Sebrechts
-•	  Marie-Alexandra Lambot
-•	  Philippe Baise
-•	  Roel Barelds (joined later)
-•	  Steven Van den Berghe (joined late)
-•	  Tak Hoo Chak
-•	  Tomas Geens
-•	  Werner De Mulder
+- Annabel Dompas (joined late)
+- Anne Nerenhausen
+- Brian Thieren
+- Cédric Louis
+- Etienne Cantineau
+- Eve Kaiser
+- José Costa Teixeira
+- Karlien Erauw
+- Kris Remory
+- Laurens Sebrechts
+- Marie-Alexandra Lambot
+- Philippe Baise
+- Roel Barelds (joined later)
+- Steven Van den Berghe (joined late)
+- Tak Hoo Chak
+- Tomas Geens
+- Werner De Mulder
 
 *** Excused
-•	  Charlotte Henderickx
-•	  Jan Pannecoeck
-•	  Jean-Michel Polfliet
-•	  Loïc Carlier
-•	  Tim Bogaert
-•	  Tom Andries
-
+• Charlotte Henderickx
+• Jan Pannecoeck
+• Jean-Michel Polfliet
+• Loïc Carlier
+• Tim Bogaert
+• Tom Andries
 
 *** Minutes
 -  Looking into  https://github.com/hl7-be/core-clinical/issues/133 : we decide to defer it and rediscuss while working on next release/publication
