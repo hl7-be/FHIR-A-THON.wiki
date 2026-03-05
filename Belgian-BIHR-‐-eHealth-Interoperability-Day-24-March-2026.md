@@ -6,6 +6,8 @@
 
 ## [Day Program](https://www.agoria.be/en/services/expertise/technical-regulations-standardisation/standardisation/agenda/belgian-bihrehealth-interoperability-day)
 
+## Calender of Project TRIO meetings bringing together the stakeholders of the health care practioners, industry and authorites, providing the objective, scope and timelines of the project.
+
 ![AGORIA_LOGO_CMYK-POS](https://github.com/user-attachments/assets/3c6b67d3-e7cf-41a7-83d1-978b0a04f9ea)
 
 <img width="150" height="148" alt="RIZIV-INAMI" src="https://github.com/user-attachments/assets/4b4e67ce-8666-466f-b1a4-044f44847d30" />
