@@ -1,4 +1,4 @@
-20260311 9AM HL7 Belgium WG Core/Patient Dossier
+## 20260311 9AM HL7 Belgium WG Core/Patient Dossier
 
 #### Attendees
 * Annabel Dompas 
@@ -16,7 +16,7 @@
 * Tim Bogaert
 * Werner De Mulder
 
-*** Excused
+#### Excused
 * Brian Thieren
 * Charlotte Henderickx
 * Eve Kaiser
@@ -28,7 +28,7 @@
 * Tom Andries
 * Tomas Geens
 
-### Minutes
+#### Minutes
 -  progress on BeDocument: bus documentation is being worked on by RIZIV/INAMI and will be evailable in 2-3 weeks
 -  Looking into  https://github.com/hl7-be/core-clinical/issues/131: issues cannot be clarified, is linked to i2x project
 -  BeProblem : will be moved to publication soon – targeted publication date end of April 2026 – as it needs to be
@@ -38,10 +38,9 @@
 -  Continuation of presentation of the business documentation on Device by RIZIV/INAMI
 ::-  available here: https://github.com/hl7-be/patient-dossier/issues/5
 
-### Agenda next week 18/3/2026
+#### Agenda next week 18/3/2026
 -  new publication of BeProblem: logical model & prfile openly available: https://github.com/hl7-be/core-clinical/issues/136 ?
 -  progress on BeDocument: bus doc available by end of March
 -  feedback on bus doc of device : from WG members ?
 -  https://github.com/hl7-be/core-clinical/issues/131 : any update ?
 -  look into & planning upcoming work : Perinatal care/eBirth ; more extensive work on Careteam; BeEncounter (low priority)
-
