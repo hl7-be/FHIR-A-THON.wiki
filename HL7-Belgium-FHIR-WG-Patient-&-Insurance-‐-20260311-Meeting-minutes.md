@@ -6,7 +6,7 @@
 * Philippe Baise - NIC/CIN
 * Sébastien Barbieri - OA/VI 500
 
-#### 
+#### Excused
 * Bruno Bossaert
 * Stijn Goris
 
