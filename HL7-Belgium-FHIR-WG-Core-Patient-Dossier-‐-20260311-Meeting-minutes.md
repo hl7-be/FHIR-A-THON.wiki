@@ -1,6 +1,6 @@
 20260311 9AM HL7 Belgium WG Core/Patient Dossier
 
-### Attendees
+#### Attendees
 * Annabel Dompas 
 * Anne Nerenhausen
 * Benny Verhamme
