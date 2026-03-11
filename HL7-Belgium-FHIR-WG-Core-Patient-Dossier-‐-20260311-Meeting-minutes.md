@@ -17,7 +17,7 @@
 * Werner De Mulder
 
 *** Excused
-• Brian Thieren
+* Brian Thieren
 • Charlotte Henderickx
 * Eve Kaiser
 • Jean-Michel Polfliet
