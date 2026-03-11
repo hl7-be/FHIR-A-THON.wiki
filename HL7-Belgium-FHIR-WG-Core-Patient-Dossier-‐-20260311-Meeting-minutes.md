@@ -18,9 +18,9 @@
 
 *** Excused
 * Brian Thieren
-• Charlotte Henderickx
+* Charlotte Henderickx
 * Eve Kaiser
-• Jean-Michel Polfliet
+* Jean-Michel Polfliet
 * José Costa Teixeira
 * Laurens Sebrechts
 • Loïc Carlier
