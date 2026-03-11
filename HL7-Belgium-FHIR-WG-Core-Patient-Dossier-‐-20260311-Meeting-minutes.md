@@ -6,14 +6,14 @@
 * Benny Verhamme
 * Cédric Louis
 * Etienne Cantineau
-• Jan Pannecoeck
+* Jan Pannecoeck
 * Karlien Erauw
 * Kris Remory
 * Marie-Alexandra Lambot
 * Philippe Baise
 * Roel Barelds
 * Tak Hoo Chak
-• Tim Bogaert
+* Tim Bogaert
 * Werner De Mulder
 
 *** Excused
@@ -23,9 +23,9 @@
 * Jean-Michel Polfliet
 * José Costa Teixeira
 * Laurens Sebrechts
-• Loïc Carlier
+* Loïc Carlier
 * Steven Van den Berghe 
-• Tom Andries
+* Tom Andries
 * Tomas Geens
 
 *** Minutes
