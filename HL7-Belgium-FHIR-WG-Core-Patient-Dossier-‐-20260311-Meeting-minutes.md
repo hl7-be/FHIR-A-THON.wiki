@@ -39,7 +39,7 @@
 ::-  available here: https://github.com/hl7-be/patient-dossier/issues/5
 
 #### Agenda next week 18/3/2026
--  new publication of BeProblem: logical model & prfile openly available: https://github.com/hl7-be/core-clinical/issues/136 ?
+-  new publication of BeProblem: logical model & profile openly available: https://github.com/hl7-be/core-clinical/issues/136 ?
 -  progress on BeDocument: bus doc available by end of March
 -  feedback on bus doc of device : from WG members ?
 -  https://github.com/hl7-be/core-clinical/issues/131 : any update ?
