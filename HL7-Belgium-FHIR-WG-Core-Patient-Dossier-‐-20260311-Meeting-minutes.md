@@ -29,7 +29,7 @@
 * Tomas Geens
 
 #### Minutes
--  progress on BeDocument: bus documentation is being worked on by RIZIV/INAMI and will be evailable in 2-3 weeks
+-  progress on BeDocument: bus documentation is being worked on by RIZIV/INAMI and will be available in 2-3 weeks
 -  Looking into  https://github.com/hl7-be/core-clinical/issues/131: issues cannot be clarified, is linked to i2x project
 -  BeProblem : will be moved to publication soon – targeted publication date end of April 2026 – as it needs to be
 ::-  logical model: is missing, will be added soon - issue created: https://github.com/hl7-be/core-clinical/issues/136
