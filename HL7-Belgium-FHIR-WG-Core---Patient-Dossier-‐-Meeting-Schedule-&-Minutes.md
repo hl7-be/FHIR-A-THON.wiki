@@ -1,4 +1,4 @@
-As from January 2026 weekly meetings happen online on Wednesdays at 9AM CET:
+As from January 2026 (bi)weekly meetings happen online on Wednesdays at 9AM CET:
 
 - Wednesday 4 February 2026 9AM
 - Wednesday 11 February 2026 9AM
