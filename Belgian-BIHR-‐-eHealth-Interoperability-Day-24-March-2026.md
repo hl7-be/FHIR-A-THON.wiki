@@ -11,8 +11,7 @@
 #### Day Presentations 13.40PM-15.30PM: link will follow
 #### Day Presentations 15.50PM-17.00PM: link will follow
 
-#### Calendar of TRIO meetings on Belgian eHealth projects [is available here](https://calendar.google.com/calendar/u/3?cid=aWhlYmVsZ2l1bTIwMTdAZ21haWwuY29t). These meetings aim to bringing together the stakeholders of the health care practioners, industry and authoriites and 
-inform everyone on the scope, objectives, and timelines of the project.
+#### Calendar of TRIO meetings on Belgian eHealth projects [is available here](https://calendar.google.com/calendar/u/3?cid=aWhlYmVsZ2l1bTIwMTdAZ21haWwuY29t). These meetings aim to bringing together the stakeholders of the health care practioners, industry and authorities and inform everyone on the scope, objectives, and timelines of the project.
 
 <img width="529" height="352" alt="Floorplan20260324" src="https://github.com/user-attachments/assets/608507b4-28fb-42cf-a2fb-32d202ea225a" />
 
