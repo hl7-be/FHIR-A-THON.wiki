@@ -6,7 +6,12 @@
 
 ## [Day Program](https://www.agoria.be/en/services/expertise/technical-regulations-standardisation/standardisation/agenda/belgian-bihrehealth-interoperability-day)
 
-### Calendar of TRIO meetings on Belgian eHealth projects [is available here](https://calendar.google.com/calendar/u/3?cid=aWhlYmVsZ2l1bTIwMTdAZ21haWwuY29t). These meetings aim to bringing together the stakeholders of the health care practioners, industry and authoriites and inform everyone on the scope, objectives, and timelines of the project.
+## Day Presentations 9.30AM-10.45AM: link will follow
+## Day Presentations 11.10AM-12.30PM: link will follow
+## Day Presentations 13.40PM-15.30PM: link will follow
+## Day Presentations 15.50PM-17.00PM: link will follow
+
+#### Calendar of TRIO meetings on Belgian eHealth projects [is available here](https://calendar.google.com/calendar/u/3?cid=aWhlYmVsZ2l1bTIwMTdAZ21haWwuY29t). These meetings aim to bringing together the stakeholders of the health care practioners, industry and authoriites and inform everyone on the scope, objectives, and timelines of the project.
 
 ![AGORIA_LOGO_CMYK-POS](https://github.com/user-attachments/assets/3c6b67d3-e7cf-41a7-83d1-978b0a04f9ea)
 
