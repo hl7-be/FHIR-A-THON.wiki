@@ -1,5 +1,5 @@
 *24 March 2026 - The Egg, Brussels*
-### [Participants list](https://docs.google.com/spreadsheets/d/1AGTu2ankWlmPKJ_IvPD24JBe-ALgRh89/edit?usp=drive_link&ouid=100416226047887446841&rtpof=true&sd=true)
+### [Participants list](https://docs.google.com/spreadsheets/d/126jb-PFvde6T8yTsgxvK-Mvb-8lqMb6x/edit?usp=sharing&ouid=105516792437167703836&rtpof=true&sd=true)
 
 ### [Day Program](https://www.agoria.be/en/services/expertise/technical-regulations-standardisation/standardisation/agenda/belgian-bihrehealth-interoperability-day)
 <img width="529" height="352" alt="Floorplan20260324" src="https://github.com/user-attachments/assets/608507b4-28fb-42cf-a2fb-32d202ea225a" />
