@@ -2,7 +2,7 @@
 ### [Participants list](https://docs.google.com/spreadsheets/d/126jb-PFvde6T8yTsgxvK-Mvb-8lqMb6x/edit?usp=sharing&ouid=105516792437167703836&rtpof=true&sd=true)
 
 ### [Day Program](https://www.agoria.be/en/services/expertise/technical-regulations-standardisation/standardisation/agenda/belgian-bihrehealth-interoperability-day)
-<img width="529" height="352" alt="Floorplan20260324" src="https://github.com/user-attachments/assets/608507b4-28fb-42cf-a2fb-32d202ea225a" />
+<img width="1029" height="656" alt="Floorplan20260324" src="https://github.com/user-attachments/assets/41ba4cca-d2a6-4c5a-92da-66f25b3ab147" />
 
 * Day Presentations 9.30AM-10.45AM: link will follow
 
