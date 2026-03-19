@@ -18,7 +18,7 @@
 * EHDS-on-FHIR academy on 21 April 2026: [details & registration here](https://www.agoria.be/en/services/expertise/technical-regulations-standardisation/standardisation/agenda/agoriahl7-belgium-academy-ehds-on-fhir-1-day-academy)
 * EHDS-on-FHIR academy on 6 October 2026: [details & registration here](https://www.agoria.be/en/services/expertise/technical-regulations-standardisation/standardisation/agenda/agoriahl7-belgium-academy-ehds-on-fhir-1-day-academy-0)
 
-#### Calendar of TRIO meetings on Belgian eHealth projects [is available here](https://calendar.google.com/calendar/u/3?cid=aWhlYmVsZ2l1bTIwMTdAZ21haWwuY29t). These meetings aim to bringing together the stakeholders of the health care practioners, industry and authorities and inform everyone on the scope, objectives, and timelines of the project.
+#### Calendar of TRIO meetings on Belgian eHealth projects [is available here](https://calendar.google.com/calendar/embed?src=ihebelgium2017%40gmail.com&ctz=Europe%2FBrussels). These meetings aim to bringing together the stakeholders of the health care practioners, industry and authorities and inform everyone on the scope, objectives, and timelines of the project.
 
 ![AGORIA_LOGO_CMYK-POS](https://github.com/user-attachments/assets/3c6b67d3-e7cf-41a7-83d1-978b0a04f9ea)
 
