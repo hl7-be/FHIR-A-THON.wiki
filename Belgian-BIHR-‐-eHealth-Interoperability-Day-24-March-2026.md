@@ -2,7 +2,7 @@
 ### [Participants list](https://docs.google.com/spreadsheets/d/126jb-PFvde6T8yTsgxvK-Mvb-8lqMb6x/edit?usp=sharing&ouid=105516792437167703836&rtpof=true&sd=true)
 
 ### [Day Program](https://www.agoria.be/en/services/expertise/technical-regulations-standardisation/standardisation/agenda/belgian-bihrehealth-interoperability-day)
-<img width="1029" height="656" alt="Floorplan20260324" src="https://github.com/user-attachments/assets/41ba4cca-d2a6-4c5a-92da-66f25b3ab147" />
+<img width="599" height="352" alt="Floorplan20260324" src="https://github.com/user-attachments/assets/1497fe98-38ca-4257-86ae-c800d4be8e63" />
 
 * Day Presentations 9.30AM-10.45AM: link will follow
 
@@ -11,6 +11,12 @@
 * Day Presentations 13.40PM-15.30PM: link will follow
 
 * Day Presentations 15.50PM-17.00PM: link will follow
+
+#### Save The Dates
+* BE FHIR-A-THON: test event - [details & registration here](https://www.agoria.be/en/services/expertise/digitalisation/healthtech/agenda/be-fhir-a-thon-june-2026)
+* FHIR 2 days academy on 1 & 2 April 2026: [details & registration here](https://www.agoria.be/en/services/expertise/technical-regulations-standardisation/standardisation/agenda/agoriahl7-belgium-academy-hl7-fhir-overview-2-days-academy)
+* EHDS-on-FHIR academy on 21 April 2026: [details & registration here](https://www.agoria.be/en/services/expertise/technical-regulations-standardisation/standardisation/agenda/agoriahl7-belgium-academy-ehds-on-fhir-1-day-academy)
+* EHDS-on-FHIR academy on 6 October 2026: [details & registration here](https://www.agoria.be/en/services/expertise/technical-regulations-standardisation/standardisation/agenda/agoriahl7-belgium-academy-ehds-on-fhir-1-day-academy-0)
 
 #### Calendar of TRIO meetings on Belgian eHealth projects [is available here](https://calendar.google.com/calendar/u/3?cid=aWhlYmVsZ2l1bTIwMTdAZ21haWwuY29t). These meetings aim to bringing together the stakeholders of the health care practioners, industry and authorities and inform everyone on the scope, objectives, and timelines of the project.
 
