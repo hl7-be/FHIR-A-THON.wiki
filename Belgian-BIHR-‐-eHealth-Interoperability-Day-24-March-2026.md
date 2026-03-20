@@ -12,7 +12,7 @@
 
 * Day Presentations 15.50PM-17.00PM: link will follow
 
-* All details on RIZIV/INAMI projects are available here [in Dutch](https://www.riziv.fgov.be/nl/thema-s/egezondheid), here (in French)[https://www.inami.fgov.be/fr/themes/esante]: scope, technical specifications, registration process etc.
+#### All details on RIZIV/INAMI projects are available here [in Dutch](https://www.riziv.fgov.be/nl/thema-s/egezondheid), here [in French](https://www.inami.fgov.be/fr/themes/esante): scope, technical specifications, registration process etc.
 
 #### Save The Dates
 * BE FHIR-A-THON 1 & 2 June 2026: test event - [details & registration here](https://www.agoria.be/en/services/expertise/digitalisation/healthtech/agenda/be-fhir-a-thon-june-2026)
