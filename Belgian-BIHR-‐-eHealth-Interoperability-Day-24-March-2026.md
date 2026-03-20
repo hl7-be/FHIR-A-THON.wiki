@@ -4,17 +4,15 @@
 ### [Day Program](https://www.agoria.be/en/services/expertise/technical-regulations-standardisation/standardisation/agenda/belgian-bihrehealth-interoperability-day)
 <img width="729" height="292" alt="Floorplan20260324" src="https://github.com/user-attachments/assets/1497fe98-38ca-4257-86ae-c800d4be8e63" />
 
-* Day Presentations 9.30AM-10.45AM: link will follow
+### Day Presentations 
+* 9.30AM-10.45AM: link will follow
+* 11.10AM-12.30PM: link will follow
+* 13.40PM-15.30PM: link will follow
+* 15.50PM-17.00PM: link will follow
 
-* Day Presentations 11.10AM-12.30PM: link will follow
+### All details on RIZIV/INAMI projects are available here [in Dutch](https://www.riziv.fgov.be/nl/thema-s/egezondheid), here [in French](https://www.inami.fgov.be/fr/themes/esante): scope, technical specifications, registration process etc.
 
-* Day Presentations 13.40PM-15.30PM: link will follow
-
-* Day Presentations 15.50PM-17.00PM: link will follow
-
-#### All details on RIZIV/INAMI projects are available here [in Dutch](https://www.riziv.fgov.be/nl/thema-s/egezondheid), here [in French](https://www.inami.fgov.be/fr/themes/esante): scope, technical specifications, registration process etc.
-
-#### Save The Dates
+### Save The Dates & Register asap
 * BE FHIR-A-THON 1 & 2 June 2026: test event - [details & registration here](https://www.agoria.be/en/services/expertise/digitalisation/healthtech/agenda/be-fhir-a-thon-june-2026)
 * FHIR 2 days academy on 1 & 2 April 2026: [details & registration here](https://www.agoria.be/en/services/expertise/technical-regulations-standardisation/standardisation/agenda/agoriahl7-belgium-academy-hl7-fhir-overview-2-days-academy)
 * EHDS-on-FHIR academy on 21 April 2026: [details & registration here](https://www.agoria.be/en/services/expertise/technical-regulations-standardisation/standardisation/agenda/agoriahl7-belgium-academy-ehds-on-fhir-1-day-academy)
