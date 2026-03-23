@@ -7,9 +7,10 @@
 
 #### Day Presentations 
 * 9.30AM-10.45AM: link will follow
-* 11.10AM-12.30PM: link will follow
-* 13.40PM-15.30PM: link will follow
-* 15.50PM-17.00PM: link will follow
+* 11.10AM-12.30PM: [see here](https://drive.google.com/file/d/1QS9pqtJRaSD5jwG3UhYiC2g6vjbjawEA/view?usp=sharing)
+* 13.40PM-14.00PM: [see here](https://drive.google.com/file/d/1vRfW93exRINhZzvDql6L_-CRFQVkjtj6/view?usp=sharing)
+* 14.00-15.20PM: [see here](https://drive.google.com/file/d/1UGEkIOQ10qNOfNG2XML2PshxU7x4qzJz/view?usp=sharing)
+* 15.40PM-17.00PM: [see here](url)
 
 #### All details on RIZIV/INAMI projects are available here [in Dutch](https://www.riziv.fgov.be/nl/thema-s/egezondheid), here [in French](https://www.inami.fgov.be/fr/themes/esante): scope, technical specifications, registration process etc.
 
