@@ -1,8 +1,9 @@
-*24 March 2026 - The Egg, Brussels*
+*24 March 2026 - The Egg, Brussels* 
+
+-> **WIFI** available: **Guest** - no password required
 ### [Participants list](https://docs.google.com/spreadsheets/d/126jb-PFvde6T8yTsgxvK-Mvb-8lqMb6x/edit?usp=sharing&ouid=105516792437167703836&rtpof=true&sd=true)
 
 ### [Day Program](https://www.agoria.be/en/services/expertise/technical-regulations-standardisation/standardisation/agenda/belgian-bihrehealth-interoperability-day)
-<img width="729" height="292" alt="Floorplan20260324" src="https://github.com/user-attachments/assets/1497fe98-38ca-4257-86ae-c800d4be8e63" />
 
 #### Join our POLL on BIHR at noon: [go to Wooclap.com](https://www.wooclap.com/), enter code: BEHEALTH
 
