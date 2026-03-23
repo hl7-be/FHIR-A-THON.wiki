@@ -1,8 +1,7 @@
 -> The Egg, Brussels - **WIFI** available: **Guest** - no password required
 ### [Participants list](https://docs.google.com/spreadsheets/d/126jb-PFvde6T8yTsgxvK-Mvb-8lqMb6x/edit?usp=sharing&ouid=105516792437167703836&rtpof=true&sd=true)
 ### [Day Program](https://www.agoria.be/en/services/expertise/technical-regulations-standardisation/standardisation/agenda/belgian-bihrehealth-interoperability-day)
-<img width="649" height="401" alt="Floorplan20260324" src="https://github.com/user-attachments/assets/a9d529d6-6209-4813-9d29-c6820d9fca22" />
-
+<img width="693" height="398" alt="Floorplan20260324" src="https://github.com/user-attachments/assets/c360ed2c-1dd5-42ed-b80b-c5bda6e87b53" />
 #### Join our POLL on BIHR at noon: [go to Wooclap.com](https://www.wooclap.com/), enter code: BEHEALTH
 
 ### Day Presentations 
