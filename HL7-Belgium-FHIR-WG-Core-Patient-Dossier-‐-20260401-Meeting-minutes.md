@@ -32,21 +32,26 @@
 - Presentation of the business documentation on Episode of Care by RIZIV/INAMI (Vincent Jeunen)
 ::- business documentation is available here: https://github.com/hl7-be/patient-dossier/issues/13
 ::- discussion on comorbidity by the WG
+::- publication targeted for ? 
 
--  Continuation of presentation of the business documentation on Device by RIZIV/INAMI
-::-  available here: https://github.com/hl7-be/patient-dossier/issues/5
-::-  comment on it has already been clarified
-::- work on logical model and FHIR IG can start
+#### Agenda next week 8/4/2026
+-  Device by RIZIV/INAMI: present logical model and FHIR IG & review by WG
+::- busDoc available here: https://github.com/hl7-be/patient-dossier/issues/5
+::- comment on it has already been clarified
 
 -  BeProblem : will be moved to publication end of April 2026 
-::-  logical model and FHIR IG are missing, will be added soon - issue created: https://github.com/hl7-be/core-clinical/issues/136
+::-  final review of logical model and FHIR IG - issue created: https://github.com/hl7-be/core-clinical/issues/136
 
--  progress on BeDocument: bus documentation is being worked on by RIZIV/INAMI and will be presented in 2 weeks on 1 April
+-  progress on BeDocument: bus documentation is being worked on by RIZIV/INAMI and migth be ready for presentation on 8 April
 
-#### Agenda next week 1/4/2026
+- discuss planning of upcoming work
+::* episode of care: next steps to be decided
+::* device : status of logical model and FHIR IG
+-  https://github.com/hl7-be/core-clinical/issues/131 : any update ?
+
 -  publication of BeProblem by end of april: logical model & profile not openly available: https://github.com/hl7-be/core-clinical/issues/136 ?
 -  BeDocument: bus doc presentation
 -  episode of care: bus doc presentation
--  device : status of logical model and FHIR IG
+-  upcoming publications
 -  https://github.com/hl7-be/core-clinical/issues/131 : any update ?
 -  look into & planning upcoming work : Perinatal care/eBirth (May TBC) ; more extensive work on Careteam (June TBC); BeEncounter (low priority)
