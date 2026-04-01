@@ -1,4 +1,4 @@
-## 202604001 9AM HL7 Belgium WG Core/Patient Dossier
+## 20260401 9AM HL7 Belgium WG Core/Patient Dossier
 
 #### Attendees
 * Annabel Dompas 
