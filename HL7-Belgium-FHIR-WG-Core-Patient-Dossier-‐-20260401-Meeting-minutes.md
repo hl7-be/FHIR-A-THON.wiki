@@ -2,6 +2,7 @@
 
 #### Attendees
 * Annabel Dompas 
+* Anne Nerenhausen (joined later)
 * Brian Thieren
 * Etienne Cantineau
 * Eve Kaiser
@@ -18,7 +19,6 @@
 * Werner De Mulder
 
 #### Excused
-* Anne Nerenhausen
 * Benny Verhamme
 * Charlotte Henderickx
 * Jean-Michel Polfliet
@@ -31,13 +31,13 @@
 #### Minutes
 - Presentation of the business documentation on Episode of Care by RIZIV/INAMI (Vincent Jeunen)
 ::- business documentation is available here: https://github.com/hl7-be/patient-dossier/issues/13
-::- discussion on comorbidity by the WG
+::- discussion (f.e. on comorbidity) by the WG
 ::- publication targeted for ? 
 
 #### Agenda next week 8/4/2026
 -  Device by RIZIV/INAMI: present logical model and FHIR IG & review by WG
 ::- busDoc available here: https://github.com/hl7-be/patient-dossier/issues/5
-::- comment on it has already been clarified
+::- reviewed received comments
 
 -  BeProblem : will be moved to publication end of April 2026 
 ::-  final review of logical model and FHIR IG - issue created: https://github.com/hl7-be/core-clinical/issues/136
