@@ -42,7 +42,7 @@
 -  BeProblem : will be moved to publication end of April 2026 
 ::-  final review of logical model and FHIR IG - issue created: https://github.com/hl7-be/core-clinical/issues/136
 
--  progress on BeDocument: bus documentation is being worked on by RIZIV/INAMI and migth be ready for presentation on 8 April
+-  progress on BeDocument: bus documentation is being worked on by RIZIV/INAMI and might be ready for presentation on 8 April
 
 - discuss planning of upcoming work
 - episode of care: next steps to be decided
