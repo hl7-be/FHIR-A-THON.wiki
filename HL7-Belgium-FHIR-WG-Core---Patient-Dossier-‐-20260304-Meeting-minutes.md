@@ -28,7 +28,7 @@
 • Tom Andries
 
 *** Minutes
--  Looking into  https://github.com/hl7-be/core-clinical/issues/133 : we decide to defer it and rediscuss while working on next release/publication
+-  Looking into https://github.com/hl7-be/core-clinical/issues/133 : we decide to defer it and rediscuss while working on next release/publication
 -  BeProblem : will be moved to publication soon – targeted publication date end of April 2026 – as it needs to be
 ::-  logical model: is missing, will be added soon
  ::-  FHIR IG: see here https://build.fhir.org/ig/hl7-be/core-clinical/branches/release-candidate/StructureDefinition-be-problem.html) has been aligned with the business documentation , which is available here https://github.com/hl7-be/core-clinical/issues/132 
