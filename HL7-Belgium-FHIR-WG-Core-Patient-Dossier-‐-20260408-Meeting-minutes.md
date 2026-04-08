@@ -21,8 +21,8 @@
 #### Excused
 * Benny Verhamme
 * Charlotte Henderickx
-* Jean-Michel Polfliet
 * Jan Pannecoeck
+* Jean-Michel Polfliet
 * Kris Remory
 * Laurens Sebrechts
 * Loïc Carlier
@@ -31,7 +31,7 @@
 #### Minutes
 - Business documentation on Episode of Care by RIZIV/INAMI (Vincent Jeunen)
 ::- new version 0.7 is available here: https://github.com/hl7-be/patient-dossier/issues/13
-::- rework is being doing by RIZIV (is not a priority)
+::- rework is being doing by RIZIV (is not a high priority)
 ::- new version/presentation on 22 April or afterwards
 
 - Priorities RIZIV: implementation of caresets by softs (allergy, medication, procedure, observation, problem...) 
@@ -42,40 +42,27 @@
 ::-  final review of logical model and FHIR IG - issue created: https://github.com/hl7-be/core-clinical/issues/136
 ::- https://build.fhir.org/ig/hl7-be/core-clinical/branches/problem/StructureDefinition-be-problem.html 
 ::::* it has some empty valuesets
+::* eHealth will do a last verification before publication
 
 -  Device 
 ::*- busDoc available here: https://github.com/hl7-be/patient-dossier/issues/5
 ::*- no received comments
 ::*- logical model and FHIR IG will be presented on WG of 22 April
-::::*- to be reviewed by WG 
+::::*- to be reviewed by WG on 22 April
 
 - progress on BeDocument: 
-::* profile was created due to child report work
-::* bus documentation is being worked on by RIZIV/INAMI and will be made available
+::* profile was created due to child report work without busDoc
+::* bus documentation is being worked on by RIZIV/INAMI and will be made available: ETA on 22 April will be given
 
 - eBirth: perinatality
 ::* business WG are ongoing, it will take some more months (+/- June presentation of busdoc: TBC!)- ETA will be given 
 
 - looking into Allergy careset towards the implementation
 ::* plenty of open issues
+::* some internal meetings within the HL7 Belgium core group will be organised before restarting the WG meetings
 
 #### Agenda next week 22/4/2026
 -  Device: review logical model & FHIR IG
 -  BeDocument: busDoc status availability
-- clean up: https://github.com/hl7-be/allergy/issues: first internal meeting & relaunch allergy WG
+-  to review & clean up: https://github.com/hl7-be/allergy/issues: first internal meeting & relaunch allergy WG
 -  https://github.com/hl7-be/core-clinical/issues/131 : any update ?
--  look into & planning upcoming work : Perinatal care/eBirth (May TBC) ; more extensive work on Careteam (June TBC); BeEncounter (low priority)
-
-
-###agenda items
-
-- discuss planning of upcoming work
-- episode of care: next steps to be decided
-- device : status of logical model and FHIR IG
--  https://github.com/hl7-be/core-clinical/issues/131 : any update ?
--  publication of BeProblem by end of april: logical model & profile not openly available: https://github.com/hl7-be/core-clinical/issues/136 ?
--  BeDocument: bus doc presentation by RIZIV/INAMI if ready
--  episode of care: bus doc presentation
--  upcoming publications
--  https://github.com/hl7-be/core-clinical/issues/131 : any update ?
--  look into & planning upcoming work : Perinatal care/eBirth (May TBC) ; more extensive work on Careteam (June TBC); BeEncounter (low priority)
