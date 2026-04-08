@@ -6,7 +6,6 @@
 * 15.40PM-17.00PM: [see here](https://drive.google.com/file/d/1UIYwbo-FXqI8a0I8Tv2sH0EHHadQnXvw/view?usp=sharing)
 
 #### Leave your **feedback** [here](https://www.linkedin.com/posts/karlienerauw_ehds-activity-7442141404975349760-LrZW?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAApBk0BvPERjIojF6WIG9jgn5sGvq0Hp88)
-#### [Day Program](https://www.agoria.be/en/services/expertise/technical-regulations-standardisation/standardisation/agenda/belgian-bihrehealth-interoperability-day)
 #### [Participants list](https://docs.google.com/spreadsheets/d/126jb-PFvde6T8yTsgxvK-Mvb-8lqMb6x/edit?usp=sharing&ouid=105516792437167703836&rtpof=true&sd=true)
 #### How to connect to the eHealth platform FHIR test server: details will follow soon
 #### Listen in to the [Functional architecture of BIHR webinar](https://drive.google.com/file/d/16T598brXnhknbIu5APvOjao3b_v2Tqv5/view?usp=sharing) of 12 March 2026 - by RIZIV-INAMI
