@@ -43,8 +43,8 @@
 ::* business documentation is available here: https://github.com/hl7-be/patient-dossier/issues/13, a new version will be posted in the upcoming hours/days
 ::::* info shared as background: https://zibs.nl/wiki/EpisodeOfCare-v2.0(2026-1EN) and https://build.fhir.org/ig/Xt-EHR/xt-ehr-common/en/StructureDefinition-EHDSCarePlan.html
 * Device: present logical model & FHIR IG
-::* see here: looking at BeModelDevice.fsh here https://github.dev/hl7-be/core-clinical/tree/device
-::::* patient is optional
+   * see here: looking at BeModelDevice.fsh here https://github.dev/hl7-be/core-clinical/tree/device
+* patient is optional
 ::::* it includes DeviceUseStatement
 ::* we decide to have it in the core clinical repo and move the business documentation
 
