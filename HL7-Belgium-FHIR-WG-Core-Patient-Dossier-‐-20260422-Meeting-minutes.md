@@ -46,7 +46,7 @@
    * see here: looking at BeModelDevice.fsh here https://github.dev/hl7-be/core-clinical/tree/device
 * patient is optional
     * it includes DeviceUseStatement
-::* we decide to have it in the core clinical repo and move the business documentation
+    * we decide to have it in the core clinical repo and move the business documentation
 
 * Next meeting's date: 6 May 9AM
 
