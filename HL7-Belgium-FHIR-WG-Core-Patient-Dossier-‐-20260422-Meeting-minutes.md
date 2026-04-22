@@ -3,35 +3,55 @@
 #### Attendees
 * Annabel Dompas 
 * Anne Nerenhausen
-* Brian Thieren
+* Benny Verhamme
+* Cédric Louis
+* Dominiek Leclerq
 * Etienne Cantineau
-* Eve Kaiser
 * José Costa Teixeira
 * Karlien Erauw
-* Marcelo Romero-Cors
+* Kris Remory
 * Marie-Alexandra Lambot
 * Philippe Baise
 * Roel Barelds
 * Steven Van den Berghe 
-* Tak Hoo Chak
 * Tomas Geens
+* Veerle Michiels
 * Vincent Jeunen
-* Werner De Mulder
 
 #### Excused
-* Benny Verhamme
+* Brian Thieren
 * Charlotte Henderickx
+* Eve Kaiser
 * Jan Pannecoeck
 * Jean-Michel Polfliet
-* Kris Remory
+* Marcelo Romero-Cors
 * Laurens Sebrechts
 * Loïc Carlier
 * Tim Bogaert
+* Tak Hoo Chak
+* Werner De Mulder
 
-#### Minutes
-
-#### Agenda 22/4/2026
+#### Agenda
 -  Device: review logical model & FHIR IG
--  BeDocument: busDoc status availability
+-  BeDocument: busDoc status availability - ETA 
 -  to review & clean up: https://github.com/hl7-be/allergy/issues: first internal meeting & relaunch allergy WG
 -  https://github.com/hl7-be/core-clinical/issues/131 : any update ?
+
+#### Minutes
+* BeDocument: busDoc status availability - ETA: not immediately available, maybe by end of May TBC
+* Episode of Care: presentation by RIZIV/INAMI (Vincent)
+::* business documentation is available here: https://github.com/hl7-be/patient-dossier/issues/13, a new version will be posted in the upcoming hours/days
+::::* info shared as background: https://zibs.nl/wiki/EpisodeOfCare-v2.0(2026-1EN) and https://build.fhir.org/ig/Xt-EHR/xt-ehr-common/en/StructureDefinition-EHDSCarePlan.html
+* Device: present logical model & FHIR IG
+::* see here: looking at BeModelDevice.fsh here https://github.dev/hl7-be/core-clinical/tree/device
+::::* patient is optional
+::::* it includes DeviceUseStatement
+::* we decide to have it in the core clinical repo and move the business documentation
+
+* Next meeting's date: 6 May 9AM
+
+#### Agenda next meeting
+* Device: review logical model & FHIR IG
+* Episode of care: review logical model & FHIR IG
+* Diagnostic report: presentation business documentation by RIZIV/INAMI
+
