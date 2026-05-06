@@ -10,6 +10,8 @@
 * José Costa Teixeira
 * Karlien Erauw
 * Kris Remory
+* Marie-Alexandra Lambot
+* Nick Hermans
 * Philippe Baise
 * Roel Barelds
 * Steven Van den Berghe 
@@ -23,7 +25,6 @@
 * Eve Kaiser
 * Jan Pannecoeck
 * Jean-Michel Polfliet
-* Marie-Alexandra Lambot
 * Marcelo Romero-Cors
 * Laurens Sebrechts
 * Loïc Carlier
@@ -44,7 +45,7 @@
 
 
 Episode of Care: presentation by RIZIV/INAMI (Vincent)
-    * business documentation is available here: https://github.com/hl7-be/patient-dossier/issues/13, a new version will be posted in the upcoming hours/days
+    * business documentation is available here: [https://github.com/hl7-be/patient-dossier/issues/13, a new version will be posted in the upcoming hours/days](https://github.com/hl7-be/core-clinical/issues/139)
          * info shared as background: https://zibs.nl/wiki/EpisodeOfCare-v2.0(2026-1EN) and https://build.fhir.org/ig/Xt-EHR/xt-ehr-common/en/StructureDefinition-EHDSCarePlan.html
 * Device: present logical model & FHIR IG
    * see here: looking at BeModelDevice.fsh here https://github.dev/hl7-be/core-clinical/tree/device
