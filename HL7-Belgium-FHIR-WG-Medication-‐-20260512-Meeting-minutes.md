@@ -1,6 +1,5 @@
 20260512 11AM HL7 Belgium WG Medication
-
-*** Attendees
+### Attendees
 -	Anne Nerenhausen
 -	Don Leonard
 -	Dries Vanstappen 
@@ -15,7 +14,7 @@
 -	Roel Barelds
 -	Ruben Walraevens
 
-*** Excused
+### Excused
 -	Annemieke Vergauwe 
 -	Bart Rondou
 -	Emmanuelle Karagianis
@@ -25,7 +24,7 @@
 -	José Costa Teixeira
 -	Thomas Van Langendonck
 
-*** Minutes
+### Minutes
 -	Issue https://github.com/hl7-be/medication/issues/320 
 o	Difficult to discuss with José being absent
 -	Examples on Medication Line are presented by the VIDIS team (Laurent)
@@ -39,7 +38,7 @@ o	business rules are still being worked on at RIZIV/INAMI end
 - Discussion on CNK-codes: it is possible to have multiple products with same CNK-code
 - Examples of dosage are being shared
 
-*** Agenda next meeting 16/6/2026
+### Agenda next meeting 16/6/2026
 - update on issue 320
 - feedback on FHIR-A-THON testing
 - updates on examples on medication line & medication prescription
