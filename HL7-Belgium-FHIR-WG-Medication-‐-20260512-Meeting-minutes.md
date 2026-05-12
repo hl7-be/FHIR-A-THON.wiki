@@ -1,50 +1,48 @@
 20260512 11AM HL7 Belgium WG Medication
 
 *** Attendees
-- Annabel Dompas (joined late)
-- Anne Nerenhausen
-- Brian Thieren
-- Cédric Louis
-- Etienne Cantineau
-- Eve Kaiser
-- José Costa Teixeira
-- Karlien Erauw
-- Kris Remory
-- Laurens Sebrechts
-- Marie-Alexandra Lambot
-- Philippe Baise
-- Roel Barelds (joined later)
-- Steven Van den Berghe (joined late)
-- Tak Hoo Chak
-- Tomas Geens
-- Werner De Mulder
+-	Anne Nerenhausen
+-	Don Leonard
+-	Dries Vanstappen 
+-	Etienne Cantineau 
+-	Hans De Keersmaecker
+-	Hendrik Janssen 
+-	Jordi van Pottelbergh
+-	Karlien Erauw
+-	Koen Brouwers 
+-	Laurent Brancart
+-	Philippe Baise
+-	Roel Barelds
+-	Ruben Walraevens
 
 *** Excused
-• Charlotte Henderickx
-• Jan Pannecoeck
-• Jean-Michel Polfliet
-• Loïc Carlier
-• Tim Bogaert
-• Tom Andries
+-	Annemieke Vergauwe 
+-	Bart Rondou
+-	Emmanuelle Karagianis
+-	Jan Lenie
+-	Jean-Michel Polfliet
+-	Jens Penny
+-	José Costa Teixeira
+-	Thomas Van Langendonck
 
 *** Minutes
--  Looking into https://github.com/hl7-be/core-clinical/issues/133 : we decide to defer it and rediscuss while working on next release/publication
--  BeProblem : will be moved to publication soon – targeted publication date end of April 2026 – as it needs to be
-::-  logical model: is missing, will be added soon
- ::-  FHIR IG: see here https://build.fhir.org/ig/hl7-be/core-clinical/branches/release-candidate/StructureDefinition-be-problem.html) has been aligned with the business documentation , which is available here https://github.com/hl7-be/core-clinical/issues/132 
+-	Issue https://github.com/hl7-be/medication/issues/320 
+o	Difficult to discuss with José being absent
+-	Examples on Medication Line are presented by the VIDIS team (Laurent)
+o	related issue https://github.com/hl7-be/medication/issues/321
+o	business rules are still being worked on at RIZIV/INAMI end
 
--  Reviewing BeDocument profile within patient-dossier
-::-  logical model is here: https://build.fhir.org/ig/hl7-be/patient-dossier/StructureDefinition-BeModelDocument.html
-::-  FHIR profile is here: 
-::-  business documentation is still missing, will be worked by RIZIV/INAMI, objective is to have a version in 2 weeks
--  Presentation of the business documentation on Device by RIZIV/INAMI
-::-  available here: https://github.com/hl7-be/patient-dossier/issues/5
+-	example is being presented and discussed:
+- CTI extended code 
+- Remark from GP soft that VMP code can also be used
+- Should medication line be checked with the VMP group ? yes, but if it is not there, we might have a not so performant system
+- Discussion on CNK-codes: it is possible to have multiple products with same CNK-code
+- Examples of dosage are being shared
 
-
-*** Agenda next week 11/3/2026
--  is logical model of BeProblem now available ? José ?
--  progress on BeDocument: bus doc available yet ? RIZIV/INAMI ?
--  continuation of presentation of bus doc of device – by RIZIV/INAMI – Cédric Louis
--  https://github.com/hl7-be/core-clinical/issues/131 : is this now clarified by José to Werner ?
--  look into BeEncounter (low priority)
+*** Agenda next meeting 16/6/2026
+- update on issue 320
+- feedback on FHIR-A-THON testing
+- updates on examples on medication line & medication prescription
+- update on VMP group instead of CTI-extended 
+- updates on business rules by VIDIS team ?
 
