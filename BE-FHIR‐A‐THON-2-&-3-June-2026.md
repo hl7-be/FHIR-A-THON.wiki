@@ -1,8 +1,9 @@
 # Here you can find all practical & technical details about the BE FHIR-A-THON happening on 2 & 3 June 2026
 * WIFI
-> name:
-> password: 
+   * name: xxx (tbc)
+   * password: xyz (tbc)
 
+* Any issue onsite/HELPLINE : 0492 97 99 08 (Karlien Erauw)
 * Participants list & table number
 * Scheme of tables
 
