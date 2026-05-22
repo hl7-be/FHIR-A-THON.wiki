@@ -4,13 +4,19 @@
    * password: xyz (tbc)
 
 * Any issue onsite/HELPLINE : 0492 97 99 08 (Karlien Erauw)
-* Participants list & table number
-* Scheme of tables
+* Participants list & table number: tbc
+* Scheme of tables: tbc
+
+* Please note that the testing floor in Acte 3 will close **at 5.45PM on Tuesday and at 4.30PM on Wednesday**. It is **open as from 8AM **in the morning.
 
 ## Lunch Details
 * every day at noon
-* outside terrace: follow the signs
+* on outside terrace: follow the signs
 * Drinks are self-service (no fixed timings for coffee breaks - continuous)
+
+## Closing Plenary & Networking cocktail Details
+* on Wednesday at 4.30PM
+* on outside terrace: follow the signs
 
 ## Workshops Details
 * eReferral: Dokter Jack - date & time TBC
