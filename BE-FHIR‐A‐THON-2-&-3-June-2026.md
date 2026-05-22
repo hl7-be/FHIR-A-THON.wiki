@@ -1,4 +1,5 @@
-## Here you can find all practical & technical details about the BE FHIR-A-THON happening on 2 & 3 June 2026
+### _Here you can find all practical & technical details about the BE FHIR-A-THON happening on 2 & 3 June 2026_
+
 * WIFI
    * name: xxx (tbc)
    * password: xyz (tbc)
