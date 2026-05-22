@@ -23,7 +23,7 @@
 * eReferral: Dokter Jack - date & time TBC
 * PSS Radiology: Dokter Jack - date & time TBC
 * Be ProblemList: Little Cinema - Wednesday 3 June at 2PM
-* Note that you have to go outside to go to the meeting rooms Little Cinema and Dokter Spark: follow the signs
+* Note that you have to go **outside** to go to the meeting rooms Little Cinema and Dokter Spark: follow the signs
 
 ## Informal meetings
 * please use the mezzanine upstairs of Acte 3
