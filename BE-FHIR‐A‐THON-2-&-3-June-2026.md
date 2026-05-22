@@ -1,4 +1,4 @@
-# Here you can find all practical & technical details about the BE FHIR-A-THON happening on 2 & 3 June 2026
+## Here you can find all practical & technical details about the BE FHIR-A-THON happening on 2 & 3 June 2026
 * WIFI
    * name: xxx (tbc)
    * password: xyz (tbc)
@@ -7,7 +7,21 @@
 * Participants list & table number
 * Scheme of tables
 
-## Test Ateliers Details
+## Lunch Details
+* every day at noon
+* outside terrace: follow the signs
+* Drinks are self-service (no fixed timings for coffee breaks - continuous)
+
+## Workshops Details
+* eReferral: Dokter Jack - date & time TBC
+* PSS Radiology: Dokter Jack - date & time TBC
+* Be ProblemList: Little Cinema - Wednesday 3 June at 2PM
+* Note that you have to go outside to go to the meeting rooms Little Cinema and Dokter Spark: follow the signs
+
+## Informal meetings
+* please use the mezzanine upstairs of Acte 3
+
+## Test Ateliers Technical Details
 * RSW test ateliers: [see all details here](https://conf.reseausantewallon.be/display/DOCPUB/BE-FHIR-A-THON+2026)
 * Vitalink test ateliers: [see all details here](https://vitalink.be/be-fhir-a-thon-2-3-juni-2026-test-en-voorbereidingsdocumentatie)
 * RIZIV/INAMI PSS Antimicrobial test atelier:
