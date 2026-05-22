@@ -26,7 +26,7 @@
 * Note that you have to go **outside** to go to the meeting rooms Little Cinema and Dokter Spark: follow the signs
 
 ## Informal meetings
-* please use the mezzanine upstairs of Acte 3
+* Feel free to use the mezzanine upstairs of Acte 3
 
 ## Test Ateliers Technical Details
 * RSW test ateliers: [see all details here](https://conf.reseausantewallon.be/display/DOCPUB/BE-FHIR-A-THON+2026)
