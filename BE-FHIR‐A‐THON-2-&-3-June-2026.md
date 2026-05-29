@@ -1,12 +1,12 @@
 ### _Here you can find all practical & technical details about the BE FHIR-A-THON happening on 2 & 3 June 2026 at Acte 3, Braine L'Alleud_
 
 * WIFI
-   * name: xxx (tbc)
-   * password: xyz (tbc)
+   * name: Agoria
+   * password: Agoria1420!
 
 * Any issue onsite/HELPLINE : 0492 97 99 08 (Karlien Erauw)
-* Participants list & table number: tbc
-* Scheme of tables: tbc
+* Participants list, including assigned table 
+* Scheme of tables1
 
 * Please note that the testing floor in Acte 3 will close **at 5.45PM on Tuesday and at 4.30PM on Wednesday**. It is **open as from 8AM** in the morning.
 
