@@ -29,15 +29,24 @@
 * on Wednesday at 4.30PM
 * on outside terrace: follow the signs
 
+## eHealth Digital Test Environment
+* [check out all details here](https://github.com/hl7-be/FHIR-A-THON/wiki/BE-eHealth-Digital-Test-Environment-%E2%80%90-BE-FHIR%E2%80%90A%E2%80%90THON-2026)
+
 ## Test Ateliers Technical Details
 * RSW test ateliers: [see all details here](https://conf.reseausantewallon.be/display/DOCPUB/BE-FHIR-A-THON+2026)
 * Vitalink test ateliers: [see all details here](https://vitalink.be/be-fhir-a-thon-2-3-juni-2026-test-en-voorbereidingsdocumentatie)
-* RIZIV/INAMI PSS Antimicrobial test atelier
+* RIZIV/INAMI PSS Antimicrobial test atelier: [see all details here](https://github.com/smals-belgium/shared-prescription-search-support)
 * RIZIV/INAMI - eHealth Medication test atelier
-* FPS Health Ontoserver test atelier
+* FPS Health Ontoserver test atelier: [see test cases here](https://drive.google.com/file/d/15sUtcyJyznPGrOho7WTu2L5TDcbY4LVM/view?usp=sharing)
 * RIZIV/INAMI eReferral Nurses test atelier
 * RIZIV/INAMI PSS and eReferral Radiology test atelier
+* FPS Health Cross-Over Projects
+*** SHIFT2FAITH project: [see detailed description here](https://drive.google.com/file/d/1Eoxuqy4VEZrb3OK0LP6y0C0Fk_w4lXn7/view?usp=sharing)
 * HL7 Belgium test ateliers
+*** Federated FHIR exchange test atelier: [see detailed description here](https://drive.google.com/file/d/1LFvBX_iw3qimvO-f6IWvbtUwlodRGvr1/view?usp=sharing)
+*** Medical Imaging MADO test atelier
+*** UZ Leuven/Tiro
+*** AI agent test atelier
 
 <img width="455" height="91" alt="EU_logo" src="https://github.com/user-attachments/assets/cabf24e4-d784-4036-aab9-0e20065687fc" />
 
