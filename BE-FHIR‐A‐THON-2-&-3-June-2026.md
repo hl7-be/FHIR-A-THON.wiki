@@ -6,7 +6,7 @@
 
 * Any issue onsite/HELPLINE : 0492 97 99 08 (Karlien Erauw)
 * [Participants list, including assigned table](https://docs.google.com/spreadsheets/d/1oScZIA4hl7bgx6uqiiBtAhchpvXgKXC3/edit?usp=sharing&ouid=100416226047887446841&rtpof=true&sd=true)
-* Scheme of tables
+* [Scheme of tables](https://drive.google.com/file/d/14rAI7cl9rHVWkK9knTqBKTPAZTnZQV3g/view?usp=sharing)
 
 * Please note that the testing floor in Acte 3 will close **at 5.45PM on Tuesday and at 4.30PM on Wednesday**. It is **open as from 8AM** in the morning.
 
@@ -15,18 +15,19 @@
 * on outside terrace: follow the signs
 * Drinks are self-service (no fixed timings for coffee breaks - continuously)
 
-## Closing Plenary & Networking cocktail Details
-* on Wednesday at 4.30PM
-* on outside terrace: follow the signs
-
 ## Workshops Details
-* eReferral: Dokter Jack - date & time TBC
-* PSS Radiology: Dokter Jack - date & time TBC
-* Be ProblemList: Little Cinema - Wednesday 3 June at 2PM
-* Note that you have to go **outside** to go to the meeting rooms Little Cinema and Dokter Spark: follow the signs
+* **HL7 Belgium test ateliers**: Mezzanine (upstairs Acte 3) - Tuesday 2 June at 10.15AM
+* RIZIV/INAMI **eReferral Home Nursing**: Dokter Jack - Tuesday 2 June at 11AM
+* RIZIV/INAMI eReferral & PSS **Radiology**: Dokter Jack - Tuesday 2 June at 2PM
+* **Be ProblemList**: Cinema - Wednesday 3 June at 2PM
+* Note that you have to go **outside** to go to the meeting rooms Cinema and Dokter Jack: follow the signs
 
 ## Informal meetings
 * Feel free to use the mezzanine upstairs of Acte 3
+
+## Closing Plenary & Networking Cocktail Details
+* on Wednesday at 4.30PM
+* on outside terrace: follow the signs
 
 ## Test Ateliers Technical Details
 * RSW test ateliers: [see all details here](https://conf.reseausantewallon.be/display/DOCPUB/BE-FHIR-A-THON+2026)
