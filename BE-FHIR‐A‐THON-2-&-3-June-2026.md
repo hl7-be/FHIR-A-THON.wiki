@@ -5,15 +5,15 @@
    * password: Agoria1420!
 
 * Any issue onsite/HELPLINE : 0492 97 99 08 (Karlien Erauw)
-* Participants list, including assigned table 
-* Scheme of tables1
+* [Participants list, including assigned table](https://docs.google.com/spreadsheets/d/1oScZIA4hl7bgx6uqiiBtAhchpvXgKXC3/edit?usp=sharing&ouid=100416226047887446841&rtpof=true&sd=true)
+* Scheme of tables
 
 * Please note that the testing floor in Acte 3 will close **at 5.45PM on Tuesday and at 4.30PM on Wednesday**. It is **open as from 8AM** in the morning.
 
 ## Lunch Details
 * every day at noon (until 1.30PM)
 * on outside terrace: follow the signs
-* Drinks are self-service (no fixed timings for coffee breaks - continuous)
+* Drinks are self-service (no fixed timings for coffee breaks - continuously)
 
 ## Closing Plenary & Networking cocktail Details
 * on Wednesday at 4.30PM
@@ -37,4 +37,8 @@
 * RIZIV/INAMI eReferral Nurses test atelier
 * RIZIV/INAMI PSS and eReferral Radiology test atelier
 * HL7 Belgium test ateliers
+
+<img width="455" height="91" alt="EU_logo" src="https://github.com/user-attachments/assets/cabf24e4-d784-4036-aab9-0e20065687fc" />
+
+
 
