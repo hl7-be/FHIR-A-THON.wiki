@@ -40,13 +40,18 @@
 * FPS Health Ontoserver test atelier: [see test cases here](https://drive.google.com/file/d/15sUtcyJyznPGrOho7WTu2L5TDcbY4LVM/view?usp=sharing)
 * RIZIV/INAMI eReferral Nurses test atelier
 * RIZIV/INAMI PSS and eReferral Radiology test atelier
-* FPS Health Cross-Over Projects
-*** SHIFT2FAITH project: [see detailed description here](https://drive.google.com/file/d/1Eoxuqy4VEZrb3OK0LP6y0C0Fk_w4lXn7/view?usp=sharing)
+* FPS Health Cross-Over Projects: SHIFT2FAITH project: [see detailed description here](https://drive.google.com/file/d/1Eoxuqy4VEZrb3OK0LP6y0C0Fk_w4lXn7/view?usp=sharing)
 * HL7 Belgium test ateliers
-*** Federated FHIR exchange test atelier: [see detailed description here](https://drive.google.com/file/d/1LFvBX_iw3qimvO-f6IWvbtUwlodRGvr1/view?usp=sharing)
-*** Medical Imaging MADO test atelier
-*** UZ Leuven/Tiro
-*** AI agent test atelier
+
+Federated FHIR exchange test atelier: [see detailed description here](https://drive.google.com/file/d/1LFvBX_iw3qimvO-f6IWvbtUwlodRGvr1/view?usp=sharing)
+
+Medical Imaging MADO test atelier
+
+UZ Leuven/Tiro
+
+AI agent test atelier
+
+
 
 <img width="455" height="91" alt="EU_logo" src="https://github.com/user-attachments/assets/cabf24e4-d784-4036-aab9-0e20065687fc" />
 
