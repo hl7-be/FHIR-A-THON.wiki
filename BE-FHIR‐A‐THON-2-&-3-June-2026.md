@@ -33,11 +33,14 @@
 * [check out all details here](https://github.com/hl7-be/FHIR-A-THON/wiki/BE-eHealth-Digital-Test-Environment-%E2%80%90-BE-FHIR%E2%80%90A%E2%80%90THON-2026)
 
 ## Test Ateliers Technical Details
-* **RSW** test ateliers: [see all details here](https://conf.reseausantewallon.be/display/DOCPUB/BE-FHIR-A-THON+2026)
-* **Vitalink** test ateliers: [see all details here](https://vitalink.be/be-fhir-a-thon-2-3-juni-2026-test-en-voorbereidingsdocumentatie)
-* RIZIV/INAMI **PSS Antimicrobial** test atelier: [see all details here](https://github.com/smals-belgium/shared-prescription-search-support)
-* RIZIV/INAMI - eHealth **Medication** test atelier: [see test cases here](https://docs.google.com/spreadsheets/d/1sNjJGGQ8YGCowRWLhbtNH6S5VQYWrHF3/edit?usp=sharing&ouid=100416226047887446841&rtpof=true&sd=true)
-* FPS Health - **NRC Ontoserver** test atelier: 
+#### **RSW** test ateliers: [see all details here](https://conf.reseausantewallon.be/display/DOCPUB/BE-FHIR-A-THON+2026)
+#### **Vitalink** test ateliers: [see all details here](https://vitalink.be/be-fhir-a-thon-2-3-juni-2026-test-en-voorbereidingsdocumentatie)
+#### RIZIV/INAMI **PSS Antimicrobial** test atelier: [see all details here](https://github.com/smals-belgium/shared-prescription-search-support)
+#### RIZIV/INAMI - eHealth **Medication** test atelier: 
+   1. Getting started & Survival guide: [check it out there](https://docs.google.com/document/d/1-Y7kJ6WBm2lQBfwhRoY1SSqDHudiHNxC/edit?usp=sharing&ouid=100416226047887446841&rtpof=true&sd=true) 
+   2. Check carefully the business rules for Medication Request, Medication Line and Dosage, [available here](https://docs.google.com/document/d/1-Y7kJ6WBm2lQBfwhRoY1SSqDHudiHNxC/edit?usp=sharing&ouid=100416226047887446841&rtpof=true&sd=true)
+   3. [See test scenarios here](https://docs.google.com/spreadsheets/d/1sNjJGGQ8YGCowRWLhbtNH6S5VQYWrHF3/edit?usp=sharing&ouid=100416226047887446841&rtpof=true&sd=true)
+#### FPS Health - **NRC Ontoserver** test atelier: 
    1. how to register for access and connect to NTS – National Terminology Server
    2. how to consume the Belgian edition of SNOMED CT
    3. how to explore concept hierarchies/relationships
@@ -46,16 +49,16 @@
    5. Install and configure the [DTS – Dockerized (local) Terminology Server](https://github.com/ehealthplatformstandards/snowstorm-local)
    6. Setting up technical synchronization between the Belgian NTS and the DTS for any terminology updates
    7. [See test cases here](https://drive.google.com/file/d/15sUtcyJyznPGrOho7WTu2L5TDcbY4LVM/view?usp=sharing)
-* RIZIV/INAMI **eReferral Home Nursing** test atelier: [all details are here](https://github.com/hl7-be/FHIR-A-THON/wiki/RIZIV%E2%80%90INAMI-eReferral-test-atelier)
+#### RIZIV/INAMI **eReferral Home Nursing** test atelier: [all details are here](https://github.com/hl7-be/FHIR-A-THON/wiki/RIZIV%E2%80%90INAMI-eReferral-test-atelier)
    1. Test cases for Prescribers: [see here](https://docs.google.com/document/d/1_tQ2sKYIQ3d0OEVXi_xzYuclpqK7oYlj/edit?usp=sharing&ouid=100416226047887446841&rtpof=true&sd=true)
    2. Test cases for Caregivers: [see here](https://docs.google.com/document/d/1rgeZZDmQ-WWiZkdreLkysE5g0aLCtBtP/edit?usp=sharing&ouid=100416226047887446841&rtpof=true&sd=true)
    3. Test scenarios Web Components: [see here](https://docs.google.com/document/d/1mVsmlCNjZ_85wvXsvtjxUbB5fxT0SHrA/edit?usp=sharing&ouid=100416226047887446841&rtpof=true&sd=true)
-* RIZIV/INAMI **PSS Radiology** test atelier: 
+#### RIZIV/INAMI **PSS Radiology** test atelier: 
    1. Target group: Physicians, Dentists, Pharmacists, Midwives, Organizations
    2. Technical Tests – API FHIR: basic token verification & IAM Connect token exchange - see all details in the [Integration Guide](https://github.com/smals-belgium/shared-prescription-search-support/blob/master/PSS_Integration_guide_v1.9.pdf)
    3. Functional Tests – API FHIR (PSSr): generate PSS (QSI) recommendations across multiple practical scenarios, [see test cases here](https://docs.google.com/spreadsheets/d/1ewO-UUXYZKfdNL5tR0KeqUgSp3wcw9t3/edit?usp=sharing&ouid=100416226047887446841&rtpof=true&sd=true)
-* FPS Health Cross-Over Projects: **SHIFT2FAITH** project: [detailed description of testing cases are available here](https://drive.google.com/file/d/1Eoxuqy4VEZrb3OK0LP6y0C0Fk_w4lXn7/view?usp=sharing)
-* **HL7 Belgium** test ateliers
+#### FPS Health Cross-Over Projects: **SHIFT2FAITH** project: [detailed description of testing cases are available here](https://drive.google.com/file/d/1Eoxuqy4VEZrb3OK0LP6y0C0Fk_w4lXn7/view?usp=sharing)
+#### **HL7 Belgium** test ateliers
    1. Federated FHIR exchange test atelier: [see detailed description here](https://drive.google.com/file/d/1LFvBX_iw3qimvO-f6IWvbtUwlodRGvr1/view?usp=sharing)
    2. From forms to FHIR: definition-based extraction in Belgian healthcare: [see scope, use cases and test scenarios here](https://drive.google.com/file/d/1JLdkgbbKnVIUP2BLzbTAyYQj3u9Iu9jr/view?usp=sharing)
    3. AI patient intake axtracting FHIR data test atelier: [see details here](https://drive.google.com/file/d/1coIPWimz-RB9gRDPw-0ZuLMJlOdGdxE1/view?usp=sharing)
