@@ -37,7 +37,15 @@
 * **Vitalink** test ateliers: [see all details here](https://vitalink.be/be-fhir-a-thon-2-3-juni-2026-test-en-voorbereidingsdocumentatie)
 * RIZIV/INAMI **PSS Antimicrobial** test atelier: [see all details here](https://github.com/smals-belgium/shared-prescription-search-support)
 * RIZIV/INAMI - eHealth **Medication** test atelier: [see test cases here](https://docs.google.com/spreadsheets/d/1sNjJGGQ8YGCowRWLhbtNH6S5VQYWrHF3/edit?usp=sharing&ouid=100416226047887446841&rtpof=true&sd=true)
-* FPS Health **Ontoserver** test atelier: [see test cases here](https://drive.google.com/file/d/15sUtcyJyznPGrOho7WTu2L5TDcbY4LVM/view?usp=sharing)
+* FPS Health - **NRC Ontoserver** test atelier: 
+   1. how to register for access and connect to NTS – National Terminology Server
+   2. how to consume the Belgian edition of SNOMED CT
+   3. how to explore concept hierarchies/relationships
+   4. how to retrieve/expand/filter a Valueset
+       > [A Quick start guide and official documentation can be found on the the Belgian NRC Portal](https://apps.health.belgium.be/terminology-portal/solutions/terminology-services/nl)
+   5. Install and configure the [DTS – Dockerized (local) Terminology Server](https://github.com/ehealthplatformstandards/snowstorm-local)
+   6. Setting up technical synchronization between the Belgian NTS and the DTS for any terminology updates
+   7. [See test cases here](https://drive.google.com/file/d/15sUtcyJyznPGrOho7WTu2L5TDcbY4LVM/view?usp=sharing)
 * RIZIV/INAMI **eReferral Home Nursing** test atelier: [all details are here](https://github.com/hl7-be/FHIR-A-THON/wiki/RIZIV%E2%80%90INAMI-eReferral-test-atelier)
    1. Test cases for Prescribers: [see here](https://docs.google.com/document/d/1_tQ2sKYIQ3d0OEVXi_xzYuclpqK7oYlj/edit?usp=sharing&ouid=100416226047887446841&rtpof=true&sd=true)
    2. Test cases for Caregivers: [see here](https://docs.google.com/document/d/1rgeZZDmQ-WWiZkdreLkysE5g0aLCtBtP/edit?usp=sharing&ouid=100416226047887446841&rtpof=true&sd=true)
