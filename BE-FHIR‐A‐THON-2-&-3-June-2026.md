@@ -20,7 +20,8 @@
 * RIZIV/INAMI **eReferral Home Nursing**: Dokter Jack - Tuesday 2 June at 11AM
 * RIZIV/INAMI eReferral & PSS **Radiology**: Dokter Jack - Tuesday 2 June at 2PM
 * **Be ProblemList**: Cinema - Wednesday 3 June at 2PM, see [agenda/theses in NL here](https://drive.google.com/file/d/19CTWVmWxr5S-g9DK1HiDHk2VlDobp_6p/view?usp=sharing) and [in English here](https://drive.google.com/file/d/1uIb_H5jRoFgkfMvZqdZZlm8naIwm6ANR/view?usp=sharing) 
-* Note that you have to go **outside** to go to the meeting rooms Cinema and Dokter Jack: follow the signs
+
+➡ Note that you have to go **outside** to go to the meeting rooms Cinema and Dokter Jack: follow the signs
 
 ## Informal meetings
 * Feel free to use the mezzanine upstairs of Acte 3
@@ -62,7 +63,9 @@
    1. Federated FHIR exchange test atelier: [see detailed description here](https://drive.google.com/file/d/1LFvBX_iw3qimvO-f6IWvbtUwlodRGvr1/view?usp=sharing)
    2. From forms to FHIR: definition-based extraction in Belgian healthcare: [see scope, use cases and test scenarios here](https://drive.google.com/file/d/1JLdkgbbKnVIUP2BLzbTAyYQj3u9Iu9jr/view?usp=sharing)
    3. AI patient intake axtracting FHIR data test atelier: [see details here](https://drive.google.com/file/d/1coIPWimz-RB9gRDPw-0ZuLMJlOdGdxE1/view?usp=sharing)
-   4. Medical Imaging MADO test atelier: [see details here](https://drive.google.com/file/d/1coIPWimz-RB9gRDPw-0ZuLMJlOdGdxE1/view?usp=sharing)
+   4. viBE you way into EHDS Medical Imaging test atelier: [see details here](https://docs.google.com/document/d/1y-orZDHHoRZaxktAV3ziAPhcCPIkFIUx/edit?usp=sharing&ouid=100416226047887446841&rtpof=true&sd=true)
+
+
 
 
 
