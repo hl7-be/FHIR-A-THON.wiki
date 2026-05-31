@@ -19,7 +19,7 @@
 * **HL7 Belgium test ateliers**: Mezzanine (upstairs Acte 3) - Tuesday 2 June at 10.15AM
 * RIZIV/INAMI **eReferral Home Nursing**: Dokter Jack - Tuesday 2 June at 11AM
 * RIZIV/INAMI eReferral & PSS **Radiology**: Dokter Jack - Tuesday 2 June at 2PM
-* **Be ProblemList**: Cinema - Wednesday 3 June at 2PM
+* **Be ProblemList**: Cinema - Wednesday 3 June at 2PM, see [agenda/theses in NL here](https://drive.google.com/file/d/19CTWVmWxr5S-g9DK1HiDHk2VlDobp_6p/view?usp=sharing) and [in English here](https://drive.google.com/file/d/1uIb_H5jRoFgkfMvZqdZZlm8naIwm6ANR/view?usp=sharing) 
 * Note that you have to go **outside** to go to the meeting rooms Cinema and Dokter Jack: follow the signs
 
 ## Informal meetings
@@ -40,16 +40,12 @@
 * FPS Health Ontoserver test atelier: [see test cases here](https://drive.google.com/file/d/15sUtcyJyznPGrOho7WTu2L5TDcbY4LVM/view?usp=sharing)
 * RIZIV/INAMI eReferral Nurses test atelier
 * RIZIV/INAMI PSS and eReferral Radiology test atelier
-* FPS Health Cross-Over Projects: SHIFT2FAITH project: [see detailed description here](https://drive.google.com/file/d/1Eoxuqy4VEZrb3OK0LP6y0C0Fk_w4lXn7/view?usp=sharing)
+* FPS Health Cross-Over Projects: SHIFT2FAITH project: [detailed description of testing cases are available here](https://drive.google.com/file/d/1Eoxuqy4VEZrb3OK0LP6y0C0Fk_w4lXn7/view?usp=sharing)
 * HL7 Belgium test ateliers
-
-Federated FHIR exchange test atelier: [see detailed description here](https://drive.google.com/file/d/1LFvBX_iw3qimvO-f6IWvbtUwlodRGvr1/view?usp=sharing)
-
-Medical Imaging MADO test atelier
-
-UZ Leuven/Tiro
-
-AI agent test atelier
+   1. Federated FHIR exchange test atelier: [see detailed description here](https://drive.google.com/file/d/1LFvBX_iw3qimvO-f6IWvbtUwlodRGvr1/view?usp=sharing)
+   2. From forms to FHIR: definition-based extraction in Belgian healthcare: [see scope, use cases and test scenarios here](https://drive.google.com/file/d/1JLdkgbbKnVIUP2BLzbTAyYQj3u9Iu9jr/view?usp=sharing)
+   3. AI patient intake axtracting FHIR data test atelier: [see details here](https://drive.google.com/file/d/1coIPWimz-RB9gRDPw-0ZuLMJlOdGdxE1/view?usp=sharing)
+   4. Medical Imaging MADO test atelier: [see details here](https://drive.google.com/file/d/1coIPWimz-RB9gRDPw-0ZuLMJlOdGdxE1/view?usp=sharing)
 
 
 
