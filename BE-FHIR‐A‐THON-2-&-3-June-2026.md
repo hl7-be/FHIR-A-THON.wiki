@@ -31,24 +31,24 @@
 * On outside terrace: follow the signs
 
 ## eHealth Digital Test Environment
-* [check out all details here](https://github.com/hl7-be/FHIR-A-THON/wiki/BE-eHealth-Digital-Test-Environment-%E2%80%90-BE-FHIR%E2%80%90A%E2%80%90THON-2026)
+* [Check out all details here](https://github.com/hl7-be/FHIR-A-THON/wiki/BE-eHealth-Digital-Test-Environment-%E2%80%90-BE-FHIR%E2%80%90A%E2%80%90THON-2026)
 
 ## Test Ateliers Technical Details
 #### **RSW** test ateliers
-* [see all details here](https://conf.reseausantewallon.be/display/DOCPUB/BE-FHIR-A-THON+2026)
+* [See all details here](https://conf.reseausantewallon.be/display/DOCPUB/BE-FHIR-A-THON+2026)
 #### **Vitalink** test ateliers
-* [see all details here](https://vitalink.be/be-fhir-a-thon-2-3-juni-2026-test-en-voorbereidingsdocumentatie)
+* [See all details here](https://vitalink.be/be-fhir-a-thon-2-3-juni-2026-test-en-voorbereidingsdocumentatie)
 #### RIZIV/INAMI **PSS Antimicrobial** test atelier
-* [see all details here](https://github.com/smals-belgium/shared-prescription-search-support)
+* [See all details here](https://github.com/smals-belgium/shared-prescription-search-support)
 #### RIZIV/INAMI - eHealth **Medication** test atelier: 
    1. Getting started & Survival guide: [check it out there](https://docs.google.com/document/d/1-Y7kJ6WBm2lQBfwhRoY1SSqDHudiHNxC/edit?usp=sharing&ouid=100416226047887446841&rtpof=true&sd=true) 
    2. Check carefully the business rules for Medication Request, Medication Line and Dosage, [available here](https://docs.google.com/document/d/1-Y7kJ6WBm2lQBfwhRoY1SSqDHudiHNxC/edit?usp=sharing&ouid=100416226047887446841&rtpof=true&sd=true)
    3. [See test scenarios here](https://docs.google.com/spreadsheets/d/1sNjJGGQ8YGCowRWLhbtNH6S5VQYWrHF3/edit?usp=sharing&ouid=100416226047887446841&rtpof=true&sd=true)
 #### FPS Health - **NRC Ontoserver** test atelier: 
-   1. how to register for access and connect to NTS – National Terminology Server
-   2. how to consume the Belgian edition of SNOMED CT
-   3. how to explore concept hierarchies/relationships
-   4. how to retrieve/expand/filter a Valueset
+   1. How to register for access and connect to NTS – National Terminology Server
+   2. How to consume the Belgian edition of SNOMED CT
+   3. How to explore concept hierarchies/relationships
+   4. How to retrieve/expand/filter a Valueset
        > [A Quick start guide and official documentation can be found on the the Belgian NRC Portal](https://apps.health.belgium.be/terminology-portal/solutions/terminology-services/nl)
    5. Install and configure the [DTS – Dockerized (local) Terminology Server](https://github.com/ehealthplatformstandards/snowstorm-local)
    6. Setting up technical synchronization between the Belgian NTS and the DTS for any terminology updates
