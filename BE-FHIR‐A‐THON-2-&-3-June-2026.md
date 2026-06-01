@@ -58,12 +58,12 @@
    1. Target group: Physicians, Dentists, Pharmacists, Midwives, Organizations
    2. Technical Tests – API FHIR: basic token verification & IAM Connect token exchange - see all details in the [Integration Guide](https://github.com/smals-belgium/shared-prescription-search-support/blob/master/PSS_Integration_guide_v1.9.pdf)
    3. Functional Tests – API FHIR (PSSr): generate PSS (QSI) recommendations across multiple practical scenarios, [see test cases here](https://docs.google.com/spreadsheets/d/1ewO-UUXYZKfdNL5tR0KeqUgSp3wcw9t3/edit?usp=sharing&ouid=100416226047887446841&rtpof=true&sd=true)
-#### FPS Health Cross-Over Projects: **SHIFT2FAITH** project: [detailed description of testing cases are available here](https://drive.google.com/file/d/1Eoxuqy4VEZrb3OK0LP6y0C0Fk_w4lXn7/view?usp=sharing)
+#### FPS Health Cross-Over Projects: **SHIFT2FAITH** project: [detailed description of testing cases are available here](https://drive.google.com/file/d/1Eoxuqy4VEZrb3OK0LP6y0C0Fk_w4lXn7/view?usp=sharing) - Contactpersons: Hanne Paret & Tom De Caluwé
 #### **HL7 Belgium** test ateliers
-   1. Federated FHIR exchange test atelier: [see detailed description here](https://drive.google.com/file/d/1LFvBX_iw3qimvO-f6IWvbtUwlodRGvr1/view?usp=sharing)
-   2. From forms to FHIR: definition-based extraction in Belgian healthcare: [see scope, use cases and test scenarios here](https://drive.google.com/file/d/1JLdkgbbKnVIUP2BLzbTAyYQj3u9Iu9jr/view?usp=sharing)
-   3. AI patient intake axtracting FHIR data test atelier: [see details here](https://drive.google.com/file/d/1coIPWimz-RB9gRDPw-0ZuLMJlOdGdxE1/view?usp=sharing)
-   4. viBE you way into EHDS Medical Imaging test atelier: [see details here](https://docs.google.com/document/d/1y-orZDHHoRZaxktAV3ziAPhcCPIkFIUx/edit?usp=sharing&ouid=100416226047887446841&rtpof=true&sd=true)
+   1. Federated FHIR exchange test atelier: [see detailed description here](https://drive.google.com/file/d/1LFvBX_iw3qimvO-f6IWvbtUwlodRGvr1/view?usp=sharing) - Contactpersons: Hanne Paret & Tom De Caluwé
+   2. From forms to FHIR: definition-based extraction in Belgian healthcare: [see scope, use cases and test scenarios here](https://drive.google.com/file/d/1JLdkgbbKnVIUP2BLzbTAyYQj3u9Iu9jr/view?usp=sharing) Contactpersons: Annabel Dompas & Axel Vanraes
+   3. AI patient intake axtracting FHIR data test atelier: [see details here](https://drive.google.com/file/d/1coIPWimz-RB9gRDPw-0ZuLMJlOdGdxE1/view?usp=sharing) - Contactperson: Stan Callewaert
+   4. viBE you way into EHDS Medical Imaging test atelier: [see details here](https://docs.google.com/document/d/1y-orZDHHoRZaxktAV3ziAPhcCPIkFIUx/edit?usp=sharing&ouid=100416226047887446841&rtpof=true&sd=true) - Contactperson: Nick Hermans
 
 
 
