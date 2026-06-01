@@ -27,8 +27,8 @@
 * Feel free to use the mezzanine upstairs of Acte 3
 
 ## Closing Plenary & Networking Cocktail Details
-* on Wednesday at 4.30PM
-* on outside terrace: follow the signs
+* On Wednesday at 4.30PM
+* On outside terrace: follow the signs
 
 ## eHealth Digital Test Environment
 * [check out all details here](https://github.com/hl7-be/FHIR-A-THON/wiki/BE-eHealth-Digital-Test-Environment-%E2%80%90-BE-FHIR%E2%80%90A%E2%80%90THON-2026)
