@@ -67,7 +67,7 @@
 * Contactpersons: Hanne Paret & Tom De Caluwé
 #### **HL7 Belgium** test ateliers
    1. Federated FHIR exchange test atelier: [see detailed description here](https://drive.google.com/file/d/1LFvBX_iw3qimvO-f6IWvbtUwlodRGvr1/view?usp=sharing) - Contactpersons: Hanne Paret & Tom De Caluwé
-   2. From forms to FHIR: definition-based extraction in Belgian healthcare: [see scope, use cases and test scenarios here](https://drive.google.com/file/d/1JLdkgbbKnVIUP2BLzbTAyYQj3u9Iu9jr/view?usp=sharing) Contactpersons: Annabel Dompas & Axel Vanraes
+   2. From forms to FHIR: definition-based extraction in Belgian healthcare: [see scope, use cases and test scenarios here](https://drive.google.com/file/d/1JLdkgbbKnVIUP2BLzbTAyYQj3u9Iu9jr/view?usp=sharing), [github is available here](https://github.com/hl7-be/sdc-extract) - Contactpersons: Annabel Dompas & Axel Vanraes
    3. AI patient intake axtracting FHIR data test atelier: [see details here](https://drive.google.com/file/d/1coIPWimz-RB9gRDPw-0ZuLMJlOdGdxE1/view?usp=sharing) - Contactperson: Stan Callewaert
    4. viBE you way into EHDS Medical Imaging test atelier: [see details here](https://docs.google.com/document/d/1y-orZDHHoRZaxktAV3ziAPhcCPIkFIUx/edit?usp=sharing&ouid=100416226047887446841&rtpof=true&sd=true) - Contactperson: Nick Hermans
 
