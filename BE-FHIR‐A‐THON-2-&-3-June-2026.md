@@ -11,8 +11,8 @@
 * Please note that the testing floor in Acte 3 will close **at 5.45PM on Tuesday and at 4.30PM on Wednesday**. It is **open as from 8AM** in the morning.
 
 ## Lunch Details
-* every day at noon (until 1.30PM)
-* on outside terrace: follow the signs
+* Every day at noon (until 1.30PM)
+* On outside terrace: follow the signs
 * Drinks and snacks are self-service (no fixed timings for coffee breaks - continuously)
 
 ## Workshops Details
