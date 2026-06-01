@@ -69,7 +69,7 @@
 * Federated FHIR exchange test atelier: [see detailed description here](https://drive.google.com/file/d/1LFvBX_iw3qimvO-f6IWvbtUwlodRGvr1/view?usp=sharing) - Contactpersons: Hanne Paret & Tom De Caluwé
 * From forms to FHIR: definition-based extraction in Belgian healthcare: [see scope, use cases and test scenarios here](https://drive.google.com/file/d/1JLdkgbbKnVIUP2BLzbTAyYQj3u9Iu9jr/view?usp=sharing), [github is available here](https://github.com/hl7-be/sdc-extract) - Contactpersons: Annabel Dompas & Axel Vanraes
 * viBE you way into EHDS Medical Imaging test atelier: [see details here](https://docs.google.com/document/d/1y-orZDHHoRZaxktAV3ziAPhcCPIkFIUx/edit?usp=sharing&ouid=100416226047887446841&rtpof=true&sd=true) - Contactperson: Nick Hermans
-* AI patient intake axtracting FHIR data test atelier: [see details here](https://drive.google.com/file/d/1coIPWimz-RB9gRDPw-0ZuLMJlOdGdxE1/view?usp=sharing) - Contactperson: Stan Callewaert
+* AI patient intake axtracting FHIR data test atelier: [see details here](https://drive.google.com/file/d/1coIPWimz-RB9gRDPw-0ZuLMJlOdGdxE1/view?usp=sharing) - Contactperson: Ignace Maes
 1. [watch this video](https://drive.google.com/file/d/1PL5_NaY-j4etvGL534M3kP4tmCrMx8UP/view)
 2. [register here](https://squire.eu/en/fhir-a-thon)
 3. check out the [github](https://github.com/squirehealth/fhir-patient-intake-demo)
