@@ -43,7 +43,8 @@
 #### RIZIV/INAMI - eHealth **Medication** test atelier: 
    1. Getting started & Survival guide: [check it out there](https://docs.google.com/document/d/1-Y7kJ6WBm2lQBfwhRoY1SSqDHudiHNxC/edit?usp=sharing&ouid=100416226047887446841&rtpof=true&sd=true) 
    2. Check carefully the business rules for Medication Request, Medication Line and Dosage, [available here](https://docs.google.com/document/d/1-Y7kJ6WBm2lQBfwhRoY1SSqDHudiHNxC/edit?usp=sharing&ouid=100416226047887446841&rtpof=true&sd=true)
-   3. [See test scenarios here](https://docs.google.com/spreadsheets/d/1sNjJGGQ8YGCowRWLhbtNH6S5VQYWrHF3/edit?usp=sharing&ouid=100416226047887446841&rtpof=true&sd=true)
+   3. Check out [the cookbook here](https://github.com/smals-belgium/shared-digital-medication-prescription)
+   4. [See test scenarios here](https://docs.google.com/spreadsheets/d/1sNjJGGQ8YGCowRWLhbtNH6S5VQYWrHF3/edit?usp=sharing&ouid=100416226047887446841&rtpof=true&sd=true)
 #### FPS Health - **NRC Ontoserver** test atelier: 
    1. How to register for access and connect to NTS – National Terminology Server
    2. How to consume the Belgian edition of SNOMED CT
