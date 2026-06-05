@@ -17,8 +17,8 @@
 
 ## Workshops Details
 * **HL7 Belgium test ateliers**: Mezzanine (upstairs Acte 3) - Tuesday 2 June at 10.15AM
-* RIZIV/INAMI **eReferral Home Nursing**: Dokter Jack - Tuesday 2 June at 11AM
-* RIZIV/INAMI eReferral & PSS **Radiology**: Dokter Jack - Tuesday 2 June at 2PM
+* RIZIV/INAMI **eReferral Home Nursing**: Dokter Jack - Tuesday 2 June at 11AM - [presentation available here](https://drive.google.com/file/d/1Mnzpkd7tbUVAiHPqXSWPFB7hsYkLShyW/view?usp=sharing)
+* RIZIV/INAMI eReferral & PSS **Radiology**: Dokter Jack - Tuesday 2 June at 2PM - [presentation available here](https://drive.google.com/file/d/1C1uYjF1SXSU1_2B66ccAycsmGT9MZfQM/view?usp=sharing)
 * **Be ProblemList**: Cinema - Wednesday 3 June at 2PM, see [agenda/theses in NL here](https://drive.google.com/file/d/19CTWVmWxr5S-g9DK1HiDHk2VlDobp_6p/view?usp=sharing) and [in English here](https://drive.google.com/file/d/1uIb_H5jRoFgkfMvZqdZZlm8naIwm6ANR/view?usp=sharing) 
 
 ➡ Note that you have to go **outside** to go to the meeting rooms Cinema and Dokter Jack: follow the signs
