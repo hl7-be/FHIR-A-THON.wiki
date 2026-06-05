@@ -1,6 +1,7 @@
 ### Digital Test Environment – Access Information
 As part of the migration to our new Digital Test Environment (DTE) platform, please note the following important changes regarding access.
-* The platform URL has changed. Please make sure you use the new access link provided by the project team :
+* What is the Belgian DTE: [check it out here](https://drive.google.com/file/d/1to6FV7zI4pIq5-RWYQ_HXAD4FbVDqUpz/view?usp=sharing)
+* The platform URL has changed end of May 2026 ! Please make sure you use the new access link provided by the project team :
 [https://dte.ehealth.fgov.be/login](https://dte.ehealth.fgov.be/login)
 * Your existing account has been migrated. You can continue to use the same email address as before.
 * All your previously executed tests, projects, and related data have been preserved and remain available.
