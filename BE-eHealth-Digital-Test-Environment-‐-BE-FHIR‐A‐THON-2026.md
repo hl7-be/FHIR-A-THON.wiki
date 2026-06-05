@@ -26,4 +26,4 @@ Should you encounter any issues accessing the platform, please contact the suppo
 
 Thank you for your cooperation and welcome to the new Digital Test Environment.
 
-#### Contactpersons on the BE FHIR-A-THON testing floor: Jean-Michel Polfliet & Etienne Cantineau
+#### Contactpersons on the BE FHIR-A-THON testing floor: Jean-Michel Polfliet & [Etienne Cantineau](mailto:[etienne.cantineau@ehealth.fgov.be](mailto:etienne.cantineau@ehealth.fgov.be))
