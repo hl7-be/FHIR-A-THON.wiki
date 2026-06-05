@@ -16,7 +16,7 @@
 * the Agoria HealthTech activities' calendar: [available here](https://www.agoria.be/en/themes/industry-clusters/healthtech/agenda)
 
 #### Save The Dates & Register asap
-* BE FHIR-A-THON 1 & 2 June 2026: test event - [details & registration here](https://www.agoria.be/en/themes/industry-clusters/healthtech/agenda/be-fhir-a-thon-june-2026)
+* BE FHIR-A-THON 2 & 3 June 2026: test event - [details & registration here](https://www.agoria.be/en/themes/industry-clusters/healthtech/agenda/be-fhir-a-thon-june-2026)
 * EHDS-on-FHIR academy on 6 October 2026: [details & registration here](https://www.agoria.be/en/services/expertise/technical-regulations-standardisation/standardisation/agenda/agoriahl7-belgium-academy-ehds-on-fhir-1-day-academy-0)
 * Hospitals-on-FHIR community: [follow activities here](https://www.linkedin.com/company/hospitals-on-fhir/)
      * User days, Pisa, Italy on 19 & 20 October: [call for presentations is open until 6 April](https://www.linkedin.com/posts/hofuserdaysitaly2026-ehds-fhir-share-7442858320438120448-aJv9?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAApBk0BvPERjIojF6WIG9jgn5sGvq0Hp88)
