@@ -42,7 +42,7 @@
 * Status of allergy careset
 
 #### Minutes
-* BeDocument: status of when the business documentation will be available  - ETA: end of May
+* BeDocument: is very generic (flemish version of child report is based on this), status of when the business documentation will be available  - ETA: end of May
      * under BeDocument there will be Clinical report as a type of document
      * **BeClinicalReport**: business documentation is ready and is presented by RIZIV/INAMI (Tom Andries) in the meeting: see NL and FR version in https://github.com/hl7-be/patient-dossier/issues/17
      * please raise your comments in the issue 17
