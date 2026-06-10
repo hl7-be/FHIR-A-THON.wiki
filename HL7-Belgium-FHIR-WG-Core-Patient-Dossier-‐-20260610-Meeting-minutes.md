@@ -44,8 +44,8 @@
 #### Minutes
 * BeDocument: status of when the business documentation will be available  - ETA: end of May
      * under BeDocument there will be Clinical report as a type of document
-     * BeClinicalReport: presentation by RIZIV/INAMI (Tom): see NL and FR version in https://github.com/hl7-be/patient-dossier/issues/17
-
+     * **BeClinicalReport**: business documentation is ready and is presented by RIZIV/INAMI (Tom Andries) in the meeting: see NL and FR version in https://github.com/hl7-be/patient-dossier/issues/17
+     * please raise your comments in the issue 17
 
 * Device: no remarks/issue on business documentation, version 1.0 is the most recent one
      * FHIR IG of BeDevice is here: https://build.fhir.org/ig/hl7-be/core-clinical/branches/master/en/StructureDefinition-be-device.html 
