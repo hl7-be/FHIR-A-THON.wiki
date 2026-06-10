@@ -42,23 +42,24 @@
 
 #### Minutes
 * BeDocument: status of when the business documentation will be available  - ETA: end of May
-::* under BeDocument there will be Clinical report as a type of document
-::* in FHIR a document is a static snapshot/bundle of the resources of that moment
-::* BeClinicalReport: busdoc available next week
-::* BeDocument: busdoc available not known yet
+    * under BeDocument there will be Clinical report as a type of document
+    * in FHIR a document is a static snapshot/bundle of the resources of that moment
+    * BeClinicalReport: busdoc available next week
+    * BeDocument: busdoc available not known yet
 
 * Device: no remarks/issue on business documentation, version 1.0 is the most recent one
-::* BeDeviceUseStatement: fact that patient starts/stops/is using the device
-::* FHIR IG of BeDevice is here: https://build.fhir.org/ig/hl7-be/core-clinical/branches/master/en/StructureDefinition-be-device.html 
-::* FHIR IG of BeDeviceUseStatement is here: https://build.fhir.org/ig/hl7-be/core-clinical/branches/master/en/StructureDefinition-be-device-use-statement.html
+
+    * BeDeviceUseStatement: fact that patient starts/stops/is using the device
+    * FHIR IG of BeDevice is here: https://build.fhir.org/ig/hl7-be/core-clinical/branches/master/en/StructureDefinition-be-device.html 
+    * FHIR IG of BeDeviceUseStatement is here: https://build.fhir.org/ig/hl7-be/core-clinical/branches/master/en/StructureDefinition-be-device-use-statement.html
 
 * Episode of Care: no remarks/issue on business documentation, version 0.8 is the most recent one
-::* FHIR IG is here:
+    * FHIR IG is here: https://github.com/hl7-be/core-clinical/issues/139
 
 * Next meeting's date: 10 June 9AM
 
 #### Agenda next meeting: TBC
-::* BeClinicalReport: busdoc available beginning of June (by Tom Andries)
+* BeClinicalReport: busdoc available beginning of June (by Tom Andries)
 
 * Device: review logical model & FHIR IG
 * Episode of care: review logical model & FHIR IG
