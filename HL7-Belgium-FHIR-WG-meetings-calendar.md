@@ -9,3 +9,5 @@ HL7 Belgium WG Payment & Insurance: Meeting schedule & minutes will be available
 HL7 Belgium WG eReferral: Meeting schedule & minutes will be available soon
 
 HL7 Belgium WG PSS: Meeting schedule & minutes will be available soon
+
+HL7 Belgium WG Pregnancy status: Meeting schedule & minutes will be available soon
