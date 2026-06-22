@@ -10,4 +10,4 @@ HL7 Belgium WG eReferral: Meeting schedule & minutes will be available soon
 
 HL7 Belgium WG PSS: Meeting schedule & minutes will be available soon
 
-HL7 Belgium WG Pregnancy status: Meeting schedule & minutes will be available soon
+HL7 Belgium WG Pregnancy status: WG Meetings on 22 June and 29 June 2026
