@@ -1,31 +1,32 @@
 20260629 10AM HL7 Belgium WG Pregnancy status
 ### Attendees
--	Anne Nerenhausen
 -	Carine Dendauw
+-	David Op De Beeck
 -	Els Dufraimont
--	Etienne Cantineau 
 -	Evelyne Deguffroy 
 -	Hanne Vuegen
 -	Jones Mehssatou 
 -	José Costa Teixeira
 -	Karlien Erauw
+-	Veerle Michiels
+
+### Excused
+-	Anne Nerenhausen
+-	Didier Liebaert
+-	Etienne Cantineau 
 -	Katrien Scheerlinck
 -	Kris bollen
 -	Magali Verheecke
 -	Pierre Van Hoorde
--	Veerle Michiels
-
-### Excused
--	Didier Liebaert
 
 ### Minutes
--	Round table of participants
-o	participants of pilot are present (HCP and soft)
--	Carine introduces the project
-o	make pregnancy status automatically available for governmental agencies in order to automatically pay out the start amount for each expected birth
-o	eliminate the need for manual processing of pregnancy certificates
-o	care continuity and quality of care: make pregnancy status available in Vitalink FHIR as part of the Patient Summary
-o	see presentation here
+-	Presentation of FHIR logical model
+o	we have clinical observations
+o	question is now how to put this in a bundle of contained resource
+o	see [diagram here](https://drive.google.com/file/d/1DmxBHQvLvU0Mpslkxrfow5XAOqyUnBQu/view?usp=sharing)
+-	Dr Dufraimont asks a question on postpartum care
+o	this concerns a dataset and wonders if this is relevant 
+
 -	Participants are asked to provide feedback by next WG meeting
 
 ### Agenda next meeting 29/6/2026 10AM
