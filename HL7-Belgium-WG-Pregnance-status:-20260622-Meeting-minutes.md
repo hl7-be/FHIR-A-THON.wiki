@@ -21,6 +21,7 @@
 ### Minutes
 -	Round table of participants
 o	participants of pilot are present (HCP and soft)
+-	Business requirements of the project are [available here](https://docs.google.com/presentation/d/1m0BAJ1MJh6uxjAekgD3-mAnIVxLyHhkn/edit?usp=sharing&ouid=100416226047887446841&rtpof=true&sd=true)
 -	Carine introduces the project
 o	make pregnancy status automatically available for governmental agencies in order to automatically pay out the start amount for each expected birth
 o	eliminate the need for manual processing of pregnancy certificates
