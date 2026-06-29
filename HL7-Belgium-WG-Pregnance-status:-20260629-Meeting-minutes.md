@@ -28,12 +28,9 @@ Presentation of FHIR logical model:
 Dr Dufraimont asks a question on postpartum care (which concerns a dataset and wonders if this is relevant ; info will be shared with all)
 
 Technical review with Vitalink smals teams has to be done
-Issue with performer & author has to be resolved
+Issue with performer & author has to be resolved: José will do this today
 Valuesets with snomed codes are needed
 Guidance page has to be written up
-Participants are asked to provide feedback by the end of the week in roder to finalize the process
+Participants are asked to provide feedback by the end of the week. If no issues arise, this is assumed as being validated/approved by the members of the WG and the project leads will do the final steps in order to finalize the project.
 
-### Agenda next meeting 29/6/2026 10AM
-- review issues and validate the proposed way of working resources & observations)
-
-
+### Next WG meeting: only if new issues arise
