@@ -50,35 +50,22 @@
      * available here: https://github.com/hl7-be/patient-dossier/issues/18
      * looking at the careteam definition of FHIR R4 int'l: https://hl7.org/fhir/R4/careteam.html
      * discussing the elements
-     * 
-* Presentation of business documentation of Encounter by RIZIV-INAMI
+     * careplan has not yet been presented
+
+* Availability of the business documentation of Encounter by RIZIV-INAMI
      * available here: https://github.com/hl7-be/core-clinical/issues/146
+     * will be presented on 8 July or 15 July 
 
-* BeDocument: is very generic (flemish version of child report is based on this), status of when the business documentation will be available  - ETA: TBC
-     * under BeDocument there will be Clinical report as a type of document
-     * **BeClinicalReport**: business documentation is ready and is presented by RIZIV/INAMI (Tom Andries) in the meeting: see NL and FR version in https://github.com/hl7-be/patient-dossier/issues/17
-     * please raise your comments in the issue 17
-
-* Device: no remarks/issue on business documentation, version 1.0 is the most recent one
-     * FHIR IG of BeDevice is here: https://build.fhir.org/ig/hl7-be/core-clinical/branches/master/en/StructureDefinition-be-device.html 
-     * FHIR IG of BeDeviceUseStatement is here: https://build.fhir.org/ig/hl7-be/core-clinical/branches/master/en/StructureDefinition-be-device-use-statement.html
-     * validated by this WG, move towards publication following the process (WGSE - MB/BC): publication foreseen of end of Sep
-
-* Episode of Care: no remarks/issue on business documentation, version 0.8 is the most recent one
+#### Next meeting date : 8 July 9AM
+#### Next meeting schedule: one meeting on 15 July and afterwards as from 19 August
+#### Agenda next meeting: 
+* Resolution of open issues 
+* BeClinicalReport: highest report - review of incoming issues after today's presentation - present logical model & FHIR IG
+* CareTeam: presentation of business documentation by RIZIV/INAMI (Vincent Jeunen)
+* CarePlan: review of issues
+* Episode of Care: can we move forward with publication ?
      * FHIR IG is here: https://github.com/hl7-be/core-clinical/issues/139
      * validated by this WG, move towards publication following the process (WGSE - MB/BC): publication foreseen of end of Sep
-
-* Status on Allergy: https://github.com/hl7-be/allergy/issues: plan when to relaunch allergy WG
-     * clean-up of issues has been done in May
-     * meetings ongoing to move to resolution of issues
-     * most probably in September
-
-* Which other caresets are in the pipeline ?
-     * CarePlan and CareTeam: generic profiles & business documentation is being worked on by RIZIV/INAMI: need to be aligned with current existing profiles - presentation on 1 July
-
-#### Next meeting date : 1 July 9AM
-#### Agenda next meeting: 
-* BeClinicalReport: review of incoming issues after today's presentation - present logical model & FHIR IG
-* Status on Allergy: https://github.com/hl7-be/allergy/issues: plan when to relaunch allergy WG
-* CarePlan and CareTeam: generic - presentation of business documentation by RIZIV/INAMI (Vincent Jeunen)
-* status of BeEncounter
+     * any open issues? 
+* Status on Allergy: https://github.com/hl7-be/allergy/issues: plan when to relaunch allergy WG - to tackle as from mid August
+* BeEncounter: presentation of business documentation by RIZIV/INAMI (Vincent Jeunen)
