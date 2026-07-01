@@ -9,6 +9,7 @@
 * Etienne Cantineau
 * Hanne Vuegen
 * Jean-Michel Polfliet
+* José Costa Teixeira
 * Karlien Erauw
 * Kris Remory
 * Loïc Carlier
@@ -24,7 +25,6 @@
 * Eve Kaiser
 * Jan Pannecoeck
 * Joost Fierens
-* José Costa Teixeira
 * Laurens Sebrechts
 * Marcelo Romero-Cors
 * Marie-Alexandra Lambot
@@ -45,12 +45,11 @@
 * Looking at open issues
 * Presentation of FHIR IG of BeClinicalReport
 
-
 #### Minutes
 * Presentation of business documentation of CareTeam and CarePlan by RIZIV-INAMI
      * available here: https://github.com/hl7-be/patient-dossier/issues/18
-     * looking at the careteam definition of FHIR R4 int'l
-     * 
+     * looking at the careteam definition of FHIR R4 int'l: https://hl7.org/fhir/R4/careteam.html
+     * discussing the elements
      * 
 * Presentation of business documentation of Encounter by RIZIV-INAMI
      * available here: https://github.com/hl7-be/core-clinical/issues/146
