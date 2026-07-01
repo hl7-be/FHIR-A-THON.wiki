@@ -1,6 +1,7 @@
 ## 20260701 9AM HL7 Belgium WG Core/Patient Dossier
 
 #### Attendees 
+* Annabel Dompas
 * Anne Nerenhausen
 * Benny Verhamme
 * Brian Thieren
@@ -21,7 +22,6 @@
 * Yurrit Avonds
 
 #### Excused
-* Annabel Dompas
 * Cédric Louis
 * Charlotte Henderickx
 * Dominiek Leclerq
@@ -40,6 +40,10 @@
 #### Agenda
 * Presentation of business documentation of CareTeam and CarePlan by RIZIV-INAMI
 * Presentation of business documentation of Encounter by RIZIV-INAMI
+* Presentation of business documentation of Episode of Care by RIZIV-INAMI
+* Looking at open issues
+* Presentation of FHIR IG of BeClinicalReport
+
 
 #### Minutes
 * Presentation of business documentation of CareTeam and CarePlan by RIZIV-INAMI
