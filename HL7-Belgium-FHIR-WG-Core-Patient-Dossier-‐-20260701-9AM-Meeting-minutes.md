@@ -5,37 +5,38 @@
 * Anne Nerenhausen
 * Benny Verhamme
 * Brian Thieren
+* Dominiek Leclerq
 * Etienne Cantineau
-* Joost Fierens
+* Hanne Vuegen
+* Jean-Michel Polfliet
 * Karlien Erauw
 * Kris Remory
-* Marie-Alexandra Lambot
-* Philippe Baise
-* Roel Barelds
-* Steven Van den Berghe 
+* Loïc Carlier
+* Morgane de Coen
 * Tak Hoo Chak
 * Tim Bogaert
-* Tom Andries
-* Tomas Geens
 * Vincent Jeunen
-* Werner De Mulder
 * Yurrit Avonds
 
 #### Excused
 * Cédric Louis
 * Charlotte Henderickx
-* Dominiek Leclerq
 * Eve Kaiser
 * Jan Pannecoeck
-* Jean-Michel Polfliet
+* Joost Fierens
 * José Costa Teixeira
 * Laurens Sebrechts
-* Loïc Carlier
 * Marcelo Romero-Cors
+* Marie-Alexandra Lambot
 * Nick Hermans
+* Philippe Baise
 * Quinten Spillemaeckers
+* Roel Barelds
+* Steven Van den Berghe 
+* Tom Andries
+* Tomas Geens
 * Veerle Michiels
-
+* Werner De Mulder
 
 #### Agenda
 * Presentation of business documentation of CareTeam and CarePlan by RIZIV-INAMI
@@ -48,6 +49,9 @@
 #### Minutes
 * Presentation of business documentation of CareTeam and CarePlan by RIZIV-INAMI
      * available here: https://github.com/hl7-be/patient-dossier/issues/18
+     * looking at the careteam definition of FHIR R4 int'l
+     * 
+     * 
 * Presentation of business documentation of Encounter by RIZIV-INAMI
      * available here: https://github.com/hl7-be/core-clinical/issues/146
 
