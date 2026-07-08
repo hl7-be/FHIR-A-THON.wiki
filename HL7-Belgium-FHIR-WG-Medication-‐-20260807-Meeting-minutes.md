@@ -32,8 +32,7 @@
 
 ### Agenda next meeting 25/08/2026
 - resolution of open issues
-- feedback on FHIR-A-THON testing
-- updates on examples on medication line & medication prescription
+- updates on lead implementers/adopters' track on medication line & medication prescription
 - update on VMP group instead of CTI-extended 
-- updates on business rules by VIDIS team ?
+- updates on business rules by VIDIS team linked to issues 335, 336, 327
 
