@@ -1,45 +1,37 @@
 20260708 11AM HL7 Belgium WG Medication
 ### Attendees
--	Anne Nerenhausen
--	Don Leonard
 -	Dries Vanstappen 
 -	Etienne Cantineau 
--	Hans De Keersmaecker
 -	Hendrik Janssen 
+-	Jens Penny
 -	Jordi van Pottelbergh
+-	José Costa Teixeira
 -	Karlien Erauw
+-	Lakhdar Mouzaoui 
+-	Loic Carlier (partially)
+-	Ruben Walraevens
+
+### Excused
+-	Anne Nerenhausen
+-	Annemieke Vergauwe 
+-	Bart Rondou
+-	Emmanuelle Karagianis
+-	Hans De Keersmaecker
+-	Jan Lenie
+-	Jean-Michel Polfliet
 -	Koen Brouwers 
 -	Laurent Brancart
 -	Philippe Baise
 -	Roel Barelds
--	Ruben Walraevens
-
-### Excused
--	Annemieke Vergauwe 
--	Bart Rondou
--	Emmanuelle Karagianis
--	Jan Lenie
--	Jean-Michel Polfliet
--	Jens Penny
--	José Costa Teixeira
 -	Thomas Van Langendonck
 
 ### Minutes
--	Issue https://github.com/hl7-be/medication/issues/320 
-o	Difficult to discuss with José being absent
--	Examples on Medication Line are presented by the VIDIS team (Laurent)
-o	related issue https://github.com/hl7-be/medication/issues/321
-o	business rules are still being worked on at RIZIV/INAMI end
+-	Looking into open pull request: Ruben & José will merge the changes after fixing some issues
+-	Resolution of open issues https://github.com/hl7-be/medication/issues/
 
--	example is being presented and discussed:
-- CTI extended code 
-- Remark from GP soft that VMP code can also be used
-- Should medication line be checked with the VMP group ? yes, but if it is not there, we might have a not so performant system
-- Discussion on CNK-codes: it is possible to have multiple products with same CNK-code
-- Examples of dosage are being shared
 
-### Agenda next meeting 16/6/2026
-- update on issue 320
+### Agenda next meeting 25/08/2026
+- resolution of open issues
 - feedback on FHIR-A-THON testing
 - updates on examples on medication line & medication prescription
 - update on VMP group instead of CTI-extended 
