@@ -1,78 +1,76 @@
-## 20260715 9AM HL7 Belgium WG Core/Patient Dossier
+## 20260708--15 9AM HL7 Belgium WG Core/Patient Dossier
 
 #### Attendees 
-* Anne Nerenhausen
+* Annabel Dompas
+* Cédric Louis
+* Dominiek Leclerq
 * Etienne Cantineau
-* Ivan Coppieters
-* José Costa Teixeira
+* Ivan Coppieters (partially at the beginning)
+* Joost Fierens
 * Karlien Erauw
-* Kris Remory
-* Marcelo Romero-Cors
-* Marie-Alexandra Lambot
+* Morgane de Coen
 * Tak Hoo Chak
-* Tim Bogaert
+* Tom Andries
 * Vincent Jeunen
+* Werner De Mulder
+* Yurrit Avonds
 
 #### Excused
-* Annabel Dompas
+* Anne Nerenhausen
 * Benny Verhamme
 * Brian Thieren
-* Cédric Louis
 * Charlotte Henderickx
-* Dominiek Leclerq
 * Eve Kaiser
 * Hanne Vuegen
 * Jan Pannecoeck
 * Jean-Michel Polfliet
-* Joost Fierens
+* José Costa Teixeira
+* Kris Remory
+* Marcelo Romero-Cors
+* Marie-Alexandra Lambot
 * Laurens Sebrechts
 * Loïc Carlier
-* Morgane de Coen
 * Nick Hermans
 * Philippe Baise
 * Quinten Spillemaeckers
 * Roel Barelds
 * Steven Van den Berghe 
-* Tom Andries
+* Tim Bogaert
 * Tomas Geens
 * Veerle Michiels
-* Werner De Mulder
-* Yurrit Avonds
 
 #### Agenda
-* Child report: status - ETA for publication ?
-* Any issues on FHIR IG of CareTeam and CarePlan: FHIR IG werer presented on 8 July - issue 19: https://github.com/hl7-be/patient-dossier/issues/19
-* Presentation of business documentation of Encounter by RIZIV-INAMI (Vincent) 
-* Presentation of FHIR IG of BeClinicalReport and Episode of Care by HL7 Belgium (José): https://build.fhir.org/ig/hl7-be/patient-dossier/branches/episode-of-care/ or https://build.fhir.org/ig/hl7-be/patient-dossier/branches/careplan-team/en/StructureDefinition-be-episode-of-care.html
+* Presentation of business documentation of BeEncounter by RIZIV-INAMI
+* Presentation of FHIR IG of BeClinicalReport
 * Resolution of open issues
 
 #### Minutes
-* Child report: 3 open issues 
-     * there are functional discussions and meetings ongoing 
-     * publication is planned for 21 August
-     * will be discussed on FHIR validation meeting on 9 July
+* Child report: remaining issues have been resolved over the past week
+     * publication is on target for 21 August
 
-* Business documentation & FHIR IG presentation of **CareTeam** and **CarePlan** by RIZIV-INAMI
-     * any issues ?
-     * these 2 profiles will be merged to main branch
-
-* Availability of the business documentation of **Encounter** by RIZIV-INAMI
+* CareTeam and CarePlan updates:
+     * updated versions of business documentation after last week's meeting are available here: https://github.com/hl7-be/patient-dossier/issues/18
+     * we briefly discuss the new issue https://github.com/hl7-be/patient-dossier/issues/19 : Vincent will work on this with smals & José
+ 
+* Presentation of the business documentation of **Encounter** by RIZIV-INAMI (Vincent)
      * available here: https://github.com/hl7-be/core-clinical/issues/146
-     * will be presented on 15 July 
+     * 
 
 * **BeClinicalReport**: highest priority - review of incoming issues after today's presentation - present logical model & FHIR IG
-     * business documentation available here: https://github.com/hl7-be/patient-dossier/issues/17
+     * business documentation available here: https://github.com/hl7-be/patient-dossier/issues/17 , ew version 0.7 where device has been removed and interpretation has been added
+     * logical model is available here: https://build.fhir.org/ig/hl7-be/patient-dossier/branches/clinical-report/en/StructureDefinition-BeModelClinicalReport.html
+     * FHIR IG is available here: https://build.fhir.org/ig/hl7-be/patient-dossier/branches/clinical-report/en/StructureDefinition-be-clinicalreport.html
 
 * Episode of Care: when can FHIR IG be presented ?
      *  business documentation available here: https://github.com/hl7-be/core-clinical/issues/139
 
-#### Next meeting date : 19 August AM on a biweekly basis (weekly if urgency arises)
+#### Next meeting date : 19 August 9AM
+#### Next meeting schedule: as from 19 August on a bi-weekly basis
 #### Agenda next meeting: 
-* Resolution of open issues 
-* Discuss progress on Child report 
-* BeClinicalReport: highest priority - review of incoming issues after today's presentation - present logical model & FHIR IG
-* CareTeam: presentation of business documentation by RIZIV/INAMI (Vincent Jeunen)
-* CarePlan: review of issues
+* Resolution of open issues : https://github.com/hl7-be/patient-dossier/issues/ 19, 20, 21...
+* Status of publication of Child report (foreseen for 21 August) 
+* BeClinicalReport: highest priority - review of logical model & FHIR IG & incoming issues
+* CareTeam & CarePlan: review of issues (BusDoc here: https://github.com/hl7-be/patient-dossier/issues/18)
 * Episode of Care: see here: https://github.com/hl7-be/core-clinical/issues/139
-* Status on Allergy: https://github.com/hl7-be/allergy/issues: plan when to relaunch allergy WG - to tackle as from mid August
-* BeEncounter: presentation of business documentation by RIZIV/INAMI (Vincent Jeunen)
+* BeEncounter: review of issues after of business documentation by RIZIV/INAMI (Vincent Jeunen), here available https://github.com/hl7-be/core-clinical/issues/146- presentation of logical model & FHIR IG
+* Status on Allergy: https://github.com/hl7-be/allergy/issues: plan when to relaunch allergy WG - to plan as from mid August
