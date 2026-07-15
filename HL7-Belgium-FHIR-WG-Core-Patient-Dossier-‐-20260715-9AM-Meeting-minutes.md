@@ -1,4 +1,4 @@
-## 20260708--15 9AM HL7 Belgium WG Core/Patient Dossier
+## 2026070815 9AM HL7 Belgium WG Core/Patient Dossier
 
 #### Attendees 
 * Annabel Dompas
@@ -64,13 +64,12 @@
 * Episode of Care: when can FHIR IG be presented ?
      *  business documentation available here: https://github.com/hl7-be/core-clinical/issues/139
 
-#### Next meeting date : 19 August 9AM
-#### Next meeting schedule: as from 19 August on a bi-weekly basis
+#### Next meeting date : 19 August 9AM and as from 19 August on a bi-weekly basis
 #### Agenda next meeting: 
 * Resolution of open issues : https://github.com/hl7-be/patient-dossier/issues/ 19, 20, 21...
-* Status of publication of Child report (foreseen for 21 August) 
-* BeClinicalReport: highest priority - review of logical model & FHIR IG & incoming issues
+* Status of publication of Child report (foreseen for 21 August) : confirmed ?
+* BeClinicalReport: highest priority - review of logical model & FHIR IG (presented on 15 July) & incoming issues
 * CareTeam & CarePlan: review of issues (BusDoc here: https://github.com/hl7-be/patient-dossier/issues/18)
-* Episode of Care: see here: https://github.com/hl7-be/core-clinical/issues/139
-* BeEncounter: review of issues after of business documentation by RIZIV/INAMI (Vincent Jeunen), here available https://github.com/hl7-be/core-clinical/issues/146- presentation of logical model & FHIR IG
+* Episode of Care: see here: https://github.com/hl7-be/core-clinical/issues/139 : availability of logical model & FHIR IG ?
+* BeEncounter: review of issues after business documentation by RIZIV/INAMI (Vincent Jeunen) on 15 July, here available https://github.com/hl7-be/core-clinical/issues/146- presentation of logical model & FHIR IG
 * Status on Allergy: https://github.com/hl7-be/allergy/issues: plan when to relaunch allergy WG - to plan as from mid August
