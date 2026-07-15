@@ -3,7 +3,7 @@
 #### Attendees 
 * Annabel Dompas
 * Cédric Louis
-* Dominiek Leclerq
+* Dominiek Leclerq (first 30  min)
 * Etienne Cantineau
 * Ivan Coppieters (partially at the beginning)
 * Joost Fierens
