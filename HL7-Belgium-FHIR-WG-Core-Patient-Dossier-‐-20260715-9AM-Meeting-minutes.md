@@ -68,7 +68,7 @@
 #### Agenda next meeting: 
 * Resolution of open issues : https://github.com/hl7-be/patient-dossier/issues/ 19, 20, 21...
 * Status of publication of Child report (foreseen for 21 August) : confirmed ?
-* Presentation of business documentation of **BeScoreResult **by RIZIV-INAMI (Cedric L) - busdoc will be made available in https://github.com/hl7-be/patient-dossier/issues/
+* Presentation of business documentation of **BeScoreResult** by RIZIV-INAMI (Cedric L) - busdoc will be made available in https://github.com/hl7-be/patient-dossier/issues/
 * **BeClinicalReport**: highest priority - review of logical model & FHIR IG (presented on 15 July) & incoming issues
 * **Episode of Care**: highest priority - see here: https://github.com/hl7-be/core-clinical/issues/139 : availability of logical model & FHIR IG ?
 * CareTeam & CarePlan: review of issues (BusDoc here: https://github.com/hl7-be/patient-dossier/issues/18)
