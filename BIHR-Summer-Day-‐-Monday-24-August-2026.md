@@ -1,5 +1,5 @@
 # BIHR Summer Day
-* **Monday 24 August 2026**
+* **Monday 24 August 2026**, 9AM - 5PM
 
 * **Agoria - Amber, Hermeslaan 17, 1871 Machelen** (free parking available)
 
