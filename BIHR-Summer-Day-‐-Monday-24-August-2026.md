@@ -40,6 +40,7 @@ A particularly varied programme will feature a whole series of stakeholders who,
 
 
 Inspiration sessions in short presentations by (a.o.)
+
 • Marc Helbert (CMIO) — Voice to data (registration of data after patient contact)
 
 • Stijn Coolbrandt (NSX) — Modular construction of rapidly evolving software
