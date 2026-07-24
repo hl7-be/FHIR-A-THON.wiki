@@ -3,12 +3,11 @@
 
 * **Agoria - Amber, Hermeslaan 17, 1871 Machelen** (free parking available)
 
-Seats are free and limited to Belgian eHealth Stakeholders (first come, first served).
+Participation is free - however limited to Belgian eHealth Stakeholders (first come, first served).
 
 Drinks and sandwich lunch are offered thanks to supporting organizations.
 
 ### [Register here](https://docs.google.com/forms/d/e/1FAIpQLSct3u_nzSqhykyQXQcq7aj3CyAdUCnYqe2ke7ArEIP4bOxICw/viewform) 
-A no show fee of 50€ (VAT excl) will be invoiced.
 
 Your registration will be confirmed on 20 August as we have a maximum capacity of 120 people.
 
@@ -62,8 +61,6 @@ Inspiration sessions in short presentations by (a.o.)
 • (TBC) Valerie Storms (The patient and BIHR)
 
 • (TBC) Aaram Omar Khader (Cardiology ZAS) — Application of BIHR principles in Cardiology
-
-
 
 
 **__With the support of the following partners__**:
