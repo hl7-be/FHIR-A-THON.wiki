@@ -64,6 +64,8 @@ Inspiration sessions in short presentations by (a.o.)
 • (TBC) Aaram Omar Khader (Cardiology ZAS) — Application of BIHR principles in Cardiology
 
 
+
+
 **__With the support of the following partners__**:
 
 
