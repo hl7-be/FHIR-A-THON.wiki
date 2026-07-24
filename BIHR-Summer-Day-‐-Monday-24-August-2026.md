@@ -11,7 +11,7 @@ Drinks and sandwich lunch are offered thanks to supporting organizations.
 
 Your registration will be confirmed on 20 August as we have a maximum capacity of 120 people.
 
-` Details Program will be available as from 17 August`
+` Detailed Program will be available as from 17 August`
 
 ## **Informal invitation**
 
