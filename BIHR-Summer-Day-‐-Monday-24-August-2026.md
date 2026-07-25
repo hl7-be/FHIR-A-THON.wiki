@@ -1,7 +1,7 @@
 # BIHR Summer Day
 * **Monday 24 August 2026**, 9AM - 5PM
 
-* **Agoria - Amber, Hermeslaan 17, 1871 Machelen** (free parking available)
+* **Agoria - Amber, Hermeslaan 17, 1831 Machelen** (free parking available)
 
 Participation is free - however limited to Belgian eHealth Stakeholders (first come, first served).
 
@@ -59,7 +59,7 @@ Inspiration sessions in short presentations by (a.o.)
 
 • Stig Hellemans — Using A.I. in standardization and coding, f.e.. Module 'Medication posology'
 
-• (TBC) Valerie Storms (The patient and BIHR)
+• Valerie Storms (The patient and BIHR)
 
 • (TBC) Aaram Omar Khader (Cardiology ZAS) — Application of BIHR principles in Cardiology
 
