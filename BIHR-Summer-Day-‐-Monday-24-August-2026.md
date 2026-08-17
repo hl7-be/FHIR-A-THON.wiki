@@ -26,6 +26,7 @@ A particularly varied programme will feature a whole series of stakeholders who,
 **What:** How can we realize BIHR together, starting from practice, with focus on a selection of essential aspects?
 
 **We want the participants to understand where we are going with BIHR, how this can be done in practice… and who is realizing what.**
+ 
 
 ### **Provisional list of topics:**
 **Plenary:** The elaboration of the concept of the COMMON HEALTH DATA MODEL (the sum of all Caresets), the link with Authentic Sources and coding standards.
@@ -66,41 +67,43 @@ Inspiration sessions in short presentations by (a.o.)
 • (TBC) Aaram Omar Khader (Cardiology ZAS) — Application of BIHR principles in Cardiology
 
 
-## ** DRAFT PROGRAM **:
 
-• 8.00AM: Registration & welcome coffee
+## DRAFT PROGRAM
 
-• 8.45AM: Welcome & introduction - Objectives of the day
+• 08h00    Registration & welcome coffee
 
-• 9.15AM: Inspiration sessions I
+• 08h45    Welcome & introduction - Objectives of the day
 
-• 9.45AM: Plenary I: The elaboration of the concept of the Common Health Data Modal (the sum of all caresets-, the link with Authentic Sources and coding standards
+• 09h15    Inspiration sessions I
 
-• 10.30AM: Coffee break
+• 09h45    Plenary I: The elaboration of the concept of the Common Health Data Modal (the sum of all caresets-, the link with Authentic Sources and coding standards
 
-• 11.00AM: Parallel Worshops A & B
+• 10h30    Coffee break
+
+• 11h00    Parallel Worshops A & B
 Workshop A: Semantics and the use of classifications, mapping with Snomd-CT, ... - practical problems & how to solve them
 Workshop B: Developing 'MyHealth.be' as a tool for patients to interact with their health data, with special attention to 'Life goals' and 'Patient will'
 
-• 11.45AM: Inspiration sessions II
+• 11h45    Inspiration sessions II
 
-• 12.15PM: Networking lunch
+• 12h15    Networking lunch
 
-• 13.00PM: Reflections on BIHR and the next chapter of eHealth - by Carole Absil, eHealth Platform 
+• 13h00    Reflections on BIHR and the next chapter of eHealth - by Carole Absil, eHealth Platform 
 
-• 13.15PM: Plenary II: connection software with the authentic sources through a rapdily implementable FHIR broker connect, both for primary and secondary use. Why and how ? 
+• 13h15    Plenary II: connection software with the authentic sources through a rapdily implementable FHIR broker connect, both for primary use and secondary use. Why and how? 
 
-• 14.00PM: Parallel Worshops A & B
+• 14h00    Parallel Worshops A & B
 Workshop A: Semantics and the use of classifications, mapping with Snomd-CT, ... - practical problems & how to solve them
 Workshop B: Developing 'MyHealth.be' as a tool for patients to interact with their health data, with special attention to 'Life goals' and 'Patient will'
 
-• 14.45PM: Plenary III: a motivating approach for all to implement the 'Problem list' and getting acquainted with processes like 'Interprofessional Co-Creation' and 'Episode of Care' 
+• 14h45    Plenary III: a motivating approach for all to implement the 'Problem list' and getting acquainted with processes like 'Interprofessional Co-Creation' and 'Episode of Care' 
 
-• 15.45PM: Coffee Break 
+• 15h45PM  Coffee Break 
 
 • 16.15PM: Conclusions & Next steps 
 
 • 17.00PM: End of the BIHR Summer Day 
+
 
 **__With the support of the following partners__**:
 
