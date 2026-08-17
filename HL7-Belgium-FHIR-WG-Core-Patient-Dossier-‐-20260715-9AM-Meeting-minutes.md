@@ -54,8 +54,7 @@
  
 * Presentation of the business documentation of **Encounter** by RIZIV-INAMI (Vincent)
      * available here: https://github.com/hl7-be/core-clinical/issues/146
-     * 
-
+     
 * **BeClinicalReport**: highest priority - review of incoming issues after today's presentation - present logical model & FHIR IG
      * business documentation available here: https://github.com/hl7-be/patient-dossier/issues/17 , ew version 0.7 where device has been removed and interpretation has been added
      * logical model is available here: https://build.fhir.org/ig/hl7-be/patient-dossier/branches/clinical-report/en/StructureDefinition-BeModelClinicalReport.html
