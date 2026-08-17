@@ -69,7 +69,7 @@
 * Status of publication of Child report (foreseen for 21 August) : confirmed ?
 * Presentation of business documentation of **BeScoreResult** by RIZIV-INAMI (Cedric L) - busdoc will be made available in https://github.com/hl7-be/patient-dossier/issues/
 * **BeClinicalReport**: highest priority - review of logical model & FHIR IG (presented on 15 July) & incoming issues
-* **Episode of Care**: highest priority - see here: https://github.com/hl7-be/core-clinical/issues/139 : availability of logical model & FHIR IG ?
+* **Episode of Care**: highest priority - see here: https://github.com/hl7-be/core-clinical/issues/139 : availability of logical model & FHIR IG in patient-dossier repo ?
 * CareTeam & CarePlan: review of issues (BusDoc here: https://github.com/hl7-be/patient-dossier/issues/18)
 * BeEncounter: review of issues after business documentation by RIZIV/INAMI (Vincent Jeunen) on 15 July, here available https://github.com/hl7-be/core-clinical/issues/146- presentation of logical model & FHIR IG
 * Status on Allergy: https://github.com/hl7-be/allergy/issues: plan when to relaunch allergy WG - to plan as from mid August
