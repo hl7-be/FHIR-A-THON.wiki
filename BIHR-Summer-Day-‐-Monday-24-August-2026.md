@@ -51,7 +51,7 @@ Inspiration sessions in short presentations by (a.o.)
 
 • Frederik Lenaerts (Amaron) — FHIR Broker (BIHR Connector)
 
-• Karlien Erauw (Agoria)— Why co-creation with software vendors is important?
+• Karlien Erauw (Agoria) — Why co-creation with software vendors is important
 
 • An Vijverman (Dewallens Partners) — Legal framework & Patients' Rights Act as leverage
 
@@ -59,12 +59,48 @@ Inspiration sessions in short presentations by (a.o.)
 
 • Stig Hellemans — Using A.I. in standardization and coding, f.e.. Module 'Medication posology'
 
-• Valerie Storms (The patient and BIHR)
+• Valerie Storms - The patient and BIHR
+
+• Stig Hellemans - Using A.I. in standardization and coding, f.e. Module 'Medication posology"
 
 • (TBC) Aaram Omar Khader (Cardiology ZAS) — Application of BIHR principles in Cardiology
 
 
+## ** DRAFT PROGRAM **:
 
+• 8.00AM: Registration & welcome coffee
+
+• 8.45AM: Welcome & introduction - Objectives of the day
+
+• 9.15AM: Inspiration sessions I
+
+• 9.45AM: Plenary I: The elaboration of the concept of the Common Health Data Modal (the sum of all caresets-, the link with Authentic Sources and coding standards
+
+• 10.30AM: Coffee break
+
+• 11.00AM: Parallel Worshops A & B
+Workshop A: Semantics and the use of classifications, mapping with Snomd-CT, ... - practical problems & how to solve them
+Workshop B: Developing 'MyHealth.be' as a tool for patients to interact with their health data, with special attention to 'Life goals' and 'Patient will'
+
+• 11.45AM: Inspiration sessions II
+
+• 12.15PM: Networking lunch
+
+• 13.00PM: Reflections on BIHR and the next chapter of eHealth - by Carole Absil, eHealth Platform 
+
+• 13.15PM: Plenary II: connection software with the authentic sources through a rapdily implementable FHIR broker connect, both for primary and secondary use. Why and how ? 
+
+• 14.00PM: Parallel Worshops A & B
+Workshop A: Semantics and the use of classifications, mapping with Snomd-CT, ... - practical problems & how to solve them
+Workshop B: Developing 'MyHealth.be' as a tool for patients to interact with their health data, with special attention to 'Life goals' and 'Patient will'
+
+• 14.45PM: Plenary III: a motivating approach for all to implement the 'Problem list' and getting acquainted with processes like 'Interprofessional Co-Creation' and 'Episode of Care' 
+
+• 15.45PM: Coffee Break 
+
+• 16.15PM: Conclusions & Next steps 
+
+• 17.00PM: End of the BIHR Summer Day 
 
 **__With the support of the following partners__**:
 
