@@ -17,8 +17,8 @@
 * Steven Van den Berghe 
 * Tak Hoo Chak
 * Tom Andries
-* Vincent Jeunen
 * Veerle Michiels
+* Vincent Jeunen
 * Yurrit Avonds
 
 #### Excused
