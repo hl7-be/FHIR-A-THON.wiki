@@ -17,7 +17,7 @@ As from January 2026 (bi)weekly meetings happen online on Wednesdays at 9AM CET:
 - Wednesday 8 July 2026 9AM - [Minutes here](https://github.com/hl7-be/FHIR-A-THON/wiki/HL7-Belgium-FHIR-WG-Core-Patient-Dossier-%E2%80%90-20260708-9AM-Meeting-minutes)
 - Wednesday 15 July 2026 9AM - [Minutes here](https://github.com/hl7-be/FHIR-A-THON/wiki/HL7-Belgium-FHIR-WG-Core-Patient-Dossier-%E2%80%90-20260715-9AM-Meeting-minutes)
 - Wednesday 19 August 2026 9AM - [Minutes here](https://github.com/hl7-be/FHIR-A-THON/wiki/HL7-Belgium-FHIR-WG-Core-Patient-Dossier-%E2%80%90-20260819-9AM-Meeting-minutes)
-- Wednesday 26 August 2026 9AM : TBC
+- Wednesday 26 August 2026 9AM - Minutes here TBC
 - Wednesday 2 September 2026 9AM 
 - Wednesday 16 September 2026 9AM 
 
