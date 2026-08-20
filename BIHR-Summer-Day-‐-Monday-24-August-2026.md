@@ -64,7 +64,7 @@ Inspiration sessions in short presentations by (a.o.)
 
 • 08h15    Registration & welcome coffee
 
-• 09h00    Welcome & introduction - Objectives of the day
+• 08h45    Welcome & introduction - Objectives of the day
 
 • 09h15    Inspiration sessions I
 
