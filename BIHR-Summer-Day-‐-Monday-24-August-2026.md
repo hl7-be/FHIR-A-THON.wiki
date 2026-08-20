@@ -7,9 +7,9 @@ Participation is free - however limited to Belgian eHealth Stakeholders (first c
 
 Drinks and sandwich lunch are offered thanks to supporting organizations.
 
-### [Registration is now closed - fully booked as we have a maximum capacity of 120 people]
+### [Register here](https://docs.google.com/forms/d/e/1FAIpQLSct3u_nzSqhykyQXQcq7aj3CyAdUCnYqe2ke7ArEIP4bOxICw/viewform) 
 
-Participants registerd until 20 August are confirmed as we have .
+Your registration will be confirmed on 20 August as we have a maximum capacity of 120 people.
 
 ` Draft detailed Program is available hereunder`
 
@@ -42,8 +42,6 @@ A particularly varied programme will feature a whole series of stakeholders who,
 
 Inspiration sessions in short presentations by (a.o.)
 
-• Marc Helbert (CMIO) — Voice to data (registration of data after patient contact)
-
 • Stijn Coolbrandt (NSX) — Modular construction of rapidly evolving software
 
 • Fadi Glor (Intersystems) — The Trunk Architecture; Central Depositories & DACH
@@ -54,18 +52,13 @@ Inspiration sessions in short presentations by (a.o.)
 
 • Karlien Erauw (Agoria) — Why co-creation with software vendors is important
 
-• An Vijverman (Dewallens Partners) — Legal framework & Patients' Rights Act as leverage
+• An Vijverman (Dewallens & Partners) — Legal framework & Patients' Rights Act as leverage
 
 • Bart de Witte (Isaree) – Easily building your own A.I.
 
 • Stig Hellemans — Using A.I. in standardization and coding, f.e.. Module 'Medication posology'
 
 • Valerie Storms - The patient and BIHR
-
-• Stig Hellemans - Using A.I. in standardization and coding, f.e. Module 'Medication posology"
-
-• (TBC) Aaram Omar Khader (Cardiology ZAS) — Application of BIHR principles in Cardiology
-
 
 
 ## DRAFT PROGRAM
