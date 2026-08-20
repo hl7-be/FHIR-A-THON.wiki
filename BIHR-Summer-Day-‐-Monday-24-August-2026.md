@@ -84,25 +84,25 @@ Inspiration sessions in short presentations by (a.o.)
 Workshop A: Semantics and the use of classifications, mapping with Snomd-CT, ... - practical problems & how to solve them
 Workshop B: Developing 'MyHealth.be' as a tool for patients to interact with their health data, with special attention to 'Life goals' and 'Patient will'
 
-• 11h45    Inspiration sessions II
-
-• 12h15    Networking lunch
+• 12h00    Networking lunch
 
 • 13h00    Reflections on BIHR and the next chapter of eHealth - by Carole Absil, eHealth Platform 
 
-• 13h15    Plenary II: connection software with the authentic sources through a rapdily implementable FHIR broker connect, both for primary use and secondary use. Why and how? 
+• 13h10    Inspiration sessions II
 
-• 14h00    Parallel Worshops A & B
+• 13h40    Plenary II: connection software with the authentic sources through a rapdily implementable FHIR broker connect, both for primary use and secondary use. Why and how? 
+
+• 14h30    Parallel Worshops A & B
 Workshop A: Semantics and the use of classifications, mapping with Snomd-CT, ... - practical problems & how to solve them
 Workshop B: Developing 'MyHealth.be' as a tool for patients to interact with their health data, with special attention to 'Life goals' and 'Patient will'
 
-• 14h45    Plenary III: a motivating approach for all to implement the 'Problem list' and getting acquainted with processes like 'Interprofessional Co-Creation' and 'Episode of Care' 
+• 15h15    Coffee Break 
 
-• 15h45PM  Coffee Break 
+• 15h45    Plenary III: a motivating approach for all to implement the 'Problem list' and getting acquainted with processes like 'Interprofessional Co-Creation' and 'Episode of Care' 
 
-• 16.15PM: Conclusions & Next steps 
+• 16h30    Conclusions & Next steps 
 
-• 17.00PM: End of the BIHR Summer Day 
+• 17h00    End of the BIHR Summer Day 
 
 
 **__With the support of the following partners__**:
