@@ -7,7 +7,7 @@ Participation is free - however limited to Belgian eHealth Stakeholders (first c
 
 Drinks and sandwich lunch are offered thanks to supporting organizations.
 
-### [Register here](https://docs.google.com/forms/d/e/1FAIpQLSct3u_nzSqhykyQXQcq7aj3CyAdUCnYqe2ke7ArEIP4bOxICw/viewform) 
+### Registration is closed - fully booked
 
 Your registration will be confirmed on 20 August as we have a maximum capacity of 120 people.
 
@@ -54,8 +54,6 @@ Inspiration sessions in short presentations by (a.o.)
 
 • An Vijverman (Dewallens & Partners) — Legal framework & Patients' Rights Act as leverage
 
-• Bart de Witte (Isaree) – Easily building your own A.I.
-
 • Stig Hellemans — Using A.I. in standardization and coding, f.e.. Module 'Medication posology'
 
 • Valerie Storms - The patient and BIHR
@@ -63,9 +61,9 @@ Inspiration sessions in short presentations by (a.o.)
 
 ## DRAFT PROGRAM
 
-• 08h00    Registration & welcome coffee
+• 08h15    Registration & welcome coffee
 
-• 08h45    Welcome & introduction - Objectives of the day
+• 09h00    Welcome & introduction - Objectives of the day
 
 • 09h15    Inspiration sessions I
 
