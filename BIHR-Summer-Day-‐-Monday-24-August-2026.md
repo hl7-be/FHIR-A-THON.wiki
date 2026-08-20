@@ -7,9 +7,9 @@ Participation is free - however limited to Belgian eHealth Stakeholders (first c
 
 Drinks and sandwich lunch are offered thanks to supporting organizations.
 
-### [Register here](https://docs.google.com/forms/d/e/1FAIpQLSct3u_nzSqhykyQXQcq7aj3CyAdUCnYqe2ke7ArEIP4bOxICw/viewform) 
+### [Registration is now closed - fully booked as we have a maximum capacity of 120 people]
 
-Your registration will be confirmed on 20 August as we have a maximum capacity of 120 people.
+Participants registerd until 20 August are confirmed as we have .
 
 ` Draft detailed Program is available hereunder`
 
