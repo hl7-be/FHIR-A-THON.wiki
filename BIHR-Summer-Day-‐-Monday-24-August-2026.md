@@ -9,10 +9,10 @@ Drinks and sandwich lunch are offered thanks to supporting organizations.
 
 ### Registration is closed - fully booked (125 registrants)
 
-Your registration will be confirmed on 20 August.
+Registred participants have been confirmed on 20 August 8PM.
 List of participants: available here as from 24 August
 
-` Draft detailed Program is available hereunder`
+` Detailed Program is available hereunder`
 
 ## **Informal invitation**
 
