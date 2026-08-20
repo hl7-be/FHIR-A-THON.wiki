@@ -60,7 +60,7 @@ Inspiration sessions in short presentations by (a.o.)
 • Valerie Storms - The patient and BIHR
 
 
-## DRAFT PROGRAM
+## PROGRAM
 
 • 08h15    Registration & welcome coffee
 
