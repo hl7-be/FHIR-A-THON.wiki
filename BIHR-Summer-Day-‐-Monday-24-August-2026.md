@@ -1,15 +1,16 @@
 # BIHR Summer Day
 * **Monday 24 August 2026**, 9AM - 5PM
 
-* **Agoria - Amber, Hermeslaan 17, 1831 Machelen** (free parking available)
+* **Agoria - Amber, Hermeslaan 17, 1831 Machelen** (free parking available outside)
 
 Participation is free - however limited to Belgian eHealth Stakeholders (first come, first served).
 
 Drinks and sandwich lunch are offered thanks to supporting organizations.
 
-### Registration is closed - fully booked
+### Registration is closed - fully booked (125 registrants)
 
-Your registration will be confirmed on 20 August as we have a maximum capacity of 120 people.
+Your registration will be confirmed on 20 August.
+List of participants: available here as from 24 August
 
 ` Draft detailed Program is available hereunder`
 
