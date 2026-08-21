@@ -6,13 +6,13 @@
 Participation is free - however limited to Belgian eHealth Stakeholders (first come, first served).
 
 Drinks and sandwich lunch are offered thanks to supporting organizations.
+Registration is closed - fully booked (125 registrants). All registred participants have been confirmed on 20 August 8PM.
 
-### Registration is closed - fully booked (125 registrants)
+**List of participants:** [available here](https://docs.google.com/spreadsheets/d/1wMUSbx71iki_saFh_dv_lMn3EiwM5H9f/edit?usp=sharing&ouid=100416226047887446841&rtpof=true&sd=true)
 
-Registred participants have been confirmed on 20 August 8PM.
-List of participants: available here as from 24 August
+**Presentations will become available here as from 24 August 8AM.**
 
-` Detailed Program is available hereunder`
+[Detailed Program is available hereunder](https://github.com/hl7-be/FHIR-A-THON/wiki/BIHR-Summer-Day-%E2%80%90-Monday-24-August-2026/#program)
 
 ## **Informal invitation**
 
