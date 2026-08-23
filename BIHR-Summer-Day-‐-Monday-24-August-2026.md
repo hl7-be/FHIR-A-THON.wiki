@@ -10,9 +10,18 @@ Registration is closed - fully booked (125 registrants). All registred participa
 
 **List of participants:** [available here](https://docs.google.com/spreadsheets/d/1wMUSbx71iki_saFh_dv_lMn3EiwM5H9f/edit?usp=sharing&ouid=100416226047887446841&rtpof=true&sd=true)
 
+[Detailed Program is available hereunder](https://github.com/hl7-be/FHIR-A-THON/wiki/BIHR-Summer-Day-%E2%80%90-Monday-24-August-2026/#program)
+
 **Presentations will become available here as from 24 August 8AM.**
 
-[Detailed Program is available hereunder](https://github.com/hl7-be/FHIR-A-THON/wiki/BIHR-Summer-Day-%E2%80%90-Monday-24-August-2026/#program)
+**RIZIV-INAMI June 2026 Report on Healthcare Objectives:**
+
+* [Dutch version available here: Gezondheidsdoelstellingen - GDOS](https://drive.google.com/file/d/1GS5AnatOd8mw6zWVnkHVmffYpu9Yz4LQ/view?usp=sharing)
+
+* [French version available here: Objectifs des soins de santé - COSS](https://drive.google.com/file/d/1tNiZnDgZ_IucJLhOf27bEvxZO4NMeiB9/view?usp=sharing)
+
+
+
 
 ## **Informal invitation**
 
