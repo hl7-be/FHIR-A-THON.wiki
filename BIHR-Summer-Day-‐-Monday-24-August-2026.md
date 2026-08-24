@@ -12,7 +12,7 @@ Registration is closed - fully booked (125 registrants). All registred participa
 
 [Detailed Program is available hereunder](https://github.com/hl7-be/FHIR-A-THON/wiki/BIHR-Summer-Day-%E2%80%90-Monday-24-August-2026/#program)
 
-**Presentations will become available here as from 24 August 8AM.**
+**[Presentations are available here](https://drive.google.com/file/d/1GmrmxK2mOMmrTFECEQSHFvMP4X2sbTcl/view?usp=sharing).**
 
 **RIZIV-INAMI June 2026 Report on Healthcare Objectives:**
 
