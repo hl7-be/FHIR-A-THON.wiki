@@ -77,7 +77,7 @@ Inspiration sessions in short presentations by (a.o.)
 
 • 09h15    Inspiration sessions I
 
-• 09h45    Plenary I: The elaboration of the concept of the Common Health Data Modal (the sum of all caresets-, the link with Authentic Sources and coding standards
+• 09h45    Plenary I: The elaboration of the concept of the Common Health Data Modal (the sum of all caresets), the link with Authentic Sources and coding standards (like FHIR)
 
 • 10h30    Coffee break
 
