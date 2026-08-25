@@ -4,6 +4,7 @@ As from January 2026 tri-weekly meetings are happening online on Tuesdays at 11A
 - Tuesday 12 May 2026 11AM: [Minutes are available here](https://github.com/hl7-be/FHIR-A-THON/wiki/HL7-Belgium-FHIR-WG-Medication-%E2%80%90-20260512-Meeting-minutes)
 - Tuesday 23 June 2026 11AM: [Minutes are available here](https://github.com/hl7-be/FHIR-A-THON/wiki/HL7-Belgium-FHIR-WG-Medication-%E2%80%90-20260623-Meeting-minutes)
 - Wednesday 8 July 2026 10AM: [Minutes are available here](https://github.com/hl7-be/FHIR-A-THON/wiki/HL7-Belgium-FHIR-WG-Medication-%E2%80%90-20260807-Meeting-minutes)
-- Tuesday 25 August 2026 11AM
+- Tuesday 25 August 2026 11AM: [Minutes are available here](https://github.com/hl7-be/FHIR-A-THON/wiki/HL7-Belgium-FHIR-WG-Medication-%E2%80%90-20260825-Meeting-minutes)
 - Tuesday 15 September 2026 11AM
+- Tuesday X September 2026 11AM
 
