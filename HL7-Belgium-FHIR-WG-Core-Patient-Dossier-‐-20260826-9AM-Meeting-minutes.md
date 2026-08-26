@@ -42,8 +42,7 @@
 * Yurrit Avonds
 
 #### Agenda
-* Presentation of FHIR IG on BeClinicalDocument, BeEpisodeOfCare, CareTeam and CarePlan and BeScoreResult
-
+* Resolution of issues, continuation of work on BeClinicalDocument, BeEpisodeOfCare, CareTeam and CarePlan
 
 #### Minutes
 * Discussing new issues 25 and 26 on CareTeam on PractionerRole and BeRelatedPerson: RIZIV-INAMI will modify the business documentation
@@ -61,10 +60,9 @@
      * build failed due to issue with recorded date which is now in place, there is also a CreationDate (which should be added in core; create an extension with canonical url of core), but we don't want to confuse with the history of the problem (and not duplicate info)
 
 * Looking into the logical model and FHIR IG of BeEncounter
-     * RIZIV-INAMI still needs to validate this internally (available here: https://build.fhir.org/ig/hl7-be/core-clinical/branches/encounter/en/StructureDefinition-be-encounter.html)
+     * RIZIV-INAMI still needs to validate this internally before we can discuss this in this WG (available here: https://build.fhir.org/ig/hl7-be/core-clinical/branches/encounter/en/StructureDefinition-be-encounter.html)
 
-
-#### Next meeting date : 2 September 9AM
+#### Next meeting date: 2 September 9AM
 #### Agenda next meeting: 
 * Presentation of business documentation of **BeScoreResult** by RIZIV-INAMI (Cedric L) - busdoc will be made available in https://github.com/hl7-be/patient-dossier/issues/
 * **BeClinicalReport**: highest priority - review incoming issues & moved to publicatio: to be confirmed
