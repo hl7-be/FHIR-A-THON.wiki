@@ -1,6 +1,7 @@
 ## 2026070826 9AM HL7 Belgium WG Core/Patient Dossier
 
 #### Attendees 
+* Alexis Van Zeveren
 * Anne Nerenhausen
 * Benny Verhamme
 * Brian Thieren
@@ -22,7 +23,6 @@
 * Werner De Mulder
 
 #### Excused
-* Alexis Van Zeveren
 * Annabel Dompas
 * Charlotte Henderickx
 * Dominiek Leclerq 
