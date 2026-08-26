@@ -12,7 +12,6 @@
 * Kris Remory
 * Marie-Alexandra Lambot
 * Karlien Erauw
-* Maximilien Dheygere
 * Roel Barelds
 * Steven Van den Berghe 
 * Tak Hoo Chak
@@ -32,6 +31,7 @@
 * Joost Fierens
 * Jan Pannecoeck
 * Marcelo Romero-Cors
+* Maximilien Dheygere
 * Morgane de Coen
 * Laurens Sebrechts
 * Loïc Carlier
