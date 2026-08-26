@@ -39,7 +39,6 @@
 * Quinten Spillemaeckers
 * Tim Bogaert
 * Tomas Geens
-* Veerle Michiels
 * Werner De Mulder
 
 #### Agenda
