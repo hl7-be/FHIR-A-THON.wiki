@@ -3,9 +3,9 @@
 
 * **Agoria - Amber, Hermeslaan 17, 1831 Machelen** (free parking available outside)
 
-**[Presentations are available here](https://drive.google.com/file/d/1cbP0COed1unuYQoQobljchtHER8bkVxT/view?usp=sharing).**
+**[Presentations are available here](https://drive.google.com/file/d/1GmrmxK2mOMmrTFECEQSHFvMP4X2sbTcl/view?usp=sharing).**
 
-**[Presentations of the Inspiration Sessions are available here](https://drive.google.com/file/d/1GmrmxK2mOMmrTFECEQSHFvMP4X2sbTcl/view?usp=sharing).**
+**[Presentations of the Inspiration Sessions are available here](https://drive.google.com/file/d/1EMDU2iAjnVBzlRo0yi3VZwH1orxN4s1A/view?usp=sharing).**
 
 [Detailed Program is available hereunder](https://github.com/hl7-be/FHIR-A-THON/wiki/BIHR-Summer-Day-%E2%80%90-Monday-24-August-2026/#program)
 
