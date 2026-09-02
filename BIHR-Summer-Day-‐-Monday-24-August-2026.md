@@ -41,7 +41,7 @@ Workshop B: Developing 'MyHealth.be' as a tool for patients to interact with the
 • 13h40    Plenary II: connection software with the authentic sources through a rapdily implementable FHIR broker connect, both for primary use and secondary use. Why and how? 
 
 • 14h30    Parallel Worshops A & B
-Workshop A: Semantics and the use of classifications, mapping with Snomd-CT, ... - practical problems & how to solve them
+Workshop A: Semantics and the use of classifications, mapping with Snomed-CT, ... - practical problems & how to solve them
 Workshop B: Developing 'MyHealth.be' as a tool for patients to interact with their health data, with special attention to 'Life goals' and 'Patient will'
 
 • 15h15    Coffee Break 
