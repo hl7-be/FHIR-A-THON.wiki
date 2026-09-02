@@ -2,35 +2,33 @@
 
 #### Attendees 
 * Alexis Van Zeveren
-* Anne Nerenhausen
 * Benny Verhamme
 * Brian Thieren
 * Cédric Louis
 * Etienne Cantineau
-* Jean-Michel Polfliet
+* Ivan Coppieters
+* Joost Fierens
 * José Costa Teixeira
 * Kris Remory
-* Marie-Alexandra Lambot
 * Karlien Erauw
+* Marcelo Romero-Cors
 * Roel Barelds
 * Steven Van den Berghe 
-* Tak Hoo Chak
-* Tom Andries
 * Tomas Geens
-* Veerle Michiels
 * Vincent Jeunen
 * Werner De Mulder
+* Yurrit Avonds
 
 #### Excused
 * Annabel Dompas
+* Anne Nerenhausen
 * Charlotte Henderickx
 * Dominiek Leclerq 
 * Eve Kaiser
 * Hanne Vuegen
-* Ivan Coppieters
-* Joost Fierens
 * Jan Pannecoeck
-* Marcelo Romero-Cors
+* Jean-Michel Polfliet
+* Marie-Alexandra Lambot
 * Maximilien Dheygere
 * Morgane de Coen
 * Laurens Sebrechts
@@ -39,13 +37,16 @@
 * Philippe Baise
 * Quinten Spillemaeckers
 * Tim Bogaert
-* Yurrit Avonds
+* Tak Hoo Chak
+* Tom Andries
+* Veerle Michiels
 
 #### Agenda
 * Resolution of issues, start work on BeScoreResult, continuation of work on BeClinicalDocument, BeEpisodeOfCare, CareTeam and CarePlan
 
 #### Minutes
-* RIZIV-INAMI is presenting the busdoc on BeScoreResult (Cedric)
+* RIZIV-INAMI is presenting the busdoc on BeScoreResult (Cedric), busdoc in NL and FR are available here: https://github.com/hl7-be/patient-dossier/issues/22: this has links to the BelRAI scoring
+
 * Discussing new issues 25 and 26 on CareTeam on PractionerRole and BeRelatedPerson: RIZIV-INAMI will modify the business documentation
      * will have an impact on the business documentation, see here: https://github.com/hl7-be/patient-dossier/issues/18
      * RIZIV-INAMI will modify the business documentation & also follow up on issue https://github.com/hl7-be/patient-dossier/issues/19
@@ -65,7 +66,8 @@
 
 #### Next meeting date: X September 9AM
 #### Agenda next meeting: 
-* Presentation of business documentation of **BeScoreResult** by RIZIV-INAMI (Cedric L) - busdoc will be made available in https://github.com/hl7-be/patient-dossier/issues/
+* Presentation of business documentation of **BeScoreResult** by RIZIV-INAMI (Cedric L) -
+
 * **BeClinicalReport**: highest priority - review incoming issues & moved to publicatio: to be confirmed
 * **Episode of Care**: continu to look into logical model & FHIR IG
      * highest priority - see here: https://github.com/hl7-be/core-clinical/issues/139 : availability of logical model & FHIR IG in patient-dossier repo ?
