@@ -65,7 +65,7 @@
 #### Next meeting date: 2 September 9AM
 #### Agenda next meeting: 
 * Presentation of business documentation of **BeScoreResult** by RIZIV-INAMI (Cedric L) - busdoc will be made available in https://github.com/hl7-be/patient-dossier/issues/
-* **BeClinicalReport**: highest priority - review incoming issues & moved to publicatio: to be confirmed
+* **BeClinicalReport**: highest priority - review incoming issues & moved to publication: to be confirmed
 * **Episode of Care**: continu to look into logical model & FHIR IG
      * highest priority - see here: https://github.com/hl7-be/core-clinical/issues/139 : availability of logical model & FHIR IG in patient-dossier repo ?
 * CareTeam: updated busdoc  (BusDoc here: https://github.com/hl7-be/patient-dossier/issues/18)
