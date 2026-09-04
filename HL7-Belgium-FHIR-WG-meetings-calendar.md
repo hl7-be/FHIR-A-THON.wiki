@@ -1,4 +1,4 @@
-The calendar of all HL7 Belgium WG meetings is [available here](https://calendar.google.com/calendar/u/1?cid=aGw3YmVsZ2l1bUBnbWFpbC5jb20).
+The **calendar of all HL7 Belgium WG meetings** is [available here](https://calendar.google.com/calendar/u/1?cid=aGw3YmVsZ2l1bUBnbWFpbC5jb20).
 
 HL7 Belgium WG Core/Patient Dossier: [Meeting schedule & minutes are available here](https://github.com/hl7-be/FHIR-A-THON/wiki/HL7-Belgium-FHIR-WG-Core---Patient-Dossier-%E2%80%90-Meeting-Schedule-&-Minutes)
 
