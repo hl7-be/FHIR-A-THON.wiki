@@ -63,6 +63,7 @@
      * business documentation is available here: https://github.com/hl7-be/core-clinical/issues/139 , version 0.9
      * profile is available here: https://build.fhir.org/ig/hl7-be/patient-dossier/branches/episode-of-care/en/StructureDefinition-be-episode-of-care.html 
      * there is an extension for recordedDate added
+     * WG agrees to move forward with publication
 
 #### Next meeting date: 14 October 9AM
 
