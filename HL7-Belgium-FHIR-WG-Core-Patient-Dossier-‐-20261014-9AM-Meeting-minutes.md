@@ -1,0 +1,1 @@
+* FRHI profile on Be Score Result can start, decided by FHIR validation team on 1 Oct - not on belrai scoreresult
