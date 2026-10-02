@@ -7,8 +7,8 @@
 * Jean-Michel Polfliet
 * Joost Fierens
 * José Costa Teixeira
-* Kris Remory
 * Karlien Erauw
+* Kris Remory
 * Loïc Carlier
 * Marcelo Romero-Cors
 * Philippe Baise
