@@ -9,7 +9,7 @@
 ➡ Note that you have to go **outside** to go to the meeting rooms Cinema and Dokter Jack: follow the signs
 
 ## eHealth Digital Test Environment
-* [Check out all details here](https://github.com/hl7-be/FHIR-A-THON/wiki/BE-eHealth-Digital-Test-Environment-%E2%80%90-BE-FHIR%E2%80%90A%E2%80%90THON-2026)
+* [Check out all details here](https://github.com/hl7-be/FHIR-A-THON/wiki/BE-eHealth-Digital-Test-Environment-%E2%80%90-24-7-available)
 
 ## Test Ateliers Technical Details
 #### **RSW** test ateliers
