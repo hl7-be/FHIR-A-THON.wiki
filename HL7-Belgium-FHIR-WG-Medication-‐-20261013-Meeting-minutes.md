@@ -2,8 +2,8 @@
 ### Attendees
 -	Anne Nerenhausen
 -	Annemieke Vergauwe 
+-	Dominiek Leclercq 
 -	Dries Vanstappen 
--	Emmanuelle Karagianis
 -	Etienne Cantineau 
 -	Hans De Keersmaecker
 -	Hendrik Janssen 
@@ -14,28 +14,38 @@
 -	José Costa Teixeira
 -	Karlien Erauw
 -	Karl Noben
+-	Koen Brouwers 
+-	Lakhdar Mouzaoui 
 -	Laurent Brancart
--	Philippe Baise
+-	Maxime Daive
 -	Roel Barelds
 -	Ruben Walraevens 
--	Stephane Bouillon
+-	Thomas Van Langendonck
+-	Tom Andries
+-	Veerle Michiels
 
 ### Excused
 -	Bart Rondou
 -	Don Leonard
--	Koen Brouwers 
--	Lakhdar Mouzaoui 
+-	Emmanuelle Karagianis
 -	Loic Carlier
--	Thomas Van Langendonck
+-	Philippe Baise
+-	Stephane Bouillon
 
 ### Minutes
+- discussing issue on task: https://github.com/hl7-be/medication/issues/320: needs to be discussed in the HL7 Belgium Validation meeting
+
+- discussing new BusDoc, see here https://github.com/hl7-be/medication/issues/363 
+the new version is there due to changes in medicationRequest
+
+
 -	Asking if there are any issues from the VIDIS Lead Adopter Track 1 that have to be adressed here and requesting that these are created as issues in this HL7 Belgium FHIR medication github
 -	Jan is pointing out that there are some inconsequent url's out there f.e. on administration unit (as it exists in kmehr), also on ucum: this will be looked at with the terminology team
 -	Hans points out that not everything (related to administration & posology) is consequent with the SAMv2 codes: ideally is to enforce it in SAMv2 and then afterwards enforce it as posology, an issue will be created 
 -	Resolution of open issues https://github.com/hl7-be/medication/issues/ : 332 and 339, see updates in the issues 
 
-### Next meeting date: TBC 8 or 15 Sep - moving to biweekly meetings ?
-### Agenda next meeting X/9/2026
+### Next meeting date: - moving to biweekly meetings ?
+### Agenda next meeting X/10/2026
 - resolution of open issues: closing some & updating others
 - updates on lead implementers/adopters' track on medication line & medication prescription
 - update on VMP group instead of CTI-extended 
