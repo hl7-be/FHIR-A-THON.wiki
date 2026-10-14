@@ -1,4 +1,4 @@
-## 20261021 9AM HL7 Belgium WG Core/Patient Dossier
+## 20261014 9AM HL7 Belgium WG Core/Patient Dossier
 
 #### Attendees 
 * Anne Nerenhausen
@@ -40,7 +40,7 @@
 * Yurrit Avonds
 
 #### Agenda
-* Resolution of issues, start work on BeScoreResult, continuation of work on BeClinicalDocument, BeEpisodeOfCare, CareTeam and CarePlan
+* Resolution of issues, start work on BeScoreResult, continuation of work on BeEncounter, CareTeam and CarePlan
 * FHIR profile on BeScoreResult can start, decided by FHIR validation team on 1 Oct - not on belrai scoreresult
 * https://github.com/hl7-be/patient-care/issues/42
 
@@ -54,14 +54,12 @@
      * profile is here: https://build.fhir.org/ig/hl7-be/core-clinical/en/StructureDefinition-be-scoreresult.html
      * some issues need to be resolved
 
-* Why is not BeGoal included in the discussion with BeCareTeam and BeCarePlan
-
 * Looking into the logical model and FHIR IG of BeEncounter
      * business documentation is available here: https://github.com/hl7-be/core-clinical/issues/139 , version 0.9
      * model is available here: https://build.fhir.org/ig/hl7-be/core-clinical/branches/encounter/en/StructureDefinition-BeModelEncounter.html
      * profile is available here: https://build.fhir.org/ig/hl7-be/core-clinical/branches/encounter/en/StructureDefinition-be-encounter.htm
 
-#### Next meeting date: X November 9AM
+#### Next meeting date: 21 October 9AM - next week !
 
 #### Agenda next meeting: 
 * CareTeam: update on issue https://github.com/hl7-be/patient-care/issues/42
