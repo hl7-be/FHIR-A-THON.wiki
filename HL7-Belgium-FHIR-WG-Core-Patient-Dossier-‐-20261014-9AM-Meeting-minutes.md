@@ -1,4 +1,4 @@
-## 20261014 9AM HL7 Belgium WG Core/Patient Dossier
+## 20261021 9AM HL7 Belgium WG Core/Patient Dossier
 
 #### Attendees 
 * Anne Nerenhausen
@@ -61,12 +61,12 @@
      * model is available here: https://build.fhir.org/ig/hl7-be/core-clinical/branches/encounter/en/StructureDefinition-BeModelEncounter.html
      * profile is available here: https://build.fhir.org/ig/hl7-be/core-clinical/branches/encounter/en/StructureDefinition-be-encounter.htm
 
-#### Next meeting date: 21 October 9AM
+#### Next meeting date: X November 9AM
 
 #### Agenda next meeting: 
 * CareTeam: update on issue https://github.com/hl7-be/patient-care/issues/42
 * update on BeEncounter (in core-clinical): feedback on model & FHIR profile
-  * update on BeGoal: will RIZIV-INAMI include this ?
+* update on BeGoal: will RIZIV-INAMI include this ?
 * update on Episode of Care (in patient-dossier): publication date ETA ?
 * Resolution of new issues in patient-dossier and in core-clinical
 * discuss way of working forward with the Allergy careset - https://github.com/hl7-be/allergy/issues: plan when to relaunch allergy WG - to plan as from mid August
