@@ -1,4 +1,5 @@
 ## 20261021 9AM HL7 Belgium WG Core/Patient Dossier
+TO BE UPDATED !!!
 
 #### Attendees 
 * Anne Nerenhausen
@@ -40,9 +41,10 @@
 * Yurrit Avonds
 
 #### Agenda
-* Resolution of issues, start work on BeScoreResult, continuation of work on BeClinicalDocument, BeEpisodeOfCare, CareTeam and CarePlan
-* FHIR profile on BeScoreResult can start, decided by FHIR validation team on 1 Oct - not on belrai scoreresult
-* https://github.com/hl7-be/patient-care/issues/42
+* Resolution of issue
+* FHIR profile on BeScoreResult : review as some issues needed to be resolved
+* careteam update from RIZIV-INAMI on https://github.com/hl7-be/patient-care/issues/42
+* BeEncounter: feedback on logical model & FHIR profile
 
 #### Minutes
 * Discussing issue https://github.com/hl7-be/patient-care/issues/42 : need feedback from business & check by Vitalink
