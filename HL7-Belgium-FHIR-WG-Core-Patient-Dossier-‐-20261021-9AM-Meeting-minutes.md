@@ -55,7 +55,7 @@
      * profile is here: https://build.fhir.org/ig/hl7-be/core-clinical/en/StructureDefinition-be-scoreresult.html
      * some issues need to be resolved
 
-* Objective for work on BeGoal included in the discussion with BeCareTeam and BeCarePlan
+* When will BeGoal included in the work with BeCareTeam and BeCarePlan? This is not urgent, there is a link with Born in Belgium, for which integration for mid 2027
 
 * Looking into the logical model and FHIR IG of BeEncounter
      * business documentation is available here: https://github.com/hl7-be/core-clinical/issues/139 , version 0.9
