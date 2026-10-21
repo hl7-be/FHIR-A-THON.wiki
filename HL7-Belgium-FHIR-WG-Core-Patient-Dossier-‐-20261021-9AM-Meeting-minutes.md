@@ -1,5 +1,4 @@
 ## 20261021 9AM HL7 Belgium WG Core/Patient Dossier
-TO BE UPDATED !!!
 
 #### Attendees 
 * Anne Nerenhausen
@@ -41,13 +40,13 @@ TO BE UPDATED !!!
 * Yurrit Avonds
 
 #### Agenda
-* Resolution of issue
-* FHIR profile on BeScoreResult : review as some issues needed to be resolved
+* Resolution of issues
+* FHIR profile on BeScoreResult: review as some issues needed to be resolved
 * careteam update from RIZIV-INAMI on https://github.com/hl7-be/patient-care/issues/42
 * BeEncounter: feedback on logical model & FHIR profile
 
 #### Minutes
-* Discussing issue https://github.com/hl7-be/patient-care/issues/42 : need feedback from business & check by Vitalink
+* [Discussing issue https://github.com/hl7-be/patient-care/issues/42](https://github.com/hl7-be/patient-dossier/issues/28) : publication is not urgent so it has been postponed
 
 * Discussing feedback on BeScoreResult 
      * Busdoc was presented month ago in NL and FR here: https://github.com/hl7-be/core-clinical/issues/158 (repo not ok, transfering to core-clinical, https://github.com/hl7-be/patient-dossier/issues/22: the document has been divised in 2 documents, with 2 tables of elements to make a clear distinction b/w ScoreResult
@@ -56,7 +55,7 @@ TO BE UPDATED !!!
      * profile is here: https://build.fhir.org/ig/hl7-be/core-clinical/en/StructureDefinition-be-scoreresult.html
      * some issues need to be resolved
 
-* Why is not BeGoal included in the discussion with BeCareTeam and BeCarePlan
+* Objective for work on BeGoal included in the discussion with BeCareTeam and BeCarePlan
 
 * Looking into the logical model and FHIR IG of BeEncounter
      * business documentation is available here: https://github.com/hl7-be/core-clinical/issues/139 , version 0.9
