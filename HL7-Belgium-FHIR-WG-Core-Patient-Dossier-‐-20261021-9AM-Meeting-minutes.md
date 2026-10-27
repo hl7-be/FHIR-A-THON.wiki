@@ -40,27 +40,31 @@
 * Yurrit Avonds
 
 #### Agenda
-* Resolution of issues
+* BeCareTeam/Plan: update 
 * FHIR profile on BeScoreResult: review as some issues needed to be resolved
-* careteam update from RIZIV-INAMI on https://github.com/hl7-be/patient-care/issues/42
 * BeEncounter: feedback on logical model & FHIR profile
+* Resolution of issues
 
 #### Minutes
-* [Discussing issue https://github.com/hl7-be/patient-care/issues/42](https://github.com/hl7-be/patient-dossier/issues/28) : publication is not urgent so it has been postponed
+* BeCareTeam & BeCarePlan: publication is not urgent, date wil lbe decided later
+     * When will BeGoal included in the work with BeCareTeam and BeCarePlan? This is not urgent, there is a link with Born in Belgium, for which integration for mid 2027: RIZIV will start working on BusDoc, ETA TBC
 
 * Discussing feedback on BeScoreResult 
      * Busdoc was presented month ago in NL and FR here: https://github.com/hl7-be/core-clinical/issues/158 (repo not ok, transfering to core-clinical, https://github.com/hl7-be/patient-dossier/issues/22: the document has been divised in 2 documents, with 2 tables of elements to make a clear distinction b/w ScoreResult
-     * the Belrai careset awaits input from Belrai so the FHIR profiling is on hold
      * BeScoreResult careset : old scoreresult profile needs to be aligned with recent Busdoc
      * profile is here: https://build.fhir.org/ig/hl7-be/core-clinical/en/StructureDefinition-be-scoreresult.html
-     * some issues need to be resolved
-
-* When will BeGoal included in the work with BeCareTeam and BeCarePlan? This is not urgent, there is a link with Born in Belgium, for which integration for mid 2027
+     * issues identified last week were resolved to be aligned with BusDoc: identifier is 0-many and mandatory, recordedDate has been added with the BE extension, recorder is mandatory and Be extension,  bodySite: binding was added, and topography, mustSupport, , component added)
+     * merge into the main branch
+     * publication date to be decided, it can go to WGSE
 
 * Looking into the logical model and FHIR IG of BeEncounter
      * business documentation is available here: https://github.com/hl7-be/core-clinical/issues/139 , version 0.9
      * model is available here: https://build.fhir.org/ig/hl7-be/core-clinical/branches/encounter/en/StructureDefinition-BeModelEncounter.html
-     * profile is available here: https://build.fhir.org/ig/hl7-be/core-clinical/branches/encounter/en/StructureDefinition-be-encounter.htm
+     * profile is available here: https://build.fhir.org/ig/hl7-be/core-clinical/branches/encounter/en/StructureDefinition-be-encounter.html
+     * it is dependent on CareTeam & BeEpisodeOfCare
+     * discussing issue https://github.com/hl7-be/core-clinical/issues/173: extension has to be on condition
+     * before merging: refers to BeEpisodeOfCare, BeCareTeam; BeObservation needs to be changed to BeClinicalObservation
+--> publication of BeEncounter, BeEpisodeOfCare, BeCareTeam and BeCarePlan will go together
 
 #### Next meeting date: X November 9AM
 
