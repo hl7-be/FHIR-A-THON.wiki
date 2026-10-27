@@ -33,17 +33,17 @@
 -	Tom Andries
 
 ### Minutes
-- Looking into issue 365: https://github.com/hl7-be/medication/issues/365 on structure magistral preparation: support magistral formula, with a Medication resource, for which we need business requirements or examples to confirm what data we need in Belgium. We will keep issue 336 open and close 365 as it is already there. First business meeting will happen on 19 November with pharmacists so business rules will not be there before the end of November
-- Looking into issue 366: https://github.com/hl7-be/medication/issues/366 on medication classification: how to indicate the medication type that is being prescribed
+- Discussing issue 365: https://github.com/hl7-be/medication/issues/365 on structure magistral preparation: support magistral formula, with a Medication resource, for which we need business requirements or examples to confirm what data we need in Belgium. We will keep issue 336 open and close 365 as it is already there. First business meeting will happen on 19 November with pharmacists so business rules will not be there before the end of November
 
+- Discussing issue 366: https://github.com/hl7-be/medication/issues/366 on medication classification: how to indicate the medication type that is being prescribed: a meeting with Samv2 is necessary
 
-- discussing issue on task: https://github.com/hl7-be/medication/issues/320: needs to be discussed in the HL7 Belgium Validation meeting
+- Discussing issue 320: https://github.com/hl7-be/medication/issues/320 : a project proposal is necessary and being prepared by José
 
-- discussing new BusDoc, see here https://github.com/hl7-be/medication/issues/363 
-the new version is there due to changes in medicationRequest
+- Discussing issues 360 and 361, link with this issue https://github.com/vidis-riziv-inami/VIDIS-TG1-Be.MedicationLine-Be.MedicationRequest/issues/11 
 
-### Next meeting date: Tuesday 27 October 11AM - moving to biweekly meetings ?
-### Agenda next meeting 17/10/2026
+### Next meeting date: Tuesday 10 November 11AM - moving to biweekly meetings ?
+
+### Agenda next meeting
 - resolution of open issues: closing & updating 
 - update on VMP group instead of CTI-extended 
 - updates on business rules by VIDIS team linked to issues 335, 336, 327
