@@ -1,45 +1,46 @@
-## 20261029 9AM HL7 Belgium WG Core/Patient Dossier
+## 20261105 9AM HL7 Belgium WG Core/Patient Dossier
 
 #### Attendees 
+* Alexis Van Zeveren
+* Annabel Dompas
 * Anne Nerenhausen 
-* Arne Van Gelder
-* Benny Verhamme
-* Brian Thieren
 * Dominiek Leclerq 
 * Etienne Cantineau
+* Hanne Vuegen
 * Hans De Keersmaecker
-* Ivan Coppieters
+* Jean-Michel Polfliet
 * Joost Fierens
 * José Costa Teixeira
 * Karlien Erauw
-* Kris Remory
-* Loïc Carlier
-
-* Marcelo Romero-Cors
 * Marie-Alexandra Lambot
+* Maxime Caucheteur
+* Maximilien Dheygere
 * Philippe Baise
-* Roel Barelds
+* Sam Jocqué
 * Steven Van den Berghe 
-* Tak Hoo Chak
 * Tomas Geens
-* Veerle Michiels
-
+* Toon Keersmaekers
 * Vincent Jeunen
+* Werner De Mulder
 
 #### Excused
-* Alexis Van Zeveren
-* Annabel Dompas
+* Arne Van Gelder
+* Benny Verhamme
+* Brian Thieren
 * Cédric Louis
-* Hanne Vuegen
-* Jean-Michel Polfliet
+* Ivan Coppieters
 * Karen Jutten
-* Maximilien Dheygere
+* Kris Remory
+* Loïc Carlier
+* Marcelo Romero-Cors
 * Morgane de Coen
 * Laurens Sebrechts
 * Quinten Spillemaeckers
+* Roel Barelds
+* Tak Hoo Chak
 * Tim Bogaert
 * Tom Andries
-* Werner De Mulder
+* Veerle Michiels
 * Yurrit Avonds
 
 #### Agenda
@@ -49,6 +50,12 @@
 * Resolution of issues
 
 #### Minutes
+* Review valueset for Participant Role for BeCareTeam
+    * available https://github.com/hl7-be/patient-dossier/issues/18
+* Discussing issue https://github.com/hl7-be/patient-dossier/issues/35 on BeCareTeam/ 
+    * for CarePlan a CareTeam will perform the treatment, a CareTeam can perform multiple CarePlans which will cause inconsistency, it would be up to the business to decide on this (there is upcoming legislation, referring to the patient's fixed careteam
+    * the link to the care
+
 * Review logical model and FHIR IG of BeEncounter
      * business documentation is available here: https://github.com/hl7-be/core-clinical/issues/139 , version 0.9
      * model is available here: https://build.fhir.org/ig/hl7-be/core-clinical/branches/encounter/en/StructureDefinition-BeModelEncounter.html
