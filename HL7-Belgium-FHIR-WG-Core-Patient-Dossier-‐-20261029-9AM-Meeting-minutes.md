@@ -14,7 +14,6 @@
 * Karlien Erauw
 * Kris Remory
 * Loïc Carlier
-
 * Marcelo Romero-Cors
 * Marie-Alexandra Lambot
 * Philippe Baise
@@ -23,7 +22,6 @@
 * Tak Hoo Chak
 * Tomas Geens
 * Veerle Michiels
-
 * Vincent Jeunen
 
 #### Excused
