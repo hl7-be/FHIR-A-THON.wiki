@@ -2,16 +2,16 @@
 
 #### Attendees 
 * Alexis Van Zeveren
-* Annabel Dompas
 * Anne Nerenhausen 
 * Dominiek Leclerq 
 * Etienne Cantineau
-* Hanne Vuegen
+* Hanne Vuegen (partially)
 * Hans De Keersmaecker
 * Jean-Michel Polfliet
 * Joost Fierens
 * José Costa Teixeira
 * Karlien Erauw
+* Marcelo Romero-Cors (partially)
 * Marie-Alexandra Lambot
 * Maxime Caucheteur
 * Maximilien Dheygere
@@ -24,6 +24,7 @@
 * Werner De Mulder
 
 #### Excused
+* Annabel Dompas
 * Arne Van Gelder
 * Benny Verhamme
 * Brian Thieren
@@ -32,7 +33,6 @@
 * Karen Jutten
 * Kris Remory
 * Loïc Carlier
-* Marcelo Romero-Cors
 * Morgane de Coen
 * Laurens Sebrechts
 * Quinten Spillemaeckers
@@ -46,17 +46,18 @@
 #### Agenda
 * BeCareTeam/Plan: update 
 * FHIR profile on BeScoreResult: review as some issues needed to be resolved
-* BeEncounter: feedback on logical model & FHIR profile
+* BeEncounter & BeEpisodeOfCare: feedback on logical model & FHIR profile
 * Resolution of issues
 
 #### Minutes
 * Review valueset for Participant Role for BeCareTeam
     * available https://github.com/hl7-be/patient-dossier/issues/18
-* Discussing issue https://github.com/hl7-be/patient-dossier/issues/35 on BeCareTeam/ 
+* Discussing issue https://github.com/hl7-be/patient-dossier/issues/35 on BeCareTeam
     * for CarePlan a CareTeam will perform the treatment, a CareTeam can perform multiple CarePlans which will cause inconsistency, it would be up to the business to decide on this (there is upcoming legislation, referring to the patient's fixed careteam
-    * the link to the care
 
-* Review logical model and FHIR IG of BeEncounter
+* Discussing issue https://github.com/hl7-be/patient-dossier/issues/28: some changes are necessary 
+
+* BeEncounter and BeEpisodeOfCare: will be merged to the main branch
      * business documentation is available here: https://github.com/hl7-be/core-clinical/issues/139 , version 0.9
      * model is available here: https://build.fhir.org/ig/hl7-be/core-clinical/branches/encounter/en/StructureDefinition-BeModelEncounter.html
      * profile is available here: https://build.fhir.org/ig/hl7-be/core-clinical/branches/encounter/en/StructureDefinition-be-encounter.html
@@ -79,9 +80,8 @@
 #### Next meeting date: 5 November 9AM
 
 #### Agenda next meeting: 
-* CareTeam: update on issue https://github.com/hl7-be/patient-dossier/issues/18
-* update on BeEncounter (in core-clinical): feedback on model & FHIR profile
-* update on BeGoal: will RIZIV-INAMI include this ?
-* update on Episode of Care (in patient-dossier): publication date ETA ?
+* CareTeam: are issues 28 and 35 being acted upon ? is a BeRelatedPerson being created in core? 
+* update on BeEncounter and BeEpisodeOfCare (in core-clinical): FHIR profile moved to main? publication date ETA ?
 * Resolution of new issues in patient-dossier and in core-clinical
 * discuss way of working forward with the Allergy careset - https://github.com/hl7-be/allergy/issues: plan when to relaunch allergy WG - to plan as from mid August
+* update on BeGoal: will RIZIV-INAMI include this ?
