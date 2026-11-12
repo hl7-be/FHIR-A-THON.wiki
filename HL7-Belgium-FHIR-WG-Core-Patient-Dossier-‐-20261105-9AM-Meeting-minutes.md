@@ -77,7 +77,7 @@
      * valueset for PractionerRole has been worked on by RIZIV-INAMI and was checked with NRC regarding Snomed CT: issue 18 on github/patient-dossier
      * BeGoal: will RIZIV-INAMI include this? it is on the roadmap but BusDoc are not ready, very similar to the int'l profile
 
-#### Next meeting date: 5 November 9AM
+#### Next meeting date: 12 November 9AM
 
 #### Agenda next meeting: 
 * CareTeam: are issues 28 and 35 being acted upon ? is a BeRelatedPerson being created in core? 
