@@ -67,10 +67,8 @@
 * https://github.com/hl7-be/allergy/issues/133: 
     * test cases in pdf version are OK but not on the test 
     * talking about RelatedPerson: in Netherlands there is a ZIB on this
-    * 
-    * 
-    * 
-
+* https://github.com/hl7-be/allergy/issues/114: edit/delete
+    * implementers need guidance on some cases
 
 #### Next meeting date: additional meeting on Monday 23 November 9AM (week 16-20 Nov is not possible due to HL7 EU WGM)
 
