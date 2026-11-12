@@ -13,3 +13,5 @@ HL7 Belgium WG eReferral: Meeting schedule & minutes are [available here](https:
 HL7 Belgium WG PSS: Meeting schedule & minutes will be available soon
 
 HL7 Belgium WG Pregnancy status: WG Meetings on 22 June -[minutes here](https://github.com/hl7-be/FHIR-A-THON/wiki/HL7-Belgium-WG-Pregnance-status:-20260622-Meeting-minutes)- and 29 June 2026 - [minutes here](https://github.com/hl7-be/FHIR-A-THON/wiki/HL7-Belgium-WG-Pregnance-status:-20260629-Meeting-minutes)
+
+HL7 Belgium WG Workflow: WG meetings start on Friday 27 November at 11AM - Meeting schedule & minutes are [available here](https://github.com/hl7-be/FHIR-A-THON/wiki/HL7-Belgium-FHIR-WG-Workflow-%E2%80%90-Meeting-Schedule-&-Minutes)
