@@ -15,6 +15,7 @@
 * Kris Remory
 * Marie-Alexandra Lambot
 * Philippe Baise
+* Roel Barelds
 * Steven Van den Berghe 
 * Tak Hoo Chak
 * Toon Keersmaekers
@@ -37,7 +38,6 @@
 * Morgane de Coen
 * Laurens Sebrechts
 * Quinten Spillemaeckers
-* Roel Barelds
 * Tim Bogaert
 * Tom Andries
 * Tomas Geens
@@ -45,8 +45,8 @@
 * Yurrit Avonds
 
 #### Agenda
-* BeEncounter & BeEpisodeOfCare: feedback on logical model & FHIR profile
-* BeCareTeam/Plan: update 
+* BeEncounter & BeEpisodeOfCare: feedback on logical model & FHIR profile before moving to publication
+* BeCareTeam/Plan: update before moving to publication
 * Resolution of issues on Allergy careset
 * FHIR profile on BeScoreResult: review as some issues needed to be resolved
 
@@ -63,18 +63,21 @@
     * latest BusDoc available here https://github.com/hl7-be/patient-dossier/issues/18 (dependency removed) as asked in issue 35
     * patient-care repo to remove but this also includes BeGoal 
 
-
 * Starting resolution on allergy issues
+* https://github.com/hl7-be/allergy/issues/133: 
     * test cases in pdf version are OK but not on the test 
-
+    * talking about RelatedPerson: in Netherlands there is a ZIB on this
+    * 
+    * 
+    * 
 
 
 #### Next meeting date: additional meeting on Monday 23 November 9AM (week 16-20 Nov is not possible due to HL7 EU WGM)
 
 #### Agenda next meeting: 
+* Continuation of resolution of issues on Allergy careset - https://github.com/hl7-be/allergy/issues
 * presentation of BusDoc on careset Lifestyle: 26 Nov by Alexandre - repo: patient-dossier 
-* CareTeam: are issues 28 and 35 being acted upon ? is a BeRelatedPerson being created in core? 
-* update on BeEncounter and BeEpisodeOfCare (in core-clinical): FHIR profile moved to main? publication date ETA ?
+* BeCareTeam/Plan: repo patient-care update 
+* update on BeEncounter and BeEpisodeOfCare (in core-clinical) & BeCareTeam/Plan: FHIR profile moved to main? publication date ETA ?
 * Resolution of new issues in patient-dossier and in core-clinical
-* discuss way of working forward with the Allergy careset - https://github.com/hl7-be/allergy/issues: plan when to relaunch allergy WG - to plan as from mid August
 * update on BeGoal: will RIZIV-INAMI include this ?
