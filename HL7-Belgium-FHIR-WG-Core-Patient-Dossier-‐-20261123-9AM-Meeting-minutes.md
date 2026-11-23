@@ -75,11 +75,12 @@
 * https://github.com/hl7-be/allergy/issues/114: edit/delete
     * implementers need guidance on some cases
 
-#### Next meeting date: additional meeting on Monday 23 November 9AM (week 16-20 Nov is not possible due to HL7 EU WGM)
+#### Next meeting date: Thursday 26 November 9AM 
 
 #### Agenda next meeting: 
 * Continuation of resolution of issues on Allergy careset - https://github.com/hl7-be/allergy/issues
 * presentation of BusDoc on careset Lifestyle: 26 Nov by Alexandre - repo: patient-dossier 
+maybe:
 * BeCareTeam/Plan: repo patient-care update 
 * update on BeEncounter and BeEpisodeOfCare (in core-clinical) & BeCareTeam/Plan: FHIR profile moved to main? publication date ETA ?
 * Resolution of new issues in patient-dossier and in core-clinical
