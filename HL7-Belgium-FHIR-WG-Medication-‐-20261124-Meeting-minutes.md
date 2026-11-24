@@ -2,50 +2,53 @@
 ### Attendees
 -	Annemieke Vergauwe 
 -	Anne Nerenhausen
--	Dominiek Leclercq 
--	Dries Vanstappen 
+-	Brecht Van Vooren
 -	Emmanuelle Karagianis
 -	Etienne Cantineau 
 -	Hans De Keersmaecker
 -	Hendrik Janssen 
--	Jens Penny
+-	Jan Lenie
+-	Jasper Matheussen
 -	Jordi Van Pottelbergh
 -	José Costa Teixeira
 -	Karlien Erauw
--	Karl Noben
+-	Koen Brouwers 
+-	Marcelo Romero
 -	Laurent Brancart
--	Maxime Ceucheteur
+-	Philippe Baise
+-	Roel Barelds
 -	Ruben Walraevens 
--	Veerle Michiels
+-	Werner De Mulder
+-	Yurrit Avonds
 
 ### Excused
 -	Bart Rondou
--	Jan Lenie
+-	Dominiek Leclercq 
+-	Dries Vanstappen 
 -	Jean-Michel Polfliet
--	Koen Brouwers 
+-	Jens Penny
+-	Karl Noben
 -	Lakhdar Mouzaoui 
 -	Loic Carlier
+-	Maxime Caucheteur
 -	Maxime Daive
--	Philippe Baise
 -	Stephane Bouillon
--	Roel Barelds
 -	Thomas Van Langendonck
 -	Tom Andries
+-	Veerle Michiels
 
 ### Minutes
-- Discussing https://github.com/hl7-be/medication/issues/332 on the UCUM codesystem and valueset https://hl7.org/fhir/R4/valueset-ucum-units.html - to follow up next WG
+- Discussing https://github.com/hl7-be/medication/issues/332 on the UCUM codesystem and valueset https://hl7.org/fhir/R4/valueset-ucum-units.html - does Belgium wants to create a valueset to restrain the options for the user and is a business user. 
+- Discussing https://github.com/hl7-be/medication/issues/366
 
-- Discussing pull request https://github.com/hl7-be/medication/pull/356: discussing a eHealth publication release 
-- Discussing issue 320: we need to create a Belgian profile for task, we will need the valuesets for task ; there are new evolutions at HL7 on CoW - Clinical Order Workflows - project proposal was prepared
+- Discussing https://github.com/hl7-be/medication/issues/349 and 345, artifactDate and artifactVersion are no longer allowed on all resources. We need a Belgian extension
 
-- Discussing issue 366: https://github.com/hl7-be/medication/issues/366 on medication classification: how to indicate the medication type that is being prescribed: a meeting with SAMv2 is necessary - Karlien to reach out again to SAMv2
+- Discussing https://github.com/hl7-be/medication/issues/377 that was here https://github.com/vidis-riziv-inami/VIDIS-TG1-Be.MedicationLine-Be.MedicationRequest/issues/12
 
-- Discussing issue 336: still awaiting meeting with users
-- Not discussed issue 365 (update from last time: https://github.com/hl7-be/medication/issues/365 on structure magistral preparation: support magistral formula, with a Medication resource, for which we need business requirements or examples to confirm what data we need in Belgium. We will keep issue 336 open and close 365 as it is already there. First business meeting will happen on 19 November with pharmacists so business rules will not be there before the end of November)
 
-- Discussing issues 360 and 361, link with this issue https://github.com/vidis-riziv-inami/VIDIS-TG1-Be.MedicationLine-Be.MedicationRequest/issues/11 
+- Discussing [issue https://github.com/hl7-be/medication/pull/356: discussing a eHealth publication release ](https://github.com/hl7-be/medication/issues/346) 
 
-### Next meeting date: Tuesday 24 November 11AM - moving to biweekly meetings 
+### Next meeting date: Tuesday 8 December 11AM - moving to biweekly meetings 
 
 ### Agenda next meeting
 - update on issue 332
