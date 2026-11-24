@@ -46,7 +46,7 @@
 - Discussing https://github.com/hl7-be/medication/issues/377 that was here https://github.com/vidis-riziv-inami/VIDIS-TG1-Be.MedicationLine-Be.MedicationRequest/issues/12
 
 
-- Discussing issue https://github.com/hl7-be/medication/issues/46
+- Discussing issue https://github.com/hl7-be/medication/issues/346
 
 ### Next meeting date: Tuesday 8 December 11AM - moving to biweekly meetings 
 
