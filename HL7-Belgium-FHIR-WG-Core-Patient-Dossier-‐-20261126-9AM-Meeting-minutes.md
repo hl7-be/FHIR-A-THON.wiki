@@ -3,47 +3,48 @@
 #### Attendees 
 * Alexandere Cid Margues
 * Alexis Van Zeveren
+* Annabel Dompas (partially)
 * Anne Nerenhausen 
-* Benny Verhamme
-* Brecht Van Vooren
+* Brecht Van Vooren (partially)
 * Brian Thieren
 * Dominiek Leclerq 
 * Etienne Cantineau
 * Hans De Keersmaecker
 * Ivan Coppieters
+* Joeri Holtzem
+* Joost Fierens (partially)
 * José Costa Teixeira
 * Karlien Erauw
 * Kris Remory
 * Linse Matté
 * Marcelo Romero-Cors
 * Marie-Alexandra Lambot
+* Philippe Baise
+* Roel Barelds (partially)
+* Tomas Geens
 * Toon Keersmaekers
-* Veerle Michiels
 * Vincent Jeunen
-* Werner De Mulder
-* Yurrit Avonds
 
 #### Excused
-* Annabel Dompas
 * Arne Van Gelder
+* Benny Verhamme
 * Cédric Louis
 * Hanne Vuegen 
 * Jean-Michel Polfliet
-* Joost Fierens
 * Karen Jutten
 * Loïc Carlier
 * Maxime Caucheteur
 * Maximilien Dheygere
 * Morgane de Coen
 * Laurens Sebrechts
-* Philippe Baise
 * Quinten Spillemaeckers
-* Roel Barelds
 * Steven Van den Berghe 
 * Tak Hoo Chak
 * Tim Bogaert
 * Tom Andries
-* Tomas Geens
+* Veerle Michiels
+* Werner De Mulder
+* Yurrit Avonds
 
 #### Agenda
 * Presentation of business documentation of careset LifeStyle
@@ -54,9 +55,13 @@
 
 
 #### Minutes
-* Presentation of business documentation of careset LifeStyle
+* Discussing issue on the build of Care Team: https://github.com/hl7-be/patient-care/issues/50 and 48 - WG agrees and status moved to resolved
+* Presentation of business documentation of careset LifeStyle: see BusDoc here https://github.com/hl7-be/patient-dossier/issues/37
+    * logical model: https://build.fhir.org/ig/hl7-be/lifestyle/branches/lifestyle/en/StructureDefinition-BeModelLifestyle.html
+    * profile here: https://build.fhir.org/ig/hl7-be/lifestyle/branches/lifestyle/en/StructureDefinition-be-observation-lifestyle.html
 
 * Starting resolution on allergy issues
+
 * Allergy that has been recorded in the past does not have a Snomed CT code, at RSW end this is mandatory. We will have to decide how to deal with this. 
     * GP soft indicate that the GP refset is not sufficient complete 
     * what if this is an allergy related to medication/ATC code
