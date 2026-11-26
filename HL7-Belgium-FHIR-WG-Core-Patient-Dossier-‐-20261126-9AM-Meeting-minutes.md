@@ -73,6 +73,7 @@
 #### Agenda next meeting: 
 * Continuation of resolution of issues on Allergy careset - https://github.com/hl7-be/allergy/issues
 * feedback after presentation of BusDoc on careset Lifestyle: 26 Nov by Alexandre - repo: patient-dossier 
+* fixes on BeProblem to discuss : see https://github.com/hl7-be/core-clinical/issues/199
 * BeCareTeam/Plan: repo patient-care update 
 * update on BeEncounter and BeEpisodeOfCare (in core-clinical) & BeCareTeam/Plan: FHIR profile moved to main? publication date ETA ?
 * Resolution of new issues in patient-dossier and in core-clinical
