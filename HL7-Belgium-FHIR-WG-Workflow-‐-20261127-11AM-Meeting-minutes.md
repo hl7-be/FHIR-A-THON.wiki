@@ -1,7 +1,7 @@
 ## 20261127 11AM HL7 Belgium FHIR WG Workflow
 
 #### Attendees 
-* Alecis Van Zeveren
+* Alexis Van Zeveren
 * Anne Nerenhausen 
 * Cedric De Backer
 * Emmanuelle Karagianis
@@ -11,28 +11,23 @@
 * Ivan Coppieters
 * José Costa Teixeira
 * Karlien Erauw
+* Marcelo Romero
 * Linse Matté
 * Lionel Cremer
-* Philippe Baise
 * Shauny Persy
 * Yurrit Avonds
 
 #### Excused
 * Jean-Michel Polfliet
-* Marcelo Romero-Cors
 * Morgane de Coen
 * Marie-Alexandra Lambot
-* Steven Van den Berghe 
 * Roel Barelds
+* Steven Van den Berghe 
 * Werner De Mulder
 
 #### Agenda
-* Presentation of business documentation of careset LifeStyle
-* Resolution of issues on Allergy careset
-* BeEncounter & BeEpisodeOfCare: all ok for publication
-* BeCareTeam/Plan: update before moving to publication - repo
-* FHIR profile on BeScoreResult: review as some issues needed to be resolved
-
+* Context around this new WG
+* Determine scope and use cases of this WG
 
 #### Minutes
 * there are needs for workflow and RequestTa
@@ -44,4 +39,6 @@
     * https://build.fhir.org/ig/hl7-be/referral/StructureDefinition-be-performer-task.html
     * https://build.fhir.org/ig/hl7-be/referral/StructureDefinition-be-organization-task.html
 * Need for medication prescription, see here: https://github.com/hl7-be/medication/issues/320
+* Discussion: we need shortlived tasks with request changes
 
+#### Next meeting: Friday 4 Dec at 11AM 
