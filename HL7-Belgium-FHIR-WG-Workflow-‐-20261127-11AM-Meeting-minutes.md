@@ -40,8 +40,8 @@
 * how to place an order, how to make dependencies b/w executions, FHIR has mechanism but they are very generic ; challenges on task status
 * It is import to identify the problems in Belgium 
 * For ReferralPrescription, a specific Task profiles exist already:
-::* https://build.fhir.org/ig/hl7-be/referral/StructureDefinition-be-referral-task.html
-::* https://build.fhir.org/ig/hl7-be/referral/StructureDefinition-be-performer-task.html
-::* https://build.fhir.org/ig/hl7-be/referral/StructureDefinition-be-organization-task.html
+    * https://build.fhir.org/ig/hl7-be/referral/StructureDefinition-be-referral-task.html
+    * https://build.fhir.org/ig/hl7-be/referral/StructureDefinition-be-performer-task.html
+    * https://build.fhir.org/ig/hl7-be/referral/StructureDefinition-be-organization-task.html
 * Need for medication prescription, see here: https://github.com/hl7-be/medication/issues/320
 
