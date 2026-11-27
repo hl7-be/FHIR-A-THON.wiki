@@ -1,50 +1,30 @@
 ## 20261127 11AM HL7 Belgium FHIR WG Workflow
 
 #### Attendees 
-* Alexandere Cid Margues
-* Alexis Van Zeveren
-* Annabel Dompas (partially)
+* Alecis Van Zeveren
 * Anne Nerenhausen 
-* Brecht Van Vooren (partially)
-* Brian Thieren
-* Dominiek Leclerq 
+* Cedric De Backer
+* Emmanuelle Karagianis
 * Etienne Cantineau
 * Hans De Keersmaecker
+* Hendrik Janssen
 * Ivan Coppieters
-* Joeri Holtzem
-* Joost Fierens (partially)
 * José Costa Teixeira
 * Karlien Erauw
-* Kris Remory
 * Linse Matté
-* Marcelo Romero-Cors
-* Marie-Alexandra Lambot
+* Lionel Cremer
 * Philippe Baise
-* Roel Barelds (partially)
-* Tomas Geens
-* Toon Keersmaekers
-* Vincent Jeunen
+* Shauny Persy
+* Yurrit Avonds
 
 #### Excused
-* Arne Van Gelder
-* Benny Verhamme
-* Cédric Louis
-* Hanne Vuegen 
 * Jean-Michel Polfliet
-* Karen Jutten
-* Loïc Carlier
-* Maxime Caucheteur
-* Maximilien Dheygere
+* Marcelo Romero-Cors
 * Morgane de Coen
-* Laurens Sebrechts
-* Quinten Spillemaeckers
+* Marie-Alexandra Lambot
 * Steven Van den Berghe 
-* Tak Hoo Chak
-* Tim Bogaert
-* Tom Andries
-* Veerle Michiels
+* Roel Barelds
 * Werner De Mulder
-* Yurrit Avonds
 
 #### Agenda
 * Presentation of business documentation of careset LifeStyle
@@ -55,9 +35,13 @@
 
 
 #### Minutes
-
-
-Minutes
 * there are needs for workflow and RequestTa
-* a new repository has been created: workflow, see here:
-* how to place an order, how to make dependencies b/w executions, FHIR has mechanism but they are very generic
+* a new repository has been created: workflow, see here: https://github.com/hl7-be/workflow
+* how to place an order, how to make dependencies b/w executions, FHIR has mechanism but they are very generic ; challenges on task status
+* It is import to identify the problems in Belgium 
+* For ReferralPrescription, a specific Task profiles exist already:
+::* https://build.fhir.org/ig/hl7-be/referral/StructureDefinition-be-referral-task.html
+::* https://build.fhir.org/ig/hl7-be/referral/StructureDefinition-be-performer-task.html
+::* https://build.fhir.org/ig/hl7-be/referral/StructureDefinition-be-organization-task.html
+* Need for medication prescription, see here: https://github.com/hl7-be/medication/issues/320
+
