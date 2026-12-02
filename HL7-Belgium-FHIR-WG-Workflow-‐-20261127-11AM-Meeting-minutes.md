@@ -30,7 +30,7 @@
 * Determine scope and use cases of this WG
 
 #### Minutes
-* there are needs for workflow and RequestTa
+* there are needs for workflow and RequestTask
 * a new repository has been created: workflow, see here: https://github.com/hl7-be/workflow
 * how to place an order, how to make dependencies b/w executions, FHIR has mechanism but they are very generic ; challenges on task status
 * It is import to identify the problems in Belgium 
