@@ -1,5 +1,6 @@
 ## 20261204 11AM HL7 Belgium FHIR WG Workflow
 
+to be ADJUSTED !!
 #### Attendees 
 * Alexis Van Zeveren
 * Anne Nerenhausen 
@@ -41,4 +42,4 @@
 * Need for medication prescription, see here: https://github.com/hl7-be/medication/issues/320
 * Discussion: we need shortlived tasks with request changes
 
-#### Next meeting: Friday 4 Dec at 11AM 
+#### Next meeting: Friday 11 Dec at 11AM 
