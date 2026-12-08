@@ -2,6 +2,7 @@
 ### Attendees
 -	Annemieke Vergauwe 
 -	Anne Nerenhausen
+-	Brecht Van Vooren - partially
 -	Dominiek Leclercq 
 -	Dries Vanstappen 
 -	Etienne Cantineau 
@@ -22,7 +23,6 @@
 
 ### Excused
 -	Bart Rondou
--	Brecht Van Vooren 
 -	Emmanuelle Karagianis
 -	Jasper Matheussen
 -	Jean-Michel Polfliet
@@ -51,23 +51,13 @@ WG agrees on a Belgian extension on artifact-version and to remove artifact-date
 
 - https://github.com/hl7-be/medication/issues/345 on identifier
 
-------
-- Discussing https://github.com/hl7-be/medication/issues/366
+- Discussing https://github.com/hl7-be/medication/issues/369 : clarification provided & closing issu
 
 
-
-- Discussing https://github.com/hl7-be/medication/issues/377 that was here https://github.com/vidis-riziv-inami/VIDIS-TG1-Be.MedicationLine-Be.MedicationRequest/issues/12
-
-
-
- 
-
-- Discussing issue https://github.com/hl7-be/medication/issues/346
-
-### Next meeting date: Tuesday 15/22 December 11AM - moving to biweekly meetings 
+### Next meeting date: Tuesday 15 December 11AM - moving to biweekly meetings 
 
 ### Agenda next meeting
-- update on issue 332
+- update on meeting with SAM & VIDIS identifier
 - resolution of open issues: closing & updating 
 - update on VMP group instead of CTI-extended 
 - updates on business rules by VIDIS team linked to issues 335, 336, 327
