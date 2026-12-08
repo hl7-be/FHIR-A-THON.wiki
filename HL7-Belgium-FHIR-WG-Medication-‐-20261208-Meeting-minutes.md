@@ -2,53 +2,69 @@
 ### Attendees
 -	Annemieke Vergauwe 
 -	Anne Nerenhausen
--	Brecht Van Vooren
--	Emmanuelle Karagianis
+-	Dominiek Leclercq 
+-	Dries Vanstappen 
 -	Etienne Cantineau 
 -	Hans De Keersmaecker
 -	Hendrik Janssen 
 -	Jan Lenie
--	Jasper Matheussen
 -	Jordi Van Pottelbergh
 -	José Costa Teixeira
 -	Karlien Erauw
+-	Karl Noben
 -	Koen Brouwers 
--	Marcelo Romero
+-	Lakhdar Mouzaoui 
+-	Maxime Caucheteur
 -	Laurent Brancart
--	Philippe Baise
 -	Roel Barelds
 -	Ruben Walraevens 
--	Werner De Mulder
--	Yurrit Avonds
+-	Veerle Michiels
 
 ### Excused
 -	Bart Rondou
--	Dominiek Leclercq 
--	Dries Vanstappen 
+-	Brecht Van Vooren 
+-	Emmanuelle Karagianis
+-	Jasper Matheussen
 -	Jean-Michel Polfliet
 -	Jens Penny
--	Karl Noben
--	Lakhdar Mouzaoui 
 -	Loic Carlier
--	Maxime Caucheteur
+-	Marcelo Romero 
 -	Maxime Daive
+-	Philippe Baise
 -	Stephane Bouillon
 -	Thomas Van Langendonck
 -	Tom Andries
--	Veerle Michiels
+-	Werner De Mulder
+-	Yurrit Avonds
 
 ### Minutes
-- Discussing https://github.com/hl7-be/medication/issues/332 on the UCUM codesystem and valueset https://hl7.org/fhir/R4/valueset-ucum-units.html - does Belgium wants to create a valueset to restrain the options for the user and is a business user. 
+- Discussing https://github.com/hl7-be/medication/issues/332 on the UCUM codesystem and valueset https://hl7.org/fhir/R4/valueset-ucum-units.html - does Belgium wants to create a valueset to restrain the options for the user ? There seems no need for a separate valueset, UCUM list will be used - issue can be closed
+
+- Discussing https://github.com/hl7-be/medication/issues/360: http has to be modified to https, medicationline will be modified into medicationline-id, it can be closed afterwards
+
+- Discussing https://github.com/hl7-be/terminology/issues/65: awaiting for feedback from SAM, meeting on 14 Dec
+
+- Discussing https://github.com/hl7-be/medication/issues/349, artifactDate and artifactVersion are no longer allowed on all resources. We need a Belgian extension. Proposal:
+     - artifact-version (1..1) is replaced by a Belgian extension BeExtBusinessVersion (string, context MedicationStatement), same cardinality and meaning: the business version, as opposed to the technical version in meta.versionId.
+     - artifact-date (0..1) is removed: its meaning, the business-relevant recorded date, is the mandatory recordedDate already in the profile; the logical model already notes the redundancy.
+WG agrees on a Belgian extension on artifact-version and to remove artifact-date - it will be published within medication within a core canonical to move              afterwards to move it to core
+
+- https://github.com/hl7-be/medication/issues/345 on identifier
+
+------
 - Discussing https://github.com/hl7-be/medication/issues/366
 
-- Discussing https://github.com/hl7-be/medication/issues/349 and 345, artifactDate and artifactVersion are no longer allowed on all resources. We need a Belgian extension
+
 
 - Discussing https://github.com/hl7-be/medication/issues/377 that was here https://github.com/vidis-riziv-inami/VIDIS-TG1-Be.MedicationLine-Be.MedicationRequest/issues/12
 
 
+
+ 
+
 - Discussing issue https://github.com/hl7-be/medication/issues/346
 
-### Next meeting date: Tuesday 8 December 11AM - moving to biweekly meetings 
+### Next meeting date: Tuesday 15/22 December 11AM - moving to biweekly meetings 
 
 ### Agenda next meeting
 - update on issue 332
