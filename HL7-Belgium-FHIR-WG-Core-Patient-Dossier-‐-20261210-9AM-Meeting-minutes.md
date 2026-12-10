@@ -1,4 +1,4 @@
-## 20261212 9AM HL7 Belgium WG Core/Patient Dossier
+## 20261210 9AM HL7 Belgium WG Core/Patient Dossier
 
 #### Attendees 
 * Alexis Van Zeveren
