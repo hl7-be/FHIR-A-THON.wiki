@@ -2,21 +2,17 @@
 
 to be ADJUSTED !!
 #### Attendees 
-* Alexis Van Zeveren
-* Anne Nerenhausen 
+* Bart Rondou
 * Cedric De Backer
-* Emmanuelle Karagianis
+* Dries Vanstappen
 * Etienne Cantineau
 * Hans De Keersmaecker
-* Hendrik Janssen
-* Ivan Coppieters
 * José Costa Teixeira
 * Karlien Erauw
-* Marcelo Romero
-* Linse Matté
 * Lionel Cremer
-* Shauny Persy
-* Yurrit Avonds
+* Marcelo Romero
+* Philippe Baise
+* Veerle Michiels
 
 #### Excused
 * Jean-Michel Polfliet
@@ -27,19 +23,16 @@ to be ADJUSTED !!
 * Werner De Mulder
 
 #### Agenda
-* Context around this new WG
 * Determine scope and use cases of this WG
 
 #### Minutes
-* there are needs for workflow and RequestTa
-* a new repository has been created: workflow, see here: https://github.com/hl7-be/workflow
-* how to place an order, how to make dependencies b/w executions, FHIR has mechanism but they are very generic ; challenges on task status
-* It is import to identify the problems in Belgium 
-* For ReferralPrescription, a specific Task profiles exist already:
-    * https://build.fhir.org/ig/hl7-be/referral/StructureDefinition-be-referral-task.html
-    * https://build.fhir.org/ig/hl7-be/referral/StructureDefinition-be-performer-task.html
-    * https://build.fhir.org/ig/hl7-be/referral/StructureDefinition-be-organization-task.html
-* Need for medication prescription, see here: https://github.com/hl7-be/medication/issues/320
-* Discussion: we need shortlived tasks with request changes
+* continue discussion on common workflows and short-lived / shortterm task for the medication prescription
+* discussing guidance from HL7 international and FHIR workflows and cancelling & modifying orders: Jose introduces the HL7 Clinical Order Workflows guidance as the basis for Belgium’s common workflow mechanisms, including request ownership, coordination, fulfilment, cancellation, and status changes; the group agreed to review and refine the guidance rather than create separate local patterns. The guidance distinguishes the original Request from Tasks used to communicate workflow actions. A Coordination Task tracks fulfilment throughout its lifecycle, while dedicated Tasks ask the other party to cancel fulfilment or change the Request status.
+* Discussing [build.fhir.ig/fhir-cow-ig/branches/main/en/](https://build.fhir.org/ig/HL7/fhir-cow-ig/branches/main/en/)
+* Follow-up needed on 
+     * Workflow Guidance Updates: Update the workflow guidance to distinguish placer and fulfiller cancellation options, document the status-change request and status-reason handling, and add the corresponding request tables.
+     * Coordination Task Cancellation: Clarify in the guidance that, once a coordination task is in progress, the placer must use a fulfillment-cancellation request rather than canceling the coordination task directly.
+     * Reservation Workflow: Document how the reservation use case fits the workflow, including fulfiller selection, coordination-task status transitions, and cancellation while the task is not yet in progress. 
+     * Patient-Initiated Requests: Define how patient- or citizen-initiated cancellation requests are represented when submitted through a pharmacy, placer, representative, or portal, including how the initiating patient is recorded. 
 
 #### Next meeting: Friday 11 Dec at 11AM 
