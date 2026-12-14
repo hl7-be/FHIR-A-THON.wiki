@@ -51,7 +51,7 @@ WG agrees on a Belgian extension on artifact-version and to remove artifact-date
 
 - https://github.com/hl7-be/medication/issues/345 on identifier
 
-- Discussing https://github.com/hl7-be/medication/issues/369 : clarification provided & closing issu
+- Discussing https://github.com/hl7-be/medication/issues/369 : clarification provided & closing issue
 
 
 ### Next meeting date: Tuesday 15 December 11AM - moving to biweekly meetings 
