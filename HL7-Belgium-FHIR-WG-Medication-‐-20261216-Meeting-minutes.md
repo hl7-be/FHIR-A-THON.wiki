@@ -1,47 +1,47 @@
-20261216 9AM HL7 Belgium WG Medication
+20261216 9AM HL7 Belgium WG Medication                             
 ### Attendees
 -	Annemieke Vergauwe 
 -	Anne Nerenhausen
--	Brecht Van Vooren - partially
+-	Brecht Van Vooren
 -	Dominiek Leclercq 
 -	Dries Vanstappen 
--	Etienne Cantineau 
--	Hans De Keersmaecker
+-	Emmanuelle Karagianis
 -	Hendrik Janssen 
 -	Jan Lenie
+-	Jens Penny
 -	Jordi Van Pottelbergh
 -	José Costa Teixeira
 -	Karlien Erauw
 -	Karl Noben
--	Koen Brouwers 
--	Lakhdar Mouzaoui 
--	Maxime Caucheteur
--	Laurent Brancart
+-	Morgane de Coen
 -	Roel Barelds
 -	Ruben Walraevens 
 -	Veerle Michiels
+-	Werner De Mulder
 
 ### Excused
 -	Bart Rondou
--	Emmanuelle Karagianis
+-	Etienne Cantineau 
+-	Hans De Keersmaecker
 -	Jasper Matheussen
 -	Jean-Michel Polfliet
--	Jens Penny
--	Loic Carlier
+-	Koen Brouwers 
+-	Lakhdar Mouzaoui 
+-	Laurent Brancart
+-	Maxime Caucheteur 
 -	Marcelo Romero 
 -	Maxime Daive
 -	Philippe Baise
 -	Stephane Bouillon
 -	Thomas Van Langendonck
 -	Tom Andries
--	Werner De Mulder
 -	Yurrit Avonds
 
 ### Minutes
-- - https://github.com/hl7-be/medication/issues/366
-
-
-- Discussing https://github.com/hl7-be/medication/issues/332 on the UCUM codesystem and valueset https://hl7.org/fhir/R4/valueset-ucum-units.html - does Belgium wants to create a valueset to restrain the options for the user ? There seems no need for a separate valueset, UCUM list will be used - issue can be closed
+- Discussing issue https://github.com/hl7-be/medication/issues/366:
+     - we can agree to add MedicationType as extension to the medication prescription
+     - the codesystem will indicate whether the medication.code is used (AMPM, VMPgroup, CTIextended, CNK...)
+     - business documentation will have to be updated
 
 - Discussing https://github.com/hl7-be/medication/issues/360: http has to be modified to https, medicationline will be modified into medicationline-id, it can be closed afterwards
 
