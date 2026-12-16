@@ -54,7 +54,7 @@ WG agrees on a Belgian extension on artifact-version and to remove artifact-date
 - Discussing https://github.com/hl7-be/medication/issues/369 : clarification provided & closing issue
 
 
-### Next meeting date: Tuesday 15 December 11AM - moving to biweekly meetings 
+### Next meeting date: Wednesday 16 December 11AM - moving to biweekly meetings 
 
 ### Agenda next meeting
 - update on meeting with SAM & VIDIS identifier
