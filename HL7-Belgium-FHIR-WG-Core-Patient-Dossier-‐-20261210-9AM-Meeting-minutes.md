@@ -66,7 +66,7 @@
 * Resolution on allergy issues
 * https://github.com/hl7-be/allergy/issues/110: regarding valueset that has substances that are related to medication while we stated that for medication related allergies have to use cti-extended or ATC - to discuss with SAM on 14 Dec - discussion & decision to be continued
 
-#### Next meeting date: Thursday 18 December 9AM - 2 hours
+#### Next meeting date: Thursday 17 December 9AM - 2 hours
 
 #### Agenda next meeting: 
 * Issues 110 & 114 by Hans: to be continued & to start with https://github.com/hl7-be/allergy/issues/114
